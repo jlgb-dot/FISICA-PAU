@@ -1,0 +1,412 @@
+{
+ "id": "01a",
+ "tema": "01a",
+ "bloque": "R",
+ "titulo": "Cinemática: lo que usan los bloques A y B",
+ "estado": "repaso",
+ "version": 1,
+ "fuente_fipato": "fipato01cinematica, págs. [26]-[41]",
+ "duracion_min": 35,
+ "prerrequisitos": [
+  "00"
+ ],
+ "alcance": {
+  "se_exige": [
+   "No es un bloque propio: las Directrices permiten usar la física de cursos anteriores",
+   "MRU y MRUA (carga en un campo eléctrico uniforme; caída cerca de la superficie)",
+   "Composición de movimientos del tipo tiro horizontal (carga que entra en un condensador)",
+   "Movimiento circular uniforme: $v=\\omega r$, $T$, $a_n=v^2/r$ (órbitas, Lorentz y MAS)"
+  ],
+  "no_se_exige": [
+   "Tiro oblicuo y composición de dos MRU como preguntas propias",
+   "Movimiento circular uniformemente acelerado"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Describir un movimiento es saber **dónde** está y **con qué velocidad** en cada instante; casi todo en la PAU es MRUA, tiro horizontal o movimiento circular uniforme."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "La posición es el cuentakilómetros, la velocidad es lo que corre la aguja y la aceleración es el pie sobre el pedal (o el volante: girar también es acelerar)."
+    }
+   ],
+   "donde_falla": "El velocímetro marca solo el módulo. La velocidad física es un vector: en una curva a 50 km/h constantes la aguja no se mueve, pero sí hay aceleración.",
+   "figura": "F-01a-mcu"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Primero, las unidades",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Todo al SI antes de sustituir: km → m, min → s, km/h → m/s (divide entre 3,6: 36 km/h = 10 m/s) y r.p.m. → rad/s (multiplica por $2\\pi/60$)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. MRU:** velocidad constante."
+   },
+   {
+    "t": "formula",
+    "latex": "x=x_0+vt"
+   },
+   {
+    "t": "p",
+    "texto": "**2. MRUA:** aceleración constante."
+   },
+   {
+    "t": "formula",
+    "latex": "v=v_0+at\\qquad x=x_0+v_0t+\\tfrac12at^2\\qquad v^2-v_0^2=2a\\,(x-x_0)",
+    "simbolos": [
+     {
+      "s": "x_0, v_0",
+      "que": "posición y velocidad iniciales",
+      "unidad": "m, m s⁻¹"
+     },
+     {
+      "s": "a",
+      "que": "aceleración, con su signo",
+      "unidad": "m s⁻²"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**3. Caída y tiro vertical:** MRUA con $a=-g=-9{,}8$ m s⁻² si el sentido positivo es hacia arriba. Dos puntos clave: **arriba $v=0$; en el suelo $y=0$**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-01a-graficas"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Tiro horizontal (composición).** Los dos ejes son independientes y solo comparten el tiempo:"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Eje",
+     "Movimiento",
+     "Ecuaciones"
+    ],
+    "filas": [
+     [
+      "x (de lanzamiento)",
+      "MRU",
+      "$x=v_0t$"
+     ],
+     [
+      "y (de la fuerza)",
+      "MRUA desde el reposo",
+      "$y=\\tfrac12at^2$, $v_y=at$"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Eliminando $t$ sale una parábola, $y=\\dfrac{a}{2v_0^2}x^2$. Con $a=g$ es una pelota; con $a=qE/m$, una carga entre placas."
+   },
+   {
+    "t": "figura",
+    "ref": "F-01a-horizontal"
+   },
+   {
+    "t": "p",
+    "texto": "**5. Movimiento circular uniforme.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\omega=\\frac{2\\pi}{T}=2\\pi f\\qquad v=\\omega r\\qquad a_n=\\frac{v^2}{r}=\\omega^2r",
+    "simbolos": [
+     {
+      "s": "\\omega",
+      "que": "velocidad angular",
+      "unidad": "rad s⁻¹"
+     },
+     {
+      "s": "T",
+      "que": "periodo",
+      "unidad": "s"
+     },
+     {
+      "s": "f",
+      "que": "frecuencia",
+      "unidad": "Hz"
+     },
+     {
+      "s": "a_n",
+      "que": "aceleración normal (hacia el centro)",
+      "unidad": "m s⁻²"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-01a-mcu"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Aceleración tangencial y normal:** $a_t$ cambia el módulo de la velocidad; $a_n$ cambia su dirección. $a=\\sqrt{a_t^2+a_n^2}$."
+   },
+   {
+    "t": "p",
+    "texto": "**Dónde lo vas a usar:**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Movimiento",
+     "Lección"
+    ],
+    "filas": [
+     [
+      "MCU",
+      "[Satélites y órbitas](#/aprender/02-3) · [Carga en un campo magnético](#/aprender/04-1)"
+     ],
+     [
+      "MRUA y tiro horizontal",
+      "[Campo eléctrico](#/aprender/03-1)"
+     ],
+     [
+      "Proyección del MCU",
+      "[Movimiento armónico simple](#/aprender/06-1)"
+     ],
+     [
+      "Caída con energías",
+      "[Plano inclinado y trabajo](#/aprender/01c-1)"
+     ]
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Tiro oblicuo",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Igual que el horizontal pero con $v_{0x}=v_0\\cos\\alpha$ y $v_{0y}=v_0\\,\\mathrm{sen}\\,\\alpha$. No cae como pregunta propia en la PAU reciente."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Movimiento circular uniformemente acelerado."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Tiro vertical",
+    "texto": "**«Arriba $v=0$, abajo $y=0$».**"
+   },
+   {
+    "para": "Tiro horizontal",
+    "texto": "**«El reloj es de los dos ejes»**: calcula el tiempo en uno y úsalo en el otro."
+   },
+   {
+    "para": "Aceleración normal",
+    "texto": "**«v dos, entre erre»**, y siempre hacia el centro."
+   },
+   {
+    "para": "km/h a m/s",
+    "texto": "**«Entre tres coma seis».**"
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Caída en gravedad ↔ carga en campo eléctrico uniforme",
+    "cabecera": [
+     "Rasgo",
+     "Gravedad",
+     "Campo eléctrico"
+    ],
+    "filas": [
+     [
+      "Fuerza",
+      "$m\\vec g$",
+      "$q\\vec E$"
+     ],
+     [
+      "Aceleración",
+      "$g$, igual para todos",
+      "$qE/m$, depende de la partícula"
+     ],
+     [
+      "Sentido",
+      "siempre hacia abajo",
+      "según el signo de $q$"
+     ],
+     [
+      "Trayectoria con $v_0\\perp$",
+      "parábola",
+      "parábola"
+     ]
+    ],
+    "donde_falla": "La masa se cancela en gravedad, pero no en el campo eléctrico, porque allí la «carga» de la fuerza no es la masa."
+   }
+  ],
+  "deducciones": [
+   "vorb",
+   "Torb",
+   "radioB"
+  ],
+  "errores": [
+   {
+    "error": "No pasar a unidades del SI.",
+    "coste": "el resultado",
+    "como_evitarlo": "Primera línea del problema: conversiones."
+   },
+   {
+    "error": "Aceleración nula en el punto más alto.",
+    "coste": "0,25",
+    "como_evitarlo": "La velocidad es nula; la aceleración sigue siendo $g$."
+   },
+   {
+    "error": "Mezclar ejes: usar $g$ en el eje horizontal.",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe las dos columnas, x e y, por separado."
+   },
+   {
+    "error": "Radio de la órbita igual a la altura.",
+    "coste": "el resultado",
+    "como_evitarlo": "$r=R+h$."
+   },
+   {
+    "error": "Desviar una carga negativa a favor del campo.",
+    "coste": "el esquema y los signos",
+    "como_evitarlo": "Dibuja primero $\\vec F=q\\vec E$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-01a-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2020-ExF-E6-b",
+    "nivel": 1,
+    "nota": "MRUA eléctrico, enunciado real."
+   },
+   {
+    "ref": "2023-ResB-B1-b",
+    "nivel": 2,
+    "nota": "Enunciado real del bloque B."
+   },
+   {
+    "ref": "P-01a-1-02",
+    "nivel": 2
+   },
+   {
+    "ref": "P-01a-1-03",
+    "nivel": 3
+   },
+   {
+    "ref": "P-01a-1-04",
+    "nivel": 4,
+    "nota": "Dos deducciones obligatorias en un mismo problema."
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2023-ResB-A1-a"
+   },
+   {
+    "ref": "2021-OrdTit-A1-a"
+   },
+   {
+    "ref": "Q-01a-1-01"
+   }
+  ],
+  "porque": [
+   "W-01a-01",
+   "W-01a-02",
+   "W-01a-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-01a-1-01",
+    "enunciado": "72 km/h son…",
+    "opciones": [
+     "20 m/s",
+     "72 m/s",
+     "259 m/s",
+     "7,2 m/s"
+    ],
+    "correcta": 0,
+    "explicacion": "$72/3{,}6=20$."
+   },
+   {
+    "id": "T-01a-1-02",
+    "enunciado": "En el punto más alto de un tiro vertical…",
+    "opciones": [
+     "$v=0$ y $a=0$",
+     "$v=0$ y $a=-g$",
+     "$v\\neq0$ y $a=0$",
+     "$v=0$ y $a=+g$"
+    ],
+    "correcta": 1,
+    "explicacion": "El peso no desaparece."
+   },
+   {
+    "id": "T-01a-1-03",
+    "enunciado": "En un tiro horizontal, la componente horizontal de la velocidad…",
+    "opciones": [
+     "aumenta",
+     "disminuye",
+     "es constante",
+     "es nula"
+    ],
+    "correcta": 2,
+    "explicacion": "No hay fuerza en ese eje."
+   },
+   {
+    "id": "T-01a-1-04",
+    "enunciado": "En un MCU, si se duplica $v$ con el mismo radio, $a_n$…",
+    "opciones": [
+     "se duplica",
+     "se cuadruplica",
+     "no cambia",
+     "se divide entre 2"
+    ],
+    "correcta": 1,
+    "explicacion": "$a_n=v^2/r$."
+   },
+   {
+    "id": "T-01a-1-05",
+    "enunciado": "La aceleración en un MCU apunta…",
+    "opciones": [
+     "tangente",
+     "hacia fuera",
+     "hacia el centro",
+     "no hay aceleración"
+    ],
+    "correcta": 2,
+    "explicacion": "Normal o centrípeta."
+   },
+   {
+    "id": "T-01a-1-06",
+    "enunciado": "Un electrón entra perpendicularmente en un campo eléctrico uniforme. Describe…",
+    "opciones": [
+     "una circunferencia",
+     "una parábola",
+     "una recta",
+     "una hélice"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuerza constante. La circunferencia es del campo magnético."
+   }
+  ]
+ }
+}

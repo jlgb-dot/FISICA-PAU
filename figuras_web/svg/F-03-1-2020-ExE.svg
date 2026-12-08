@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" role="img" aria-labelledby="F-03-1-2020-ExE-t F-03-1-2020-ExE-d" class="fig">
+<title id="F-03-1-2020-ExE-t">Esquema del problema 2020-ExE-E6-b</title><desc id="F-03-1-2020-ExE-d">Dos cargas positivas en el eje X: 5 microculombios en el origen y 3 en x = 2 metros. En el punto P, a 1,13 metros de la primera, el campo de la primera apunta hacia la derecha y el de la segunda hacia la izquierda, con el mismo módulo.</desc><defs><marker id="F-03-1-2020-ExE-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-2020-ExE-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-2020-ExE-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-2020-ExE-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-2020-ExE-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-2020-ExE-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-03-1-2020-ExE-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-03-1-2020-ExE-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-03-1-2020-ExE-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="82.0" y1="6" x2="82.0" y2="234" class="fig-rejilla"/>
+<line x1="176.0" y1="6" x2="176.0" y2="234" class="fig-rejilla"/>
+<line x1="270.0" y1="6" x2="270.0" y2="234" class="fig-rejilla"/>
+<line x1="364.0" y1="6" x2="364.0" y2="234" class="fig-rejilla"/>
+<line x1="458.0" y1="6" x2="458.0" y2="234" class="fig-rejilla"/>
+<line x1="6" y1="204.0" x2="534" y2="204.0" class="fig-rejilla"/>
+<line x1="6" y1="110.0" x2="534" y2="110.0" class="fig-rejilla"/>
+<line x1="6" y1="16.0" x2="534" y2="16.0" class="fig-rejilla"/>
+<line x1="8" y1="110.0" x2="530" y2="110.0" class="fig-eje" marker-end="url(#F-03-1-2020-ExE-cota)"/>
+<line x1="82.0" y1="232" x2="82.0" y2="10" class="fig-eje" marker-end="url(#F-03-1-2020-ExE-cota)"/>
+<text x="528.0" y="102.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x (m)</text>
+<text x="90.0" y="20.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y (m)</text>
+<line x1="293.9" y1="110.0" x2="385.9" y2="110.0" class="vec vec-campo " marker-end="url(#F-03-1-2020-ExE-campo)" />
+<g class="fig-etq-campo"><text x="379.9" y="98.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">1</tspan></text><path d="M379.9,83.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="293.9" y1="110.0" x2="201.9" y2="110.0" class="vec vec-campo " marker-end="url(#F-03-1-2020-ExE-campo)" />
+<g class="fig-etq-campo"><text x="195.9" y="98.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">2</tspan></text><path d="M195.9,83.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="82.0" cy="110.0" r="13" class="fig-carga fig-carga-pos"/><text x="82.0" y="116.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="82.0" y="142.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">5 µC (0, 0)</text>
+<circle cx="458.0" cy="110.0" r="13" class="fig-carga fig-carga-pos"/><text x="458.0" y="116.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="458.0" y="142.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">3 µC (2, 0)</text>
+<circle cx="293.9" cy="110.0" r="4" class="fig-punto"/><text x="293.9" y="96.0" class="fig-texto fig-halo" text-anchor="middle">P</text></svg>

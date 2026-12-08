@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" role="img" aria-labelledby="F-13-2-curva-t F-13-2-curva-d" class="fig">
+<title id="F-13-2-curva-t">Energía de enlace por nucleón frente al número másico</title><desc id="F-13-2-curva-d">Curva que sube muy deprisa desde el hidrógeno, con un pico en el helio 4, alcanza un máximo de unos 8,8 megaelectronvoltios cerca del hierro 56 y baja suavemente hasta unos 7,6 en el uranio. La fusión de núcleos ligeros y la fisión de los pesados avanzan hacia el máximo.</desc><defs><marker id="F-13-2-curva-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-curva-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-curva-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-curva-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-curva-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-curva-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-curva-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-curva-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-curva-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="62.0" y1="220.0" x2="539.8" y2="220.0" class="fig-rejilla"/>
+<text x="54.0" y="224.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">2</text>
+<line x1="62.0" y1="170.0" x2="539.8" y2="170.0" class="fig-rejilla"/>
+<text x="54.0" y="174.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">4</text>
+<line x1="62.0" y1="120.0" x2="539.8" y2="120.0" class="fig-rejilla"/>
+<text x="54.0" y="124.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">6</text>
+<line x1="62.0" y1="70.0" x2="539.8" y2="70.0" class="fig-rejilla"/>
+<text x="54.0" y="74.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">8</text>
+<line x1="159.5" y1="270.0" x2="159.5" y2="275.0" class="fig-eje"/>
+<text x="159.5" y="290.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">50</text>
+<line x1="257.0" y1="270.0" x2="257.0" y2="275.0" class="fig-eje"/>
+<text x="257.0" y="290.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">100</text>
+<line x1="354.5" y1="270.0" x2="354.5" y2="275.0" class="fig-eje"/>
+<text x="354.5" y="290.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">150</text>
+<line x1="452.0" y1="270.0" x2="452.0" y2="275.0" class="fig-eje"/>
+<text x="452.0" y="290.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">200</text>
+<line x1="62.0" y1="270.0" x2="549.5" y2="270.0" class="vec vec-cota " marker-end="url(#F-13-2-curva-cota)" />
+<line x1="62.0" y1="270.0" x2="62.0" y2="20.0" class="vec vec-cota " marker-end="url(#F-13-2-curva-cota)" />
+<text x="549.5" y="308.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">número másico A</text>
+<text x="68.0" y="22.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">E<tspan dy="4" font-size="75%">b</tspan><tspan dy="-4">&#8203;</tspan>/A (MeV por nucleón)</text>
+<polyline points="64.0,270.0 65.9,242.2 67.8,205.8 69.8,93.2 73.7,136.8 75.7,129.8 79.5,108.5 81.5,108.0 85.4,78.0 89.3,83.0 93.2,70.5 101.0,69.3 108.8,63.5 116.6,58.8 124.4,57.8 140.0,56.2 171.2,50.3 182.9,50.3 184.8,51.2 225.8,52.0 253.1,54.0 296.0,57.5 319.4,59.2 342.8,62.5 420.8,69.8 446.1,72.0 467.6,73.2 520.2,80.2 526.1,80.8" class="fig-curva" />
+<circle cx="65.9" cy="242.2" r="4.5" class="fig-punto" />
+<text x="74.9" y="248.2" class="fig-texto fig-pequena fig-halo" text-anchor="start">²H</text>
+<circle cx="69.8" cy="93.2" r="4.5" class="fig-punto" />
+<text x="71.8" y="83.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">⁴He</text>
+<circle cx="171.2" cy="50.3" r="4.5" class="fig-punto" />
+<text x="171.2" y="40.3" class="fig-texto fig-pequena fig-halo" text-anchor="middle">⁵⁶Fe (máximo)</text>
+<circle cx="520.2" cy="80.2" r="4.5" class="fig-punto" />
+<text x="518.2" y="68.2" class="fig-texto fig-pequena fig-halo" text-anchor="end">²³⁵U</text>
+<line x1="89.3" y1="180.0" x2="155.6" y2="180.0" class="vec vec-vel " marker-end="url(#F-13-2-curva-vel)" />
+<text x="120.5" y="200.0" class="fig-texto fig-halo" text-anchor="middle">fusión</text>
+<line x1="500.8" y1="140.0" x2="305.8" y2="140.0" class="vec vec-fuerza " marker-end="url(#F-13-2-curva-fuerza)" />
+<text x="403.2" y="160.0" class="fig-texto fig-halo" text-anchor="middle">fisión</text>
+<text x="280.0" y="326.0" class="fig-nota fig-halo" text-anchor="middle">Se libera energía al acercarse al máximo: los productos están más ligados.</text></svg>

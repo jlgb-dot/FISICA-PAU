@@ -1,0 +1,251 @@
+[
+ {
+  "id": "W-13-01",
+  "tema": "13",
+  "leccion": "13-1",
+  "pregunta": "¿Por qué no se sabe cuándo se desintegrará un núcleo, pero sí cuántos quedarán?",
+  "etiquetas": [
+   "azar",
+   "ley de desintegración",
+   "probabilidad",
+   "semivida"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Si tiras una moneda no sabes si saldrá cara. Pero si tiras un millón, casi seguro que saldrán cerca de medio millón de caras. Con los núcleos pasa igual: cada uno va a su aire, pero son tantísimos que el conjunto se comporta de forma muy regular."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Cada núcleo tiene la **misma probabilidad** $\\lambda$ de desintegrarse en cada segundo, tenga la edad que tenga. Con $N$ núcleos, en un tiempo $dt$ se desintegran en promedio $\\lambda N\\,dt$:"
+    },
+    {
+     "t": "formula",
+     "latex": "dN=-\\lambda N\\,dt\\ \\Rightarrow\\ N=N_0e^{-\\lambda t}"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La ley da el **valor medio**. Las fluctuaciones son del orden de $\\sqrt N$: con $10^{20}$ núcleos son de una parte en $10^{10}$, pero si solo quedan 10 núcleos la curva real es una escalera irregular. Que el azar sea intrínseco, y no ignorancia nuestra, es una predicción de la mecánica cuántica."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-13-1-01"
+  ],
+  "figura": "F-13-1-simulador",
+  "verificacion": null
+ },
+ {
+  "id": "W-13-02",
+  "tema": "13",
+  "leccion": "13-1",
+  "pregunta": "¿Por qué el carbono-14 sirve para fechar una momia y no un dinosaurio?",
+  "etiquetas": [
+   "datación",
+   "carbono-14",
+   "arqueología",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El carbono-14 es como un reloj de arena que empieza a vaciarse cuando un ser vivo muere. Para una momia queda bastante arena arriba y se puede medir. En un dinosaurio el reloj se vació hace muchísimo: no queda ni un grano."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Su periodo es de 5730 años. A los 10 periodos queda un 0,098 % y la medida ya es muy difícil: el límite práctico está en unos 50 000 años. Un dinosaurio murió hace más de 65 millones de años, unos 11344 periodos."
+    },
+    {
+     "t": "p",
+     "texto": "Para las rocas se usan isótopos de periodo larguísimo, como el uranio-238 (4500 millones de años)."
+    },
+    {
+     "t": "figura",
+     "ref": "F-13-1-carbono"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Tras 11344 periodos, la fracción restante sería del orden de $10^{-3415}$: ni un solo átomo de toda la Tierra. Además el método supone conocida la proporción atmosférica inicial, que ha variado; por eso se calibra con anillos de árboles y estalagmitas."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-Sup1A-D-b2",
+   "P-13-1-03"
+  ],
+  "figura": "F-13-1-carbono",
+  "verificacion": "verif/porque_13-1.py"
+ },
+ {
+  "id": "W-13-03",
+  "tema": "13",
+  "leccion": "13-1",
+  "pregunta": "¿Por qué una hoja de papel detiene las partículas alfa y para los rayos gamma hace falta plomo?",
+  "etiquetas": [
+   "alfa",
+   "gamma",
+   "penetración",
+   "ionización"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La partícula alfa es como una bola de bolos entre bolos: choca con todo y enseguida se queda sin fuerzas. El rayo gamma es como una bala finísima que casi siempre pasa entre los bolos sin tocarlos; hace falta una pared muy gruesa y apretada para acabar parándolo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La α tiene carga $+2e$ y va relativamente despacio: **ioniza** muchísimos átomos en muy poco camino y pierde su energía enseguida. La β (carga $-e$, mucho más ligera y rápida) llega más lejos. La γ **no tiene carga**: solo interacciona de vez en cuando."
+    },
+    {
+     "t": "figura",
+     "ref": "F-13-1-penetracion"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La intensidad de un haz γ no cae a cero en un espesor fijo, sino exponencialmente, $I=I_0e^{-\\mu x}$: se habla de «espesor de semirreducción». Los materiales densos y de $Z$ alto, como el plomo, tienen muchos electrones por unidad de volumen y por eso frenan mejor."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-13-1-02",
+   "2024-SupB-D1-a"
+  ],
+  "figura": "F-13-1-penetracion",
+  "verificacion": null
+ },
+ {
+  "id": "W-13-04",
+  "tema": "13",
+  "leccion": "13-2",
+  "pregunta": "¿Por qué un núcleo pesa menos que sus piezas por separado?",
+  "etiquetas": [
+   "defecto de masa",
+   "energía de enlace",
+   "E = mc²"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Cuando las piezas se juntan en un núcleo sueltan mucha energía, como una piedra que cae y hace ruido al llegar abajo. La energía pesa: al perderla, el conjunto pesa un poquito menos. Para volver a separarlas habría que devolverles esa energía."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Al formarse el núcleo, la interacción fuerte hace trabajo y el sistema pasa a un estado de **menor energía**; la diferencia se emite. Como $E=mc^2$, menos energía es menos masa:"
+    },
+    {
+     "t": "formula",
+     "latex": "E_b=\\big(Zm_p+Nm_n-m_{núcleo}\\big)c^2"
+    },
+    {
+     "t": "figura",
+     "ref": "F-13-2-defecto"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La masa de un sistema ligado incluye su energía interna: no es la suma de las masas de sus partes. Pasa también en átomos y moléculas (13,6 eV en el hidrógeno), pero ahí el defecto es de una parte en $10^8$; en el núcleo, de casi un 1 %. En el propio protón, casi toda la masa es energía de los quarks y gluones que lo forman."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-TitB-D-b1"
+  ],
+  "figura": "F-13-2-defecto",
+  "verificacion": null
+ },
+ {
+  "id": "W-13-05",
+  "tema": "13",
+  "leccion": "13-2",
+  "pregunta": "¿Por qué dan energía tanto romper núcleos como unirlos?",
+  "etiquetas": [
+   "fisión",
+   "fusión",
+   "curva de estabilidad"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Imagina un valle: los núcleos medianos, como el hierro, están en el fondo. Los muy pequeños están en una ladera y los muy grandes en la otra. Bajar al fondo desde cualquiera de los dos lados suelta energía: los pequeños juntándose y los grandes partiéndose."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Lo que importa es la energía de enlace **por nucleón**, máxima cerca del hierro. Cualquier reacción que acerque los núcleos a ese máximo libera energía: fusionar ligeros o fisionar pesados."
+    },
+    {
+     "t": "figura",
+     "ref": "F-13-2-curva"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La forma de la curva sale de una competición: cada nucleón atrae solo a sus vecinos (energía proporcional a $A$), los de la superficie tienen menos vecinos (penaliza a los ligeros) y la repulsión entre protones crece como $Z^2$ (penaliza a los pesados). Por eso las estrellas no fabrican por fusión elementos más pesados que el hierro: se forman en explosiones y choques de estrellas de neutrones."
+    }
+   ]
+  },
+  "sale_en": [
+   "2024-ResB-D1-a"
+  ],
+  "figura": "F-13-2-curva",
+  "verificacion": null
+ },
+ {
+  "id": "W-13-06",
+  "tema": "13",
+  "leccion": "13-2",
+  "pregunta": "¿Por qué no salen disparados los protones del núcleo, si se repelen?",
+  "etiquetas": [
+   "interacción fuerte",
+   "repulsión",
+   "interacciones fundamentales"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Los protones se empujan con fuerza, pero hay un «pegamento» mucho más fuerte que los sujeta. Ese pegamento solo funciona cuando están casi tocándose: separa un poco las piezas y deja de actuar."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Dos protones a $2\\cdot10^{-15}$ m se repelen con unos 58 N (¡el peso de 6 kg sobre una partícula!). La **interacción nuclear fuerte** es aún más intensa a esa distancia y atrae a protones y neutrones por igual. La gravedad no pinta nada: es unas $10^{36}$ veces más débil que la repulsión eléctrica."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La fuerza entre nucleones es un efecto residual de la interacción fuerte entre quarks. Es de corto alcance (se «satura»), mientras que la repulsión de Coulomb actúa entre todos los pares de protones. En núcleos grandes se necesitan neutrones de más, que aportan atracción sin repulsión, y a partir del plomo y el bismuto ya no hay núcleos estables."
+    }
+   ]
+  },
+  "sale_en": [
+   "2021-OrdSup-D2-a"
+  ],
+  "figura": "F-13-2-curva",
+  "verificacion": "verif/porque_13-2.py"
+ }
+]

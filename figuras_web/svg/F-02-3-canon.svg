@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="F-02-3-canon-t F-02-3-canon-d" class="fig">
+<title id="F-02-3-canon-t">El cañón de Newton</title><desc id="F-02-3-canon-d">Una montaña en lo alto de la Tierra con un cañón que dispara en horizontal. Las balas lentas caen cerca; las más rápidas, más lejos; con la velocidad suficiente la bala describe una órbita circular alrededor de la Tierra y nunca llega al suelo.</desc><defs><marker id="F-02-3-canon-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker></defs>
+<circle cx="300" cy="300" r="150" class="fig-tierra"/>
+<text x="300" y="306" class="fig-texto fig-texto-claro" text-anchor="middle">Tierra</text>
+<polygon points="274,158 326,158 300,120" class="fig-monte"/>
+<polyline points="300.0,120.0 300.7,120.0 304.5,120.3 307.4,120.7 310.4,121.3 313.4,122.1 316.3,123.1 319.2,124.4 322.1,125.8 325.0,127.4 327.8,129.3 330.6,131.3 333.4,133.6 336.1,136.0 338.8,138.7 341.4,141.7 343.4,144.0 345.3,146.5 347.1,149.1 348.9,151.9 350.7,154.8 352.4,157.8" class="fig-tray"/>
+<circle cx="352.4" cy="157.8" r="4" class="fig-punto"/>
+<text x="360.4" y="161.8" class="fig-texto fig-pequena">lenta</text>
+<polyline points="300.0,120.0 301.1,120.0 304.5,120.1 307.8,120.3 311.2,120.7 314.5,121.1 317.8,121.7 321.2,122.3 324.5,123.1 327.7,124.0 331.0,125.0 334.3,126.1 337.5,127.4 340.7,128.7 343.9,130.2 347.0,131.7 350.2,133.4 353.2,135.2 356.3,137.1 359.3,139.1 362.3,141.3 365.2,143.5 368.0,145.9 370.9,148.4 373.6,151.0 376.3,153.7 379.0,156.5 381.6,159.5 384.1,162.6 386.5,165.8 388.9,169.1 391.2,172.5 393.4,176.0 395.5,179.7 397.5,183.5 399.4,187.4" class="fig-tray"/>
+<circle cx="399.4" cy="187.4" r="4" class="fig-punto"/>
+<text x="407.4" y="191.4" class="fig-texto fig-pequena">más rápida</text>
+<polyline points="300.0,120.0 301.3,120.0 305.4,120.1 309.4,120.3 313.4,120.7 317.4,121.1 321.4,121.7 325.4,122.3 329.4,123.1 333.3,124.0 337.2,125.0 341.1,126.1 345.0,127.3 348.9,128.7 352.7,130.1 356.5,131.6 360.2,133.3 363.9,135.0 367.6,136.9 371.2,138.9 374.8,141.0 378.3,143.2 381.8,145.4 385.2,147.8 388.6,150.3 391.9,152.9 395.1,155.6 398.3,158.4 401.4,161.3 404.4,164.3 407.4,167.4 410.3,170.6 413.0,173.9 415.8,177.3 418.4,180.8 420.9,184.4 423.4,188.0 425.7,191.7 428.0,195.6 430.1,199.5 432.1,203.5 433.5,206.2 434.7,208.9 435.9,211.7 437.1,214.5 438.2,217.3 439.2,220.2 440.2,223.1 441.1,226.0 442.0,229.0 442.8,232.0 443.6,235.0 444.3,238.1 444.9,241.1 445.5,244.2 446.1,247.3 446.5,250.5 446.9,253.6 447.3,256.8 447.5,260.0 447.7,263.2 447.9,266.5 447.9,269.7 447.9,273.0 447.9,276.3" class="fig-tray"/>
+<circle cx="447.9" cy="276.3" r="4" class="fig-punto"/>
+<text x="455.9" y="280.3" class="fig-texto fig-pequena">aún más</text>
+<circle cx="300" cy="300" r="180" class="fig-orbita"/>
+<text x="114" y="300" class="fig-texto fig-pequena" text-anchor="end">órbita: nunca</text><text x="114" y="318" class="fig-texto fig-pequena" text-anchor="end">llega al suelo</text>
+<line x1="300.0" y1="120.0" x2="370.0" y2="120.0" class="vec vec-vel" marker-end="url(#F-02-3-canon-vel)" />
+<g class="fig-etq-vel"><text x="374.0" y="125.0" class="fig-texto fig-etq-vel">v</text><path d="M374.0,110.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g></svg>

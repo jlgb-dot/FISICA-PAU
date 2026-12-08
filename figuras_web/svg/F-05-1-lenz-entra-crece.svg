@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 312" role="img" aria-labelledby="F-05-1-lenz-entra-crece-t F-05-1-lenz-entra-crece-d" class="fig">
+<title id="F-05-1-lenz-entra-crece-t">Lenz: campo entrante que aumenta</title><desc id="F-05-1-lenz-entra-crece-d">Espira vista de frente. El campo externo entra en el papel y su módulo aumenta. Por la ley de Lenz el campo inducido se opone a esa variación: sale del papel. La regla de la mano derecha da una corriente antihoraria.</desc><defs><marker id="F-05-1-lenz-entra-crece-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-lenz-entra-crece-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-lenz-entra-crece-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-lenz-entra-crece-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-lenz-entra-crece-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-lenz-entra-crece-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-05-1-lenz-entra-crece-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-05-1-lenz-entra-crece-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-05-1-lenz-entra-crece-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<circle cx="200" cy="160" r="96" class="fig-espira"/>
+<g opacity=".55">
+<circle cx="156.0" cy="116.0" r="6" class="fig-Bmarca"/><path d="M152.3,112.3 L159.7,119.7 M159.7,112.3 L152.3,119.7" class="fig-Bmarca"/>
+<circle cx="200.0" cy="116.0" r="6" class="fig-Bmarca"/><path d="M196.3,112.3 L203.7,119.7 M203.7,112.3 L196.3,119.7" class="fig-Bmarca"/>
+<circle cx="244.0" cy="116.0" r="6" class="fig-Bmarca"/><path d="M240.3,112.3 L247.7,119.7 M247.7,112.3 L240.3,119.7" class="fig-Bmarca"/>
+<circle cx="156.0" cy="160.0" r="6" class="fig-Bmarca"/><path d="M152.3,156.3 L159.7,163.7 M159.7,156.3 L152.3,163.7" class="fig-Bmarca"/>
+<circle cx="200.0" cy="160.0" r="6" class="fig-Bmarca"/><path d="M196.3,156.3 L203.7,163.7 M203.7,156.3 L196.3,163.7" class="fig-Bmarca"/>
+<circle cx="244.0" cy="160.0" r="6" class="fig-Bmarca"/><path d="M240.3,156.3 L247.7,163.7 M247.7,156.3 L240.3,163.7" class="fig-Bmarca"/>
+<circle cx="156.0" cy="204.0" r="6" class="fig-Bmarca"/><path d="M152.3,200.3 L159.7,207.7 M159.7,200.3 L152.3,207.7" class="fig-Bmarca"/>
+<circle cx="200.0" cy="204.0" r="6" class="fig-Bmarca"/><path d="M196.3,200.3 L203.7,207.7 M203.7,200.3 L196.3,207.7" class="fig-Bmarca"/>
+<circle cx="244.0" cy="204.0" r="6" class="fig-Bmarca"/><path d="M240.3,200.3 L247.7,207.7 M247.7,200.3 L240.3,207.7" class="fig-Bmarca"/>
+</g>
+<path d="M303.4,122.4 L299.7,113.5 L295.3,105.0 L290.1,96.9 L284.3,89.3 L277.8,82.2 L270.7,75.7 L263.1,69.9 L255.0,64.7 L246.5,60.3 L237.6,56.6 L228.5,53.7" class="vec vec-I" marker-end="url(#F-05-1-lenz-entra-crece-I)"/>
+<path d="M96.6,197.6 L100.3,206.5 L104.7,215.0 L109.9,223.1 L115.7,230.7 L122.2,237.8 L129.3,244.3 L136.9,250.1 L145.0,255.3 L153.5,259.7 L162.4,263.4 L171.5,266.3" class="vec vec-I" marker-end="url(#F-05-1-lenz-entra-crece-I)"/>
+<g class="fig-etq-I"><text x="320.0" y="120.0" class="fig-texto fig-etq-I">I<tspan baseline-shift="sub" font-size="70%">ind</tspan></text></g>
+<circle cx="360.0" cy="80.0" r="11" class="fig-Bmarca"/><path d="M353.2,73.2 L366.8,86.8 M366.8,73.2 L353.2,86.8" class="fig-Bmarca"/>
+<text x="380.0" y="85.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">B externo</text>
+<text x="350.0" y="106.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">entra en el papel</text>
+<text x="350.0" y="124.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y aumenta</text>
+<circle cx="360.0" cy="180.0" r="11" class="fig-Bmarca"/><circle cx="360.0" cy="180.0" r="3.3" class="fig-Bmarca-punto"/>
+<text x="380.0" y="185.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">B inducido</text>
+<text x="350.0" y="206.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">sale del papel</text>
+<text x="200.0" y="300.0" class="fig-texto fig-halo" text-anchor="middle">corriente antihoraria</text></svg>

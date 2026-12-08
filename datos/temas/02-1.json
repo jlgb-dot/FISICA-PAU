@@ -1,0 +1,317 @@
+{
+ "id": "02-1",
+ "tema": "02",
+ "bloque": "A",
+ "titulo": "Leyes de Kepler y momento angular",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato02campgravitatorio, págs. [82]-[89] (leyes de Kepler, momento lineal y angular, momento de una fuerza, conservación)",
+ "duracion_min": 35,
+ "prerrequisitos": [
+  "00",
+  "01c-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Leyes de Kepler (1.ª y 2.ª cualitativas; 3.ª deducida para órbitas circulares)",
+   "Momento angular **de una partícula**: $\\vec L=\\vec r\\times m\\vec v$",
+   "Momento de una fuerza; fuerzas centrales y conservación del momento angular",
+   "Consecuencias en el movimiento orbital: órbita plana, 2.ª ley, perihelio y afelio"
+  ],
+  "no_se_exige": [
+   "Momento angular de sólidos (momento de inercia)",
+   "Órbitas elípticas cuantitativas (más allá de perihelio y afelio)"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "La gravedad tira siempre hacia el Sol, así que no puede hacer «girar más» a un planeta: su **momento angular se conserva**, y por eso va más rápido cuando está cerca y más despacio cuando está lejos."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Una patinadora que gira y encoge los brazos va más rápido; si los abre, más despacio. Nadie la empuja de lado: conserva su «cantidad de giro». Un planeta que se acerca al Sol es la patinadora encogiendo los brazos."
+    }
+   ],
+   "donde_falla": "La patinadora es un cuerpo extenso que cambia su forma (su momento de inercia); el planeta es una partícula que cambia su distancia al Sol. Y la relación sencilla $r\\,v=$ constante solo vale donde la velocidad es perpendicular al radio (perihelio y afelio).",
+   "figura": "F-02-1-elipse"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Momento angular **de una partícula** (es el único cálculo que se pide), su relación con las fuerzas centrales y las consecuencias de su conservación en las órbitas. Las leyes de Kepler, aplicadas a sistemas orbitales."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Leyes de Kepler** (empíricas, a partir de las observaciones de Tycho Brahe):"
+   },
+   {
+    "t": "lista",
+    "items": [
+     "**1.ª** Los planetas describen **elipses** con el Sol en uno de sus focos. Punto más cercano: perihelio; más lejano: afelio.",
+     "**2.ª** El radio vector barre **áreas iguales en tiempos iguales**: el planeta va más rápido cerca del Sol.",
+     "**3.ª** $T^2\\propto r^3$: el cuadrado del periodo es proporcional al cubo del radio (semieje) de la órbita. La constante solo depende del astro central."
+    ],
+    "ordenada": false
+   },
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "La 3.ª ley se deduce",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "En el examen, la 3.ª ley de Kepler **hay que deducirla** antes de usarla (§4.2). La deducción está en la lección 02-3 y en [Extras › Deducciones](#/extras/deducciones?d=kepler3)."
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-02-1-elipse"
+   },
+   {
+    "t": "p",
+    "texto": "**2. Momento lineal y momento angular de una partícula.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec p=m\\vec v\\qquad \\vec L=\\vec r\\times\\vec p=\\vec r\\times m\\vec v\\qquad L=m\\,r\\,v\\sin\\theta",
+    "simbolos": [
+     {
+      "s": "\\vec L",
+      "que": "momento angular respecto al origen elegido",
+      "unidad": "kg m² s⁻¹"
+     },
+     {
+      "s": "\\theta",
+      "que": "ángulo entre $\\vec r$ y $\\vec v$",
+      "unidad": "°"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "$\\vec L$ es perpendicular al plano que forman $\\vec r$ y $\\vec v$ (regla de la mano derecha). Depende del punto respecto al que se calcula."
+   },
+   {
+    "t": "figura",
+    "ref": "F-02-1-L"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Momento de una fuerza y conservación.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec M=\\vec r\\times\\vec F\\qquad \\vec M=\\frac{d\\vec L}{dt}"
+   },
+   {
+    "t": "p",
+    "texto": "Una **fuerza central** (dirigida siempre hacia un punto fijo, como la gravedad del Sol) tiene momento nulo respecto a ese punto: $\\vec L$ se conserva. Consecuencias:"
+   },
+   {
+    "t": "lista",
+    "items": [
+     "La órbita es **plana** ($\\vec L$ no cambia de dirección).",
+     "Se cumple la **2.ª ley de Kepler** (el área barrida por unidad de tiempo es $L/2m$).",
+     "En perihelio y afelio ($\\vec v\\perp\\vec r$): $r_P\\,v_P=r_A\\,v_A$, así que $v_P>v_A$."
+    ],
+    "ordenada": false
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "2.ª ley de Kepler",
+    "texto": "**«Cerca, corre; lejos, pasea».**"
+   },
+   {
+    "para": "Conservación",
+    "texto": "**«Fuerza central, giro conservado»**: si $\\vec F\\parallel\\vec r$, $\\vec M=0$ y $\\vec L$ constante."
+   },
+   {
+    "para": "Módulo de L",
+    "texto": "**«m-r-v-seno»**: $L=m\\,r\\,v\\sin\\theta$; el seno del ángulo entre $\\vec r$ y $\\vec v$.",
+    "por_que_funciona": "Si $\\vec v\\parallel\\vec r$, no hay giro: $L=0$."
+   },
+   {
+    "para": "Perihelio y afelio",
+    "texto": "**«Lo que pierde de radio lo gana de velocidad»**: $r_Pv_P=r_Av_A$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Traslación ↔ rotación",
+    "cabecera": [
+     "Magnitud",
+     "Traslación",
+     "Rotación (partícula)",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Cantidad de movimiento",
+      "$\\vec p=m\\vec v$",
+      "$\\vec L=\\vec r\\times m\\vec v$",
+      "$\\vec L$ depende del punto elegido; $\\vec p$ no"
+     ],
+     [
+      "Causa del cambio",
+      "fuerza $\\vec F$",
+      "momento $\\vec M=\\vec r\\times\\vec F$",
+      "Una fuerza grande puede tener momento nulo"
+     ],
+     [
+      "Ley",
+      "$\\vec F=d\\vec p/dt$",
+      "$\\vec M=d\\vec L/dt$",
+      "—"
+     ],
+     [
+      "Conservación",
+      "si $\\sum\\vec F=\\vec 0$",
+      "si $\\sum\\vec M=\\vec 0$ (fuerza central)",
+      "Un planeta conserva $\\vec L$ aunque sobre él actúe una fuerza enorme"
+     ]
+    ],
+    "donde_falla": "En traslación, «sin fuerza, se conserva». En rotación basta con que la fuerza sea central: el planeta tiene fuerza y aun así conserva $\\vec L$ (pero no $\\vec p$)."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Usar $r_Pv_P=r_Av_A$ en cualquier punto de la órbita.",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "Solo donde $\\vec v\\perp\\vec r$; en general, $L=mrv\\sin\\theta$."
+   },
+   {
+    "error": "Dar solo el módulo de $\\vec L$ cuando se pide el vector.",
+    "coste": "−0,1",
+    "como_evitarlo": "Indica la dirección (perpendicular al plano) y el sentido (mano derecha)."
+   },
+   {
+    "error": "Aplicar la 3.ª ley de Kepler sin deducirla.",
+    "coste": "−0,25",
+    "como_evitarlo": "Dos líneas: $F_g=ma_n$ con $v=2\\pi r/T$."
+   },
+   {
+    "error": "Decir que se conserva el momento lineal del planeta.",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "La fuerza no es nula: $\\vec p$ cambia de dirección. Se conserva $\\vec L$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-02-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-02-1-02",
+    "nivel": 2
+   },
+   {
+    "ref": "2025-Sup2A-A-b2",
+    "nivel": 3,
+    "nota": "Es el **único problema del banco** (2008-2026) que pide el momento angular. Usa dos deducciones obligatorias: [3.ª ley de Kepler](#/extras/deducciones?d=kepler3) y [velocidad orbital](#/extras/deducciones?d=vorb)."
+   },
+   {
+    "ref": "P-02-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2024-ResB-A2-a"
+   },
+   {
+    "ref": "2025-Sup1B-A-a"
+   }
+  ],
+  "porque": [
+   "W-02-04",
+   "W-02-05",
+   "W-02-06"
+  ],
+  "minitest": [
+   {
+    "id": "T-02-1-01",
+    "enunciado": "Según la 2.ª ley de Kepler, un planeta va más rápido…",
+    "opciones": [
+     "en el afelio",
+     "en el perihelio",
+     "igual en toda la órbita",
+     "depende de su masa"
+    ],
+    "correcta": 1,
+    "explicacion": "Cerca del Sol tiene que barrer la misma área en menos «radio»: va más rápido."
+   },
+   {
+    "id": "T-02-1-02",
+    "enunciado": "Las unidades del momento angular en el SI son…",
+    "opciones": [
+     "kg m s⁻¹",
+     "kg m² s⁻¹",
+     "N m",
+     "kg m² s⁻²"
+    ],
+    "correcta": 1,
+    "explicacion": "$m\\cdot r\\cdot v$: kg · m · m/s = kg m² s⁻¹ (también J s)."
+   },
+   {
+    "id": "T-02-1-03",
+    "enunciado": "El momento angular de un planeta respecto al Sol se conserva porque…",
+    "opciones": [
+     "no actúa ninguna fuerza",
+     "la fuerza es central",
+     "la energía se conserva",
+     "la órbita es elíptica"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuerza central: $\\vec M=\\vec r\\times\\vec F=\\vec 0$."
+   },
+   {
+    "id": "T-02-1-04",
+    "enunciado": "Si una partícula se mueve en línea recta hacia el origen, su momento angular respecto al origen es…",
+    "opciones": [
+     "máximo",
+     "nulo",
+     "negativo",
+     "igual a su momento lineal"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\vec v\\parallel\\vec r$: $\\sin0°=0$."
+   },
+   {
+    "id": "T-02-1-05",
+    "enunciado": "Dos satélites del mismo planeta: el radio de B es 4 veces el de A. El periodo de B es…",
+    "opciones": [
+     "4 veces el de A",
+     "8 veces el de A",
+     "16 veces el de A",
+     "2 veces el de A"
+    ],
+    "correcta": 1,
+    "explicacion": "$T\\propto r^{3/2}$: $4^{3/2}=8$."
+   },
+   {
+    "id": "T-02-1-06",
+    "enunciado": "En un planeta en órbita, ¿qué se conserva?",
+    "opciones": [
+     "el momento lineal y la energía cinética",
+     "el momento angular y la energía mecánica",
+     "solo la energía cinética",
+     "la velocidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuerza central y conservativa: $\\vec L$ y $E_m$."
+   }
+  ]
+ }
+}

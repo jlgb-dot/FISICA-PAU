@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 379" role="img" aria-labelledby="F-10-1-2023-TitB-C2-t F-10-1-2023-TitB-C2-d" class="fig">
+<title id="F-10-1-2023-TitB-C2-t">Lente convergente: trazado de rayos</title><desc id="F-10-1-2023-TitB-C2-d">Lente convergente con distancia focal 10 cm y objeto a 5 cm a su izquierda. El rayo paralelo al eje se refracta pasando por el foco imagen F prima; el rayo que pasa por el centro óptico O no se desvía. Las prolongaciones, en trazo discontinuo, se cortan a 10 cm a la izquierda de la lente: imagen virtual, derecha y mayor, con aumento 2.</desc><defs><marker id="F-10-1-2023-TitB-C2-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-10-1-2023-TitB-C2-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-10-1-2023-TitB-C2-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-10-1-2023-TitB-C2-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-10-1-2023-TitB-C2-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-10-1-2023-TitB-C2-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-10-1-2023-TitB-C2-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-10-1-2023-TitB-C2-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-10-1-2023-TitB-C2-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="8" y1="219.0" x2="552" y2="219.0" class="fig-eje"/>
+<line x1="280.0" y1="115.0" x2="280.0" y2="323.0" class="fig-lente"/><path d="M271.0,124.0 L280.0,115.0 L289.0,124.0 M271.0,314.0 L280.0,323.0 L289.0,314.0" class="fig-lente"/>
+<circle cx="42.0" cy="219.0" r="4" class="fig-punto"/><text x="38.0" y="239.0" class="fig-texto fig-halo" text-anchor="middle">F</text>
+<circle cx="518.0" cy="219.0" r="4" class="fig-punto"/><text x="514.0" y="239.0" class="fig-texto fig-halo" text-anchor="middle">F′</text>
+<text x="286.0" y="237.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">O</text>
+<line x1="161.0" y1="175.0" x2="280.0" y2="175.0" class="fig-rayo"/>
+<path d="M220.5,175.0 L212.7,179.5 L212.7,170.5 z" class="punta-rayo"/>
+<line x1="280.0" y1="175.0" x2="552.0" y2="225.3" class="fig-rayo"/>
+<path d="M368.5,191.4 L360.0,194.4 L361.7,185.5 z" class="punta-rayo"/>
+<line x1="280.0" y1="175.0" x2="42.0" y2="131.0" class="fig-rayo-virtual"/>
+<line x1="161.0" y1="175.0" x2="280.0" y2="219.0" class="fig-rayo"/>
+<path d="M220.5,197.0 L211.6,198.5 L214.8,190.1 z" class="punta-rayo"/>
+<line x1="280.0" y1="219.0" x2="552.0" y2="319.6" class="fig-rayo"/>
+<path d="M364.4,250.2 L355.5,251.7 L358.7,243.3 z" class="punta-rayo"/>
+<line x1="280.0" y1="219.0" x2="42.0" y2="131.0" class="fig-rayo-virtual"/>
+<line x1="161.0" y1="175.0" x2="280.0" y2="131.0" class="fig-rayo"/>
+<path d="M220.5,153.0 L214.8,159.9 L211.6,151.5 z" class="punta-rayo"/>
+<line x1="280.0" y1="131.0" x2="552.0" y2="131.0" class="fig-rayo"/>
+<path d="M370.0,131.0 L362.2,135.5 L362.2,126.5 z" class="punta-rayo"/>
+<line x1="280.0" y1="131.0" x2="42.0" y2="131.0" class="fig-rayo-virtual"/>
+<line x1="161.0" y1="219.0" x2="161.0" y2="175.0" class="fig-objeto" marker-end="url(#F-10-1-2023-TitB-C2-obj)"/>
+<line x1="42.0" y1="219.0" x2="42.0" y2="131.0" class="fig-imagen fig-imagen-virtual" marker-end="url(#F-10-1-2023-TitB-C2-obj)"/>
+<text x="161.0" y="257.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">objeto</text>
+<text x="56.0" y="257.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">imagen virtual</text>
+<circle cx="249.1" cy="175.0" r="9" class="fig-num"/><text x="249.1" y="179.5" class="fig-num-texto fig-halo" text-anchor="middle">1</text>
+<circle cx="222.9" cy="197.9" r="9" class="fig-num"/><text x="222.9" y="202.4" class="fig-num-texto fig-halo" text-anchor="middle">2</text>
+<circle cx="261.0" cy="138.0" r="9" class="fig-num"/><text x="261.0" y="142.5" class="fig-num-texto fig-halo" text-anchor="middle">3</text>
+<text x="14.0" y="24.0" class="fig-nota fig-halo" text-anchor="start">Criterio DIN: luz →; origen en O; + a la derecha y hacia arriba</text>
+<text x="14.0" y="367.0" class="fig-nota fig-halo" text-anchor="start">s = −5 cm · s′ = −10 cm · f′ = +10 cm · A = +2</text>
+<text x="14.0" y="40.0" class="fig-nota fig-halo" text-anchor="start">la escala vertical no es la horizontal</text></svg>

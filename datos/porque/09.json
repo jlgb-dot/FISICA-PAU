@@ -1,0 +1,123 @@
+[
+ {
+  "id": "W-09-01",
+  "tema": "09",
+  "leccion": "09-1",
+  "pregunta": "¿Por qué una piscina parece menos profunda de lo que es?",
+  "etiquetas": [
+   "refracción",
+   "imagen virtual",
+   "profundidad aparente",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La luz que sube desde el fondo cambia de dirección al salir del agua. Tus ojos no lo saben y creen que ha venido en línea recta, así que colocan el fondo más arriba de donde está. ¡No te fíes para tirarte de cabeza!"
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Los rayos del fondo se alejan de la normal al pasar al aire; sus prolongaciones se cortan más arriba (imagen virtual). Mirando casi en vertical, la profundidad aparente es $h/n$: un metro de agua parece unos 75 cm."
+    },
+    {
+     "t": "figura",
+     "ref": "F-09-1-baston"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La fórmula $h'=h/n$ sale de Snell aproximando $\\operatorname{sen}\\theta\\approx\\tan\\theta$ para ángulos pequeños. Mirando muy inclinado la profundidad aparente es aún menor y las prolongaciones ya no se cortan en un único punto: la imagen deja de ser nítida (aberración)."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-09-1-02"
+  ],
+  "figura": "F-09-1-baston",
+  "verificacion": "verif/porque_09.py"
+ },
+ {
+  "id": "W-09-02",
+  "tema": "09",
+  "leccion": "09-1",
+  "pregunta": "¿Por qué sale el arco iris, y con los colores siempre en el mismo orden?",
+  "etiquetas": [
+   "dispersión",
+   "refracción",
+   "reflexión",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La luz del Sol, que parece blanca, es una mezcla de colores. Cada gota de lluvia hace de espejo y de prisma a la vez: devuelve la luz hacia ti, pero cada color sale con una inclinación un poco distinta. Por eso tienes que tener el Sol a la espalda."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "En cada gota la luz se **refracta**, se **refleja** en el fondo y vuelve a refractarse. El índice del agua depende de la frecuencia (**dispersión**): el violeta se desvía más. El rojo sale formando unos 42° con la dirección de los rayos del Sol y el violeta unos 40°, así que el rojo se ve arriba."
+    },
+    {
+     "t": "figura",
+     "ref": "F-09-1-gota"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Cada gota manda luz en muchas direcciones, pero se acumula cerca de un ángulo de desviación extremo: por eso hay un arco brillante y no un resplandor uniforme. Con dos reflexiones dentro de la gota aparece el arco secundario, más débil y con los colores invertidos."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-09-1-gota",
+  "verificacion": null
+ },
+ {
+  "id": "W-09-03",
+  "tema": "09",
+  "leccion": "09-1",
+  "pregunta": "¿Por qué brilla tanto un diamante?",
+  "etiquetas": [
+   "reflexión total",
+   "ángulo límite",
+   "dispersión",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Un diamante bien tallado es una trampa para la luz: entra por arriba, rebota varias veces por dentro como una pelota y vuelve a salir por arriba, hacia tus ojos."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Su índice es muy alto ($n=2{,}42$), así que el ángulo límite diamante-aire es pequeño: 24,4° (en el vidrio, 41,8°). Casi cualquier rayo que choca por dentro con una cara sufre **reflexión total**. Las caras se tallan para que la luz acabe saliendo por arriba."
+    },
+    {
+     "t": "figura",
+     "ref": "F-09-1-limite"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Además dispersa mucho: la diferencia de índice entre el rojo y el violeta es grande, y tras varios rebotes los colores salen separados (los «fuegos»). Una imitación de vidrio con la misma talla pierde luz por las caras de atrás."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-09-1-04"
+  ],
+  "figura": "F-09-1-limite",
+  "verificacion": "verif/porque_09.py"
+ }
+]

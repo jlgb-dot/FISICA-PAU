@@ -1,0 +1,564 @@
+{
+ "id": "06-1",
+ "tema": "06",
+ "bloque": "C",
+ "titulo": "Movimiento armónico simple",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato06mov-armon-simple, págs. [10]-[21] (ecuación como sombra de un MCU, fase inicial, velocidad y aceleración, muelle y péndulo, energía)",
+ "duracion_min": 60,
+ "prerrequisitos": [],
+ "alcance": {
+  "se_exige": [
+   "Magnitudes del MAS y su ecuación, con seno o coseno; dependencia del origen de tiempos",
+   "Posición, velocidad y aceleración y sus gráficas; **velocidad y aceleración máximas se deducen siempre**",
+   "Escribir la ecuación a partir de las condiciones iniciales",
+   "Muelle ($\\omega=\\sqrt{k/m}$) y péndulo simple",
+   "**Balance energético** en cualquier posición o instante"
+  ],
+  "no_se_exige": [
+   "Deducir la ecuación del MAS",
+   "Oscilaciones amortiguadas o forzadas y resonancia",
+   "Péndulo con ángulos grandes; péndulo físico",
+   "Asociación de muelles"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Un MAS es un vaivén en el que la fuerza tira siempre hacia el centro y **proporcionalmente a la distancia**: por eso la posición es un seno (o coseno) del tiempo y la energía pasa de potencial a cinética sin perderse."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Piensa en la **sombra de un punto que gira** en una rueda, iluminada de lado. La rueda da vueltas a ritmo constante, pero la sombra va y viene: rápida al pasar por el centro, lenta en los extremos, donde da la vuelta. Esa sombra hace exactamente un movimiento armónico simple."
+    }
+   ],
+   "donde_falla": "En la rueda algo gira de verdad; en un muelle no hay ningún círculo. El «ángulo» $\\omega t+\\varphi_0$ es una forma de contar en qué punto del vaivén estás.",
+   "figura": "F-06-1-mcu"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Magnitudes, ecuación (que **no** se deduce), su dependencia del origen de tiempos, el uso de seno o coseno y **especial atención al balance energético**. La velocidad y la aceleración máximas **se deducen siempre** (§4.2)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Qué es.** Un movimiento periódico alrededor de una posición de equilibrio en el que $a=-\\omega^2x$: la aceleración es proporcional a la separación y de sentido contrario."
+   },
+   {
+    "t": "formula",
+    "latex": "x(t)=A\\operatorname{sen}(\\omega t+\\varphi_0)\\qquad\\text{o}\\qquad x(t)=A\\cos(\\omega t+\\varphi_0')",
+    "simbolos": [
+     {
+      "s": "A",
+      "que": "amplitud (máxima separación)",
+      "unidad": "m"
+     },
+     {
+      "s": "\\omega",
+      "que": "frecuencia angular, $2\\pi f=2\\pi/T$",
+      "unidad": "rad/s"
+     },
+     {
+      "s": "\\omega t+\\varphi_0",
+      "que": "fase",
+      "unidad": "rad"
+     },
+     {
+      "s": "\\varphi_0",
+      "que": "fase inicial",
+      "unidad": "rad"
+     }
+    ],
+    "lectura": "Las dos formas son válidas: solo cambia la fase inicial en π/2."
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-mcu"
+   },
+   {
+    "t": "p",
+    "texto": "**2. Fase inicial y origen de tiempos.** Se obtiene de $x(0)$ **y** del signo de $v(0)$:"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "En $t=0$",
+     "Con seno, $\\varphi_0$",
+     "Con coseno, $\\varphi_0'$"
+    ],
+    "filas": [
+     [
+      "centro, hacia $+$",
+      "$0$",
+      "$-\\pi/2$ (o $3\\pi/2$)"
+     ],
+     [
+      "extremo $+A$",
+      "$\\pi/2$",
+      "$0$"
+     ],
+     [
+      "centro, hacia $-$",
+      "$\\pi$",
+      "$\\pi/2$"
+     ],
+     [
+      "extremo $-A$",
+      "$3\\pi/2$",
+      "$\\pi$"
+     ]
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-origen"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Velocidad y aceleración** (máximos: deducción obligatoria). Derivando $x=A\\cos(\\omega t)$:"
+   },
+   {
+    "t": "formula",
+    "latex": "v=\\frac{dx}{dt}=-A\\omega\\operatorname{sen}(\\omega t)\\qquad a=\\frac{dv}{dt}=-A\\omega^2\\cos(\\omega t)=-\\omega^2x"
+   },
+   {
+    "t": "p",
+    "texto": "$v_{\\max}=A\\omega$ (en el centro) y $a_{\\max}=A\\omega^2$ (en los extremos). En función de la posición, $v=\\pm\\omega\\sqrt{A^2-x^2}$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-graficas"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Muelle.** Ley de Hooke y segunda ley de Newton:"
+   },
+   {
+    "t": "formula",
+    "latex": "-kx=ma=-m\\omega^2x\\ \\Rightarrow\\ \\omega=\\sqrt{\\frac km},\\qquad T=2\\pi\\sqrt{\\frac mk}",
+    "simbolos": [
+     {
+      "s": "k",
+      "que": "constante elástica",
+      "unidad": "N/m"
+     },
+     {
+      "s": "m",
+      "que": "masa",
+      "unidad": "kg"
+     }
+    ],
+    "lectura": "El periodo no depende de la amplitud. En un muelle vertical vale lo mismo, midiendo x desde la posición de equilibrio."
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-muelle"
+   },
+   {
+    "t": "p",
+    "texto": "**5. Péndulo simple** (ángulos pequeños, hasta unos 15°):"
+   },
+   {
+    "t": "formula",
+    "latex": "T=2\\pi\\sqrt{\\frac Lg}",
+    "simbolos": [
+     {
+      "s": "L",
+      "que": "longitud del hilo",
+      "unidad": "m"
+     },
+     {
+      "s": "g",
+      "que": "gravedad",
+      "unidad": "m/s²"
+     }
+    ],
+    "lectura": "No depende de la masa ni de la amplitud."
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-pendulo"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Energía.** La fuerza elástica es conservativa; sin rozamiento, la energía mecánica se conserva:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\begin{gathered}E_c=\\tfrac12mv^2\\qquad E_p=\\tfrac12kx^2\\\\ E_m=E_c+E_p=\\tfrac12kA^2=\\tfrac12m\\omega^2A^2\\end{gathered}",
+    "simbolos": [
+     {
+      "s": "E_c",
+      "que": "energía cinética",
+      "unidad": "J"
+     },
+     {
+      "s": "E_p",
+      "que": "energía potencial elástica",
+      "unidad": "J"
+     }
+    ]
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Posición",
+     "$E_p$",
+     "$E_c$"
+    ],
+    "filas": [
+     [
+      "centro, $x=0$",
+      "0",
+      "$E_m$ (máxima)"
+     ],
+     [
+      "$x=\\pm A/2$",
+      "$E_m/4$",
+      "$3E_m/4$"
+     ],
+     [
+      "$x=\\pm A/\\sqrt2$",
+      "$E_m/2$",
+      "$E_m/2$"
+     ],
+     [
+      "extremos, $x=\\pm A$",
+      "$E_m$ (máxima)",
+      "0"
+     ]
+    ],
+    "titulo": "Balance en cada posición"
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-energia-x"
+   },
+   {
+    "t": "p",
+    "texto": "En función del tiempo, con $x=A\\cos\\omega t$: $E_p=E_m\\cos^2\\omega t$ y $E_c=E_m\\operatorname{sen}^2\\omega t$. Se repiten cada **medio periodo**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-energia-t"
+   },
+   {
+    "t": "figura",
+    "ref": "F-06-1-oscilador"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Deducir la ecuación del MAS, ni oscilaciones amortiguadas, forzadas o resonancia."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Seno o coseno",
+    "texto": "**«Del centro, seno; del extremo, coseno»** (saliendo hacia el lado positivo).",
+    "por_que_funciona": "$\\operatorname{sen}0=0$ y $\\cos0=1$."
+   },
+   {
+    "para": "Máximos",
+    "texto": "**«Cada derivada saca una ω»**: $A\\to A\\omega\\to A\\omega^2$."
+   },
+   {
+    "para": "Dónde son máximos",
+    "texto": "**«Rápido en el centro, apurado en los extremos»**: $v$ máx en $x=0$; $a$ máx en $x=\\pm A$."
+   },
+   {
+    "para": "Periodo del muelle",
+    "texto": "**«Más masa, más calma; más muelle, más prisa»**: $T=2\\pi\\sqrt{m/k}$."
+   },
+   {
+    "para": "Periodo del péndulo",
+    "texto": "**«Largo, lento»** y la masa no pinta nada."
+   },
+   {
+    "para": "Energía",
+    "texto": "**«Doble amplitud, cuádruple energía».**",
+    "por_que_funciona": "$E_m=\\tfrac12kA^2$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Muelle ↔ péndulo",
+    "cabecera": [
+     "Rasgo",
+     "Muelle",
+     "Péndulo simple",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Fuerza recuperadora",
+      "$-kx$",
+      "$\\approx -(mg/L)\\,x$",
+      "Solo si el ángulo es pequeño"
+     ],
+     [
+      "Periodo",
+      "$2\\pi\\sqrt{m/k}$",
+      "$2\\pi\\sqrt{L/g}$",
+      "El del muelle depende de $m$; el del péndulo no"
+     ],
+     [
+      "En la Luna",
+      "igual que en la Tierra",
+      "más lento",
+      "—"
+     ],
+     [
+      "Energía potencial",
+      "elástica",
+      "gravitatoria",
+      "—"
+     ]
+    ],
+    "donde_falla": "El muelle es armónico para cualquier amplitud (mientras cumpla Hooke); el péndulo solo para ángulos pequeños."
+   },
+   {
+    "titulo": "MAS ↔ movimiento circular uniforme",
+    "cabecera": [
+     "Rasgo",
+     "MCU",
+     "MAS (su sombra)",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Radio / amplitud",
+      "$R$",
+      "$A$",
+      "—"
+     ],
+     [
+      "$\\omega$",
+      "velocidad angular",
+      "frecuencia angular",
+      "En un muelle nada gira"
+     ],
+     [
+      "Rapidez",
+      "constante, $\\omega R$",
+      "varía entre 0 y $\\omega A$",
+      "—"
+     ],
+     [
+      "Aceleración",
+      "$\\omega^2R$ hacia el centro",
+      "$-\\omega^2x$",
+      "—"
+     ]
+    ],
+    "donde_falla": "La sombra solo conserva una componente: la rapidez del MAS no es constante."
+   }
+  ],
+  "deducciones": [
+   "vmax",
+   "amax"
+  ],
+  "errores": [
+   {
+    "error": "Calculadora en grados.",
+    "coste": "el resultado",
+    "como_evitarlo": "Comprueba RAD."
+   },
+   {
+    "error": "Usar $v_{\\max}=A\\omega$ o $a_{\\max}=A\\omega^2$ sin deducirlas.",
+    "coste": "0,25 cada una",
+    "como_evitarlo": "Una derivada, una línea."
+   },
+   {
+    "error": "Fase inicial sin mirar el sentido de la velocidad.",
+    "coste": "el apartado",
+    "como_evitarlo": "Comprueba $x(0)$ y el signo de $v(0)$."
+   },
+   {
+    "error": "Confundir la distancia entre extremos con la amplitud.",
+    "coste": "factor 2",
+    "como_evitarlo": "Entre extremos hay $2A$."
+   },
+   {
+    "error": "Creer que el periodo depende de la amplitud.",
+    "coste": "el razonamiento",
+    "como_evitarlo": "$T$ depende solo de $m$ y $k$ (o de $L$ y $g$)."
+   },
+   {
+    "error": "Repartir la energía a partes iguales en $A/2$.",
+    "coste": "el apartado",
+    "como_evitarlo": "$E_p\\propto x^2$: en $A/2$ es solo la cuarta parte."
+   },
+   {
+    "error": "Dejar la amplitud en cm al calcular energías.",
+    "coste": "factor 10⁴",
+    "como_evitarlo": "Todo al SI antes de sustituir."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-06-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2026-OrdInc-C-b2",
+    "nivel": 2,
+    "nota": "El examen más reciente de MAS."
+   },
+   {
+    "ref": "2025-Sup1B-C-b2",
+    "nivel": 2
+   },
+   {
+    "ref": "2024-SupA-C2-b",
+    "nivel": 2
+   },
+   {
+    "ref": "P-06-1-02",
+    "nivel": 2,
+    "nota": "Péndulo en otro planeta."
+   },
+   {
+    "ref": "P-06-1-03",
+    "nivel": 3,
+    "nota": "Balance de energía."
+   },
+   {
+    "ref": "P-06-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-ExtTit-C-a"
+   },
+   {
+    "ref": "2025-Sup1A-C-a"
+   },
+   {
+    "ref": "Q-06-1-01"
+   },
+   {
+    "ref": "Q-06-1-02"
+   }
+  ],
+  "porque": [
+   "W-06-01",
+   "W-06-02",
+   "W-06-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-06-1-01",
+    "enunciado": "En $x=0{,}2\\cos(5t)$ (SI), la velocidad máxima es…",
+    "opciones": [
+     "0,2 m/s",
+     "1 m/s",
+     "5 m/s",
+     "25 m/s"
+    ],
+    "correcta": 1,
+    "explicacion": "$v_{\\max}=A\\omega=0{,}2\\cdot5$."
+   },
+   {
+    "id": "T-06-1-02",
+    "enunciado": "Si se cuadruplica la masa de un oscilador de muelle, el periodo…",
+    "opciones": [
+     "se duplica",
+     "se cuadruplica",
+     "se reduce a la mitad",
+     "no cambia"
+    ],
+    "correcta": 0,
+    "explicacion": "$T\\propto\\sqrt{m}$."
+   },
+   {
+    "id": "T-06-1-03",
+    "enunciado": "La aceleración de un MAS es nula…",
+    "opciones": [
+     "en los extremos",
+     "en la posición de equilibrio",
+     "nunca",
+     "cuando la velocidad es nula"
+    ],
+    "correcta": 1,
+    "explicacion": "$a=-\\omega^2x$."
+   },
+   {
+    "id": "T-06-1-04",
+    "enunciado": "En $x=A/2$, la energía cinética es…",
+    "opciones": [
+     "$E_m/2$",
+     "$E_m/4$",
+     "$3E_m/4$",
+     "$E_m$"
+    ],
+    "correcta": 2,
+    "explicacion": "$E_p=E_m/4$."
+   },
+   {
+    "id": "T-06-1-05",
+    "enunciado": "En $t=0$ el cuerpo está en $x=-A$. Con coseno, la fase inicial es…",
+    "opciones": [
+     "0",
+     "π/2",
+     "π",
+     "3π/2"
+    ],
+    "correcta": 2,
+    "explicacion": "$\\cos\\pi=-1$."
+   },
+   {
+    "id": "T-06-1-06",
+    "enunciado": "El periodo de un péndulo simple en la Luna, respecto a la Tierra, es…",
+    "opciones": [
+     "menor",
+     "igual",
+     "mayor",
+     "depende de la masa"
+    ],
+    "correcta": 2,
+    "explicacion": "Menos $g$, más periodo."
+   },
+   {
+    "id": "T-06-1-07",
+    "enunciado": "Al duplicar la amplitud de un muelle, la energía mecánica…",
+    "opciones": [
+     "se duplica",
+     "se cuadruplica",
+     "no cambia",
+     "se reduce a la mitad"
+    ],
+    "correcta": 1,
+    "explicacion": "$E_m=\\tfrac12kA^2$."
+   },
+   {
+    "id": "T-06-1-08",
+    "enunciado": "En un periodo, la energía cinética alcanza su máximo…",
+    "opciones": [
+     "una vez",
+     "dos veces",
+     "cuatro veces",
+     "ninguna"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada vez que pasa por el centro: dos por periodo."
+   }
+  ]
+ }
+}

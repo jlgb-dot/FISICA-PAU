@@ -1,0 +1,111 @@
+[
+ {
+  "id": "W-11-01",
+  "tema": "11",
+  "leccion": "11-1",
+  "pregunta": "¿Por qué de tan poquita masa sale tantísima energía?",
+  "etiquetas": [
+   "E=mc²",
+   "masa",
+   "energía"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La masa es como energía muy, muy comprimida. El «cambio de moneda» entre las dos es enorme: por un gramo te dan la energía que gastan miles de casas en un año."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Porque el factor de conversión es $c^2=9\\cdot10^{16}$ J/kg. En las reacciones nucleares se convierte en torno a una milésima de la masa; en las químicas, una diezmilmillonésima."
+    },
+    {
+     "t": "figura",
+     "ref": "F-11-1-balanza"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La mayor parte de la masa de un protón no procede de la masa de sus quarks (que suman alrededor del 1 %), sino de la energía de la interacción fuerte que los mantiene confinados. La mayor parte de tu peso es, literalmente, energía encerrada."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-11-1-01"
+  ],
+  "figura": "F-11-1-balanza",
+  "verificacion": null
+ },
+ {
+  "id": "W-11-02",
+  "tema": "11",
+  "leccion": "11-1",
+  "pregunta": "¿Por qué nada con masa puede alcanzar la velocidad de la luz?",
+  "etiquetas": [
+   "relatividad",
+   "factor de Lorentz",
+   "extra"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Cuanto más rápido va algo, más cuesta hacerlo ir un poco más rápido. Cerca de la velocidad de la luz, cada empujoncito extra cuesta una barbaridad, y para llegar haría falta energía sin fin."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La energía total de una partícula es $E=\\gamma m c^2$, con $\\gamma=1/\\sqrt{1-v^2/c^2}$. Cuando $v\\to c$, $\\gamma\\to\\infty$: haría falta energía infinita."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La luz no tiene masa y por eso va siempre a $c$. En un acelerador, un protón con miles de veces su energía en reposo sigue yendo por debajo de $c$: la energía extra apenas cambia su velocidad."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-11-03",
+  "tema": "11",
+  "leccion": "11-1",
+  "pregunta": "¿Por qué el GPS del móvil necesita la relatividad?",
+  "etiquetas": [
+   "GPS",
+   "dilatación del tiempo",
+   "extra",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Los satélites llevan relojes muy precisos. Como van rápido y están lejos de la Tierra, su tiempo no corre exactamente igual que el nuestro. Si no se corrigiera, el mapa te situaría cada día más lejos de donde estás."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Por su velocidad, el reloj del satélite atrasa unos 7 μs al día (relatividad especial); por estar en un campo gravitatorio más débil, adelanta unos 45 μs (relatividad general). Quedan unos 38 μs al día, que a la velocidad de la luz son unos 11 km."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La corrección se hace ajustando de fábrica la frecuencia del reloj antes del lanzamiento. La cifra de kilómetros es la del error en una distancia satélite-receptor acumulado en un día; el error de posición real depende de la geometría, pero sería igualmente inaceptable."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": null,
+  "verificacion": "verif/porque_11-1.py"
+ }
+]

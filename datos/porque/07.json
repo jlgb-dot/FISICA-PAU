@@ -1,0 +1,124 @@
+[
+ {
+  "id": "W-07-01",
+  "tema": "07",
+  "leccion": "07-1",
+  "pregunta": "¿Por qué en la ola del estadio la ola da la vuelta al campo si nadie se mueve de su asiento?",
+  "etiquetas": [
+   "transporte de energía",
+   "propagación",
+   "vibración",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Cada persona solo se levanta y se sienta, un poco después que la de al lado. Lo que corre alrededor del estadio no son las personas, es el **movimiento**: «levantarse» pasa de unos a otros. Una onda es eso: algo que viaja sin que viajen las cosas."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Cada espectador hace una oscilación (sube y baja) con un pequeño retraso respecto al anterior: es exactamente la ecuación $y=A\\operatorname{sen}(\\omega t-kx)$, un MAS en cada punto con un desfase que crece con $x$. La «ola» es **transversal** (se suben en vertical y la ola avanza en horizontal) y su velocidad de propagación no tiene nada que ver con la velocidad con que se levanta cada uno."
+    },
+    {
+     "t": "figura",
+     "ref": "F-07-1-onda"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Lo que transporta una onda es **energía y cantidad de movimiento**, no materia. En una cuerda, la energía pasa de un tramo al siguiente porque cada tramo tira del vecino. En el estadio el «medio» es peculiar: cada espectador decide levantarse al ver al de al lado, así que la velocidad depende de los reflejos de la gente (unos 12 m/s, unos 20 asientos por segundo)."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-07-1-01",
+   "Q-07-1-02"
+  ],
+  "figura": "F-07-1-onda",
+  "verificacion": null
+ },
+ {
+  "id": "W-07-02",
+  "tema": "07",
+  "leccion": "07-1",
+  "pregunta": "¿Por qué oímos a alguien que habla detrás de una esquina, pero no lo vemos?",
+  "etiquetas": [
+   "difracción",
+   "longitud de onda",
+   "Huygens",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El sonido y la luz son ondas, pero de tamaños muy distintos. Las ondas del sonido son grandes, como de un palmo o de un metro, y «doblan» las esquinas. Las de la luz son diminutas, mucho más pequeñas que un pelo, y siguen en línea recta."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Es la **difracción**: una onda que encuentra un obstáculo o una abertura de tamaño parecido a su longitud de onda se abre por detrás. La voz tiene longitudes de onda de 0,17 m a 1,7 m ($\\lambda=v/f$ con 340 m/s y entre 200 y 2000 Hz), comparables a una puerta o una esquina. La luz visible tiene $\\lambda\\approx5{,}5\\cdot10^{-7}$ m: un millón de veces menor que la esquina, así que casi no se difracta."
+    },
+    {
+     "t": "figura",
+     "ref": "F-07-1-difraccion"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Según el principio de **Huygens**, cada punto de un frente de onda emite ondas secundarias; el frente siguiente es su envolvente. Si la abertura es grande, las secundarias de los bordes son una parte pequeña y el frente sigue recto. Si es del orden de $\\lambda$, solo «sobrevive» una fuente secundaria y la onda sale en semicircunferencias. La luz también se difracta, pero en rendijas de micras (por eso aparecen colores en un CD)."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-07-1-difraccion",
+  "verificacion": "verif/porque_07.py"
+ },
+ {
+  "id": "W-07-03",
+  "tema": "07",
+  "leccion": "07-1",
+  "pregunta": "¿Por qué en un terremoto llegan primero unas ondas y después otras?",
+  "etiquetas": [
+   "ondas longitudinales",
+   "ondas transversales",
+   "sismos",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Un terremoto lanza dos tipos de ondas. Unas empujan y estiran el suelo hacia delante y hacia atrás, como un muelle: son las más rápidas y llegan primero. Otras lo mueven de lado, como una cuerda que se agita: son más lentas y suelen hacer más daño."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Las **ondas P** son **longitudinales** (compresiones, como el sonido) y van a unos 7 km/s en la corteza; las **ondas S** son **transversales** y van a unos 4 km/s. A 400 km del epicentro, las S llegan unos 43 s después que las P. Midiendo ese retraso, un sismógrafo calcula la distancia al epicentro."
+    },
+    {
+     "t": "figura",
+     "ref": "F-07-1-tipos"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Las ondas transversales necesitan que el medio resista a ser «cizallado» (deformado de lado), y los líquidos no lo hacen: por eso las ondas S **no atraviesan** el núcleo externo de la Tierra, que es líquido. Esa «sombra» de ondas S fue la prueba de que el núcleo externo es líquido. La velocidad depende siempre del medio: de su rigidez y su densidad."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-ExtTit-C-b"
+  ],
+  "figura": "F-07-1-tipos",
+  "verificacion": "verif/porque_07.py"
+ }
+]

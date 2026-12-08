@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="F-10-1-div-tercio-t F-10-1-div-tercio-d" class="fig">
+<title id="F-10-1-div-tercio-t">Lente divergente con imagen de un tercio</title><desc id="F-10-1-div-tercio-d">Lente divergente de focal menos 30 centímetros con un objeto a 60 centímetros. Los tres rayos salen divergentes y sus prolongaciones se cortan a 20 centímetros a la izquierda de la lente, entre el foco imagen y la lente: imagen virtual, derecha y tres veces menor.</desc><defs><marker id="F-10-1-div-tercio-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-10-1-div-tercio-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-10-1-div-tercio-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-10-1-div-tercio-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-10-1-div-tercio-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-10-1-div-tercio-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-10-1-div-tercio-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-10-1-div-tercio-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-10-1-div-tercio-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="8" y1="190.0" x2="552" y2="190.0" class="fig-eje"/>
+<line x1="400" y1="90" x2="400" y2="290" class="fig-lente"/><path d="M391,81 L400,90 L409,81 M391,299 L400,290 L409,299" class="fig-lente"/>
+<circle cx="244.0" cy="190.0" r="4" class="fig-punto"/><text x="240.0" y="210.0" class="fig-texto fig-halo" text-anchor="middle">F′</text>
+<text x="406.0" y="208.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">O</text>
+<line x1="88.0" y1="124.0" x2="400.0" y2="124.0" class="fig-rayo"/>
+<path d="M244.0,124.0 L236.2,128.5 L236.2,119.5 z" class="punta-rayo"/>
+<line x1="400.0" y1="124.0" x2="552.0" y2="59.7" class="fig-rayo"/>
+<path d="M476.0,91.8 L470.6,99.0 L467.1,90.7 z" class="punta-rayo"/>
+<line x1="400.0" y1="124.0" x2="296.0" y2="168.0" class="fig-rayo-virtual"/>
+<line x1="88.0" y1="124.0" x2="400.0" y2="190.0" class="fig-rayo"/>
+<path d="M244.0,157.0 L235.4,159.8 L237.3,151.0 z" class="punta-rayo"/>
+<line x1="400.0" y1="190.0" x2="552.0" y2="222.2" class="fig-rayo"/>
+<path d="M476.0,206.1 L467.4,208.9 L469.3,200.1 z" class="punta-rayo"/>
+<line x1="400.0" y1="190.0" x2="296.0" y2="168.0" class="fig-rayo-virtual"/>
+<line x1="88.0" y1="124.0" x2="400.0" y2="168.0" class="fig-rayo"/>
+<path d="M244.0,146.0 L235.7,149.4 L236.9,140.5 z" class="punta-rayo"/>
+<line x1="400.0" y1="168.0" x2="552.0" y2="168.0" class="fig-rayo"/>
+<path d="M476.0,168.0 L468.2,172.5 L468.2,163.5 z" class="punta-rayo"/>
+<line x1="400.0" y1="168.0" x2="296.0" y2="168.0" class="fig-rayo-virtual"/>
+<line x1="88.0" y1="190.0" x2="88.0" y2="124.0" class="fig-objeto" marker-end="url(#F-10-1-div-tercio-obj)"/>
+<line x1="296.0" y1="190.0" x2="296.0" y2="168.0" class="fig-imagen fig-imagen-virtual" marker-end="url(#F-10-1-div-tercio-obj)"/>
+<text x="88.0" y="228.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">objeto</text>
+<text x="296.0" y="228.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">imagen virtual</text>
+<circle cx="156.6" cy="111.0" r="9" class="fig-num"/><text x="156.6" y="115.5" class="fig-num-texto fig-halo" text-anchor="middle">1</text>
+<circle cx="234.6" cy="142.0" r="9" class="fig-num"/><text x="234.6" y="146.5" class="fig-num-texto fig-halo" text-anchor="middle">2</text>
+<circle cx="312.6" cy="142.7" r="9" class="fig-num"/><text x="312.6" y="147.2" class="fig-num-texto fig-halo" text-anchor="middle">3</text>
+<text x="14.0" y="24.0" class="fig-nota fig-halo" text-anchor="start">Criterio DIN: luz →; origen en O; + a la derecha y hacia arriba</text>
+<text x="14.0" y="308.0" class="fig-nota fig-halo" text-anchor="start">s′ = −20 cm, A = +1/3 → s = −60 cm · f′ = −30 cm</text>
+<text x="14.0" y="40.0" class="fig-nota fig-halo" text-anchor="start">alturas ×4 respecto a las distancias</text></svg>

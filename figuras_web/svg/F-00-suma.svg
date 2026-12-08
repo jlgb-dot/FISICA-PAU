@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 256" role="img" aria-labelledby="F-00-suma-t F-00-suma-d" class="fig">
+<title id="F-00-suma-t">Suma de dos vectores de módulos cuatro y tres</title><desc id="F-00-suma-d">Tres casos. Con la misma dirección y sentido la resultante mide siete. Perpendiculares, la resultante es la hipotenusa y mide cinco. Con sentidos opuestos mide uno.</desc><defs><marker id="F-00-suma-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-00-suma-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-00-suma-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-00-suma-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-00-suma-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-00-suma-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-00-suma-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-00-suma-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-00-suma-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="30.0" y1="140.0" x2="126.0" y2="140.0" class="vec vec-campo " marker-end="url(#F-00-suma-campo)" />
+<line x1="126.0" y1="140.0" x2="198.0" y2="140.0" class="vec vec-vel " marker-end="url(#F-00-suma-vel)" />
+<line x1="30.0" y1="170.0" x2="198.0" y2="170.0" class="vec vec-fuerza vec-resultante" marker-end="url(#F-00-suma-fuerza)" />
+<text x="78.0" y="132.0" class="fig-texto fig-halo" text-anchor="middle">4</text>
+<text x="162.0" y="132.0" class="fig-texto fig-halo" text-anchor="middle">3</text>
+<text x="78.0" y="52.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">Misma dirección y sentido</text>
+<text x="78.0" y="214.0" class="fig-texto fig-halo" text-anchor="middle">R = 7</text>
+<line x1="240.0" y1="170.0" x2="336.0" y2="170.0" class="vec vec-campo " marker-end="url(#F-00-suma-campo)" />
+<line x1="336.0" y1="170.0" x2="336.0" y2="98.0" class="vec vec-vel " marker-end="url(#F-00-suma-vel)" />
+<line x1="240.0" y1="170.0" x2="336.0" y2="98.0" class="vec vec-fuerza vec-resultante" marker-end="url(#F-00-suma-fuerza)" />
+<text x="288.0" y="190.0" class="fig-texto fig-halo" text-anchor="middle">4</text>
+<text x="344.0" y="140.0" class="fig-texto fig-halo" text-anchor="start">3</text>
+<text x="288.0" y="52.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">Perpendiculares</text>
+<text x="288.0" y="214.0" class="fig-texto fig-halo" text-anchor="middle">R = 5</text>
+<line x1="420.0" y1="130.0" x2="516.0" y2="130.0" class="vec vec-campo " marker-end="url(#F-00-suma-campo)" />
+<line x1="516.0" y1="152.0" x2="444.0" y2="152.0" class="vec vec-vel " marker-end="url(#F-00-suma-vel)" />
+<line x1="420.0" y1="176.0" x2="444.0" y2="176.0" class="vec vec-fuerza vec-resultante" marker-end="url(#F-00-suma-fuerza)" />
+<text x="468.0" y="122.0" class="fig-texto fig-halo" text-anchor="middle">4</text>
+<text x="524.0" y="157.0" class="fig-texto fig-halo" text-anchor="start">3</text>
+<text x="468.0" y="52.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">Sentidos opuestos</text>
+<text x="468.0" y="214.0" class="fig-texto fig-halo" text-anchor="middle">R = 1</text>
+<text x="280.0" y="24.0" class="fig-texto fig-halo" text-anchor="middle">4 + 3 puede dar cualquier valor entre 1 y 7</text>
+<text x="280.0" y="244.0" class="fig-nota fig-halo" text-anchor="middle">La resultante (trazo grueso) depende del ángulo, no solo de los módulos.</text></svg>

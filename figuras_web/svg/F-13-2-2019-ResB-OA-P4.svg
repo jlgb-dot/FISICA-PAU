@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" role="img" aria-labelledby="F-13-2-2019-ResB-OA-P4-t F-13-2-2019-ResB-OA-P4-d" class="fig">
+<title id="F-13-2-2019-ResB-OA-P4-t">Fisión de 1 kg de uranio-235</title><desc id="F-13-2-2019-ResB-OA-P4-d">Arriba, la reacción con el número másico y el atómico de cada núcleo y la comprobación de que ambos se conservan. Abajo, dos barras de masa: la de los productos es menor y la diferencia es la energía liberada. Después se multiplica por el número de núcleos que hay en un kilogramo.</desc><defs><marker id="F-13-2-2019-ResB-OA-P4-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-2019-ResB-OA-P4-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-2019-ResB-OA-P4-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-2019-ResB-OA-P4-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-2019-ResB-OA-P4-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-2019-ResB-OA-P4-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-2019-ResB-OA-P4-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-2019-ResB-OA-P4-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-2019-ResB-OA-P4-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="46.0" y="18.0" width="64.0" height="56.0" rx="8" class="fig-bloque"/>
+<text x="92.0" y="53.0" class="fig-texto fig-halo" text-anchor="middle">U</text>
+<text x="76.0" y="38.0" class="fig-pequena" text-anchor="end">235</text>
+<text x="76.0" y="63.0" class="fig-pequena" text-anchor="end">92</text>
+<text x="122.0" y="52.0" class="fig-texto fig-halo" text-anchor="middle">+</text>
+<rect x="134.0" y="18.0" width="64.0" height="56.0" rx="8" class="fig-bloque"/>
+<text x="180.0" y="53.0" class="fig-texto fig-halo" text-anchor="middle">n</text>
+<text x="164.0" y="38.0" class="fig-pequena" text-anchor="end">1</text>
+<text x="164.0" y="63.0" class="fig-pequena" text-anchor="end">0</text>
+<line x1="208.0" y1="46.0" x2="242.0" y2="46.0" class="vec vec-cota " marker-end="url(#F-13-2-2019-ResB-OA-P4-cota)" />
+<rect x="252.0" y="18.0" width="64.0" height="56.0" rx="8" class="fig-bloque"/>
+<text x="298.0" y="53.0" class="fig-texto fig-halo" text-anchor="middle">Ba</text>
+<text x="282.0" y="38.0" class="fig-pequena" text-anchor="end">141</text>
+<text x="282.0" y="63.0" class="fig-pequena" text-anchor="end">56</text>
+<text x="328.0" y="52.0" class="fig-texto fig-halo" text-anchor="middle">+</text>
+<rect x="340.0" y="18.0" width="64.0" height="56.0" rx="8" class="fig-bloque"/>
+<text x="386.0" y="53.0" class="fig-texto fig-halo" text-anchor="middle">Kr</text>
+<text x="370.0" y="38.0" class="fig-pequena" text-anchor="end">92</text>
+<text x="370.0" y="63.0" class="fig-pequena" text-anchor="end">36</text>
+<text x="416.0" y="52.0" class="fig-texto fig-halo" text-anchor="middle">+</text>
+<text x="446.0" y="52.0" class="fig-texto fig-halo" text-anchor="end">3</text>
+<rect x="450.0" y="18.0" width="64.0" height="56.0" rx="8" class="fig-bloque"/>
+<text x="496.0" y="53.0" class="fig-texto fig-halo" text-anchor="middle">n</text>
+<text x="480.0" y="38.0" class="fig-pequena" text-anchor="end">1</text>
+<text x="480.0" y="63.0" class="fig-pequena" text-anchor="end">0</text>
+<text x="280.0" y="104.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">A:  235 + 1 = 141 + 92 + 3·1  (= 236)</text>
+<text x="280.0" y="122.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">Z:  92 + 0 = 56 + 36 + 3·0  (= 92)</text>
+<line x1="90.0" y1="280.0" x2="400.0" y2="280.0" class="fig-eje" />
+<rect x="120.0" y="150.0" width="86.0" height="130.0" rx="0" class="fig-barra"/>
+<rect x="280.0" y="182.0" width="86.0" height="98.0" rx="0" class="fig-barra"/>
+<rect x="280.0" y="150.0" width="86.0" height="32.0" rx="0" class="fig-hueco"/>
+<line x1="206.0" y1="150.0" x2="280.0" y2="150.0" class="fig-cota fig-discontinua" />
+<text x="163.0" y="220.0" class="fig-masa-texto" text-anchor="middle">antes</text>
+<text x="323.0" y="236.0" class="fig-masa-texto" text-anchor="middle">después</text>
+<text x="323.0" y="170.0" class="fig-texto fig-halo" text-anchor="middle">Δm</text>
+<text x="250.0" y="300.0" class="fig-nota fig-halo" text-anchor="middle">masa total (la diferencia está muy exagerada)</text>
+<text x="384.0" y="156.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">Δm = 0,186 u</text>
+<text x="384.0" y="176.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">E = Δm·c²</text>
+<text x="384.0" y="196.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">= 2,78·10⁻¹¹ J</text>
+<text x="280.0" y="324.0" class="fig-texto fig-halo" text-anchor="middle">en 1 kg hay 2,56·10²⁴ núcleos: 7,12·10¹³ J</text></svg>

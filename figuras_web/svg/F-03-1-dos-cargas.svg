@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 405" role="img" aria-labelledby="F-03-1-dos-cargas-t F-03-1-dos-cargas-d" class="fig">
+<title id="F-03-1-dos-cargas-t">Campo de dos cargas iguales en el punto C</title><desc id="F-03-1-dos-cargas-d">Ejes en metros. Carga q1 positiva en A(2,0) y q2 positiva en B(0,3). En C(2,3): E1, creado por q1, apunta hacia arriba (C está encima de A); E2, creado por q2, apunta hacia la derecha (C está a la derecha de B). El campo total es su suma, en diagonal hacia arriba y a la derecha. M es el punto medio del segmento AB.</desc><defs><marker id="F-03-1-dos-cargas-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-dos-cargas-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-dos-cargas-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-dos-cargas-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-dos-cargas-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-dos-cargas-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<line x1="70" y1="330" x2="470" y2="330" class="fig-eje" marker-end="url(#F-03-1-dos-cargas-cota)"/>
+<line x1="90" y1="350" x2="90" y2="40" class="fig-eje" marker-end="url(#F-03-1-dos-cargas-cota)"/>
+<text x="466.0" y="352.0" class="fig-pequena" text-anchor="end">x (m)</text>
+<text x="98.0" y="52.0" class="fig-pequena" text-anchor="start">y (m)</text>
+<line x1="250" y1="330" x2="90" y2="90" class="fig-cota fig-discontinua"/>
+<line x1="250" y1="330" x2="250" y2="90" class="fig-auxiliar"/>
+<line x1="90" y1="90" x2="250" y2="90" class="fig-auxiliar"/>
+<circle cx="250.0" cy="330.0" r="15" class="fig-carga fig-carga-pos"/><text x="250.0" y="336.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<circle cx="90.0" cy="90.0" r="15" class="fig-carga fig-carga-pos"/><text x="90.0" y="96.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="270.0" y="356.0" class="fig-texto" text-anchor="start">A(2,0) q₁</text>
+<text x="70.0" y="82.0" class="fig-texto" text-anchor="end">B(0,3) q₂</text>
+<circle cx="170.0" cy="210.0" r="4.5" class="fig-punto"/><text x="180.0" y="226.0" class="fig-texto" text-anchor="start">M(1; 1,5)</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="36.7" class="vec vec-campo " marker-end="url(#F-03-1-dos-cargas-campo)" />
+<line x1="250.0" y1="90.0" x2="370.0" y2="90.0" class="vec vec-campo " marker-end="url(#F-03-1-dos-cargas-campo)" />
+<line x1="250.0" y1="90.0" x2="370.0" y2="36.7" class="vec vec-campo vec-resultante" marker-end="url(#F-03-1-dos-cargas-campo)" />
+<line x1="250" y1="36.66666666666667" x2="370" y2="36.66666666666667" class="fig-auxiliar"/>
+<line x1="370" y1="90" x2="370" y2="36.66666666666667" class="fig-auxiliar"/>
+<circle cx="250.0" cy="90.0" r="4.5" class="fig-punto"/><text x="240.0" y="112.0" class="fig-texto" text-anchor="end">C(2,3)</text>
+<g class="fig-etq-campo"><text x="226.0" y="42.7" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">1</tspan></text><path d="M226.0,27.7 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-campo"><text x="364.0" y="114.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">2</tspan></text><path d="M364.0,99.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-campo"><text x="376.0" y="30.7" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">C</tspan></text><path d="M376.0,15.7 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="470.0" y="395.0" class="fig-nota" text-anchor="end">Escala de vectores: 4500 N/C ↔ 120 px. Distancias a escala.</text></svg>

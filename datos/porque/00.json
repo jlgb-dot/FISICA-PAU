@@ -1,0 +1,129 @@
+[
+ {
+  "id": "W-00-01",
+  "tema": "00",
+  "leccion": "00",
+  "pregunta": "¿Por qué 3 más 4 pueden ser 5?",
+  "etiquetas": [
+   "vectores",
+   "suma",
+   "módulo"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Si andas 3 pasos hacia el norte y luego 4 hacia el este, has dado 7 pasos, pero estás a solo 5 pasos de donde saliste. Las flechas no se suman como los números: importa hacia dónde apunta cada una."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Porque las fuerzas, velocidades o campos tienen dirección. Se suman componente a componente; si son perpendiculares, el módulo sale por Pitágoras:"
+    },
+    {
+     "t": "formula",
+     "latex": "R=\\sqrt{3^2+4^2}=5"
+    },
+    {
+     "t": "p",
+     "texto": "Con 60° entre ellas, en cambio, $R=6{,}08$."
+    },
+    {
+     "t": "figura",
+     "ref": "F-00-suma"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Un vector no es solo «número con flecha»: es un objeto que se suma por la regla del paralelogramo y cuyas componentes se transforman de forma precisa al girar los ejes. Por eso la corriente eléctrica, aunque tenga sentido de circulación, no es un vector: en un nudo se suma como un escalar."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-00-1-01"
+  ],
+  "figura": "F-00-suma",
+  "verificacion": "verif/porque_00.py"
+ },
+ {
+  "id": "W-00-02",
+  "tema": "00",
+  "leccion": "00",
+  "pregunta": "¿Por qué un producto lleva coseno y el otro seno?",
+  "etiquetas": [
+   "producto escalar",
+   "producto vectorial",
+   "trabajo",
+   "momento"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Para empujar un carrito hacia delante solo sirve la parte de tu fuerza que va hacia delante. Para apretar una tuerca solo sirve la parte que empuja «de lado» la llave. Una cuenta mide lo que va a favor y la otra lo que va de través."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El **escalar** mide cuánto de un vector va en la dirección del otro: $\\vec A\\cdot\\vec B=AB\\cos\\alpha$ (máximo si son paralelos). El **vectorial** mide cuánto va en perpendicular: $|\\vec A\\times\\vec B|=AB\\,\\mathrm{sen}\\,\\alpha$ (máximo si son perpendiculares). Su módulo es el área del paralelogramo."
+    },
+    {
+     "t": "figura",
+     "ref": "F-00-vectorial"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "El resultado del producto vectorial es en realidad un «pseudovector»: su sentido depende de un convenio (la mano derecha). Las magnitudes medibles, como la fuerza $q\\,\\vec v\\times\\vec B$, no dependen de él porque el convenio se usa dos veces: también al definir $\\vec B$."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-00-1-03"
+  ],
+  "figura": "F-00-vectorial",
+  "verificacion": null
+ },
+ {
+  "id": "W-00-03",
+  "tema": "00",
+  "leccion": "00",
+  "pregunta": "¿Por qué la velocidad es una derivada?",
+  "etiquetas": [
+   "derivada",
+   "velocidad instantánea",
+   "pendiente"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El velocímetro no te dice la velocidad media de todo el viaje, sino la de «ahora mismo». Para saberla, mides cuánto avanzas en un tiempo muy, muy corto."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La velocidad media es $\\Delta x/\\Delta t$. La instantánea es su límite cuando $\\Delta t\\to0$, es decir, la derivada: la pendiente de la tangente a la gráfica $x$-$t$. Con $x=t^2$ en $t=2$ s: con $\\Delta t=0{,}1$ s sale 4,1 m/s; con 0,01 s, 4,01 m/s; el límite es 4 m/s."
+    },
+    {
+     "t": "figura",
+     "ref": "F-00-derivada"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "No toda función tiene derivada en todos sus puntos. En un choque ideal la velocidad cambia de golpe y la aceleración no está definida en ese instante: es una idealización, porque un choque real dura un tiempo pequeño pero no nulo."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-00-derivada",
+  "verificacion": "verif/porque_00.py"
+ }
+]

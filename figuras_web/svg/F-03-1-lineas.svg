@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" role="img" aria-labelledby="F-03-1-lineas-t F-03-1-lineas-d" class="fig">
+<title id="F-03-1-lineas-t">Líneas de campo y equipotenciales de una carga puntual</title><desc id="F-03-1-lineas-d">Dos cargas puntuales. A la izquierda, una carga positiva con líneas de campo radiales hacia fuera; a la derecha, una negativa con líneas radiales hacia dentro. Alrededor de cada una, círculos punteados concéntricos: las superficies equipotenciales, perpendiculares a las líneas de campo. El campo apunta hacia potenciales decrecientes.</desc><defs><marker id="F-03-1-lineas-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-lineas-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-lineas-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-lineas-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-lineas-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-lineas-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<circle cx="140" cy="190" r="45" class="fig-equipot"/>
+<circle cx="140" cy="190" r="80" class="fig-equipot"/>
+<circle cx="140" cy="190" r="112" class="fig-equipot"/>
+<line x1="160.3" y1="198.4" x2="249.0" y2="235.2" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="148.4" y1="210.3" x2="185.2" y2="299.0" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="131.6" y1="210.3" x2="94.8" y2="299.0" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="119.7" y1="198.4" x2="31.0" y2="235.2" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="119.7" y1="181.6" x2="31.0" y2="144.8" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="131.6" y1="169.7" x2="94.8" y2="81.0" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="148.4" y1="169.7" x2="185.2" y2="81.0" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="160.3" y1="181.6" x2="249.0" y2="144.8" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<circle cx="140.0" cy="190.0" r="17" class="fig-carga fig-carga-pos"/><text x="140.0" y="196.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="140.0" y="365.0" class="fig-texto" text-anchor="middle">Q > 0: líneas salientes</text>
+<circle cx="400" cy="190" r="45" class="fig-equipot"/>
+<circle cx="400" cy="190" r="80" class="fig-equipot"/>
+<circle cx="400" cy="190" r="112" class="fig-equipot"/>
+<line x1="509.0" y1="235.2" x2="420.3" y2="198.4" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="445.2" y1="299.0" x2="408.4" y2="210.3" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="354.8" y1="299.0" x2="391.6" y2="210.3" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="291.0" y1="235.2" x2="379.7" y2="198.4" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="291.0" y1="144.8" x2="379.7" y2="181.6" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="354.8" y1="81.0" x2="391.6" y2="169.7" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="445.2" y1="81.0" x2="408.4" y2="169.7" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<line x1="509.0" y1="144.8" x2="420.3" y2="181.6" class="vec vec-campo " marker-end="url(#F-03-1-lineas-campo)" />
+<circle cx="400.0" cy="190.0" r="17" class="fig-carga fig-carga-neg"/><text x="400.0" y="196.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="400.0" y="365.0" class="fig-texto" text-anchor="middle">Q < 0: líneas entrantes</text>
+<text x="270.0" y="30.0" class="fig-nota" text-anchor="middle">Flechas azules: E · círculos punteados: equipotenciales (V constante)</text>
+<text x="270.0" y="390.0" class="fig-nota" text-anchor="middle">E apunta siempre hacia donde el potencial disminuye</text></svg>

@@ -1,0 +1,372 @@
+[
+ {
+  "id": "W-02-01",
+  "tema": "02",
+  "leccion": "02-2",
+  "pregunta": "¿Por qué la energía potencial gravitatoria es negativa?",
+  "etiquetas": [
+   "energía potencial",
+   "signo",
+   "origen",
+   "infinito",
+   "mgh"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Imagina que el «cero» de energía está muy, muy lejos, donde la Tierra ya no te atrae. Para llegar allí desde aquí tendrías que esforzarte muchísimo: subir y subir."
+    },
+    {
+     "t": "p",
+     "texto": "Si allí tienes cero y para llegar has tenido que poner energía, es que aquí abajo tenías **menos que cero**. Es como estar en el fondo de un pozo: para salir a la calle (el cero) tienes que trepar."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Con el origen en el infinito, $E_p(\\infty)=0$. Al llevar una masa desde $r$ hasta el infinito, la fuerza gravitatoria (atractiva) va en contra del desplazamiento, así que su trabajo es negativo:"
+    },
+    {
+     "t": "formula",
+     "latex": "W_{r\\to\\infty}=-\\left[E_p(\\infty)-E_p(r)\\right]=E_p(r)<0\\ \\Rightarrow\\ E_p(r)=-G\\frac{Mm}{r}"
+    },
+    {
+     "t": "p",
+     "texto": "Solo las **diferencias** de energía potencial tienen significado físico. Cerca del suelo usamos $E_p=mgh$ (positiva) porque ponemos el cero en el suelo: es otra elección de origen, y las diferencias coinciden."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La energía potencial está definida salvo una constante. El origen en el infinito es el que da la expresión más sencilla y además aclara el signo de la energía total: $E_m<0$, sistema ligado (órbitas cerradas); $E_m=0$, escapa justo; $E_m>0$, escapa con velocidad sobrante."
+    },
+    {
+     "t": "p",
+     "texto": "$mgh$ es la aproximación de primer orden de $-GMm/(R+h)$ cuando $h\\ll R$. El error relativo es aproximadamente $h/R$: un 0,16 % a 10 km de altura y un 16 % a 1000 km. Por eso en satélites siempre se usa la expresión completa."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-TitA-A-b2",
+   "2023-TitA-A2-b"
+  ],
+  "figura": "F-02-2-pozo",
+  "verificacion": "verif/porque_02.py"
+ },
+ {
+  "id": "W-02-02",
+  "tema": "02",
+  "leccion": "02-2",
+  "pregunta": "¿Por qué el campo de dos masas puede anularse en un punto, pero el potencial no?",
+  "etiquetas": [
+   "campo nulo",
+   "potencial",
+   "superposición",
+   "vector",
+   "escalar"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El campo es como dos amigos que tiran de ti con cuerdas: si tiran igual de fuerte y en sentidos contrarios, te quedas quieto. Las fuerzas se pueden **cancelar**."
+    },
+    {
+     "t": "p",
+     "texto": "El potencial es como dos deudas: cada masa te apunta una deuda. Dos deudas juntas nunca hacen cero, siempre debes más."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El campo es un **vector**: dos vectores iguales y opuestos suman $\\vec 0$. El potencial es un **escalar negativo** para cada masa: una suma de negativos no puede ser cero."
+    },
+    {
+     "t": "p",
+     "texto": "En una dimensión, $g=-\\dfrac{dV}{dr}$: el campo mide la **pendiente** del potencial, no su valor. Donde el campo es nulo, el potencial es plano (tiene un máximo o un mínimo), pero no vale cero."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "En el punto medio de dos masas iguales hay un **punto de silla** del potencial: es máximo a lo largo de la recta que las une y mínimo en la dirección perpendicular. Es un equilibrio inestable: un pequeño empujón hacia una masa y cae hacia ella."
+    },
+    {
+     "t": "p",
+     "texto": "En electrostática ocurre lo contrario con cargas de distinto signo: el potencial puede anularse a distancia finita y el campo no. La diferencia está en que no hay masas negativas."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-TitA-A-a",
+   "2024-TitB-A1-a"
+  ],
+  "figura": "F-02-2-dos-masas",
+  "verificacion": "verif/cuestiones_02-2.py"
+ },
+ {
+  "id": "W-02-03",
+  "tema": "02",
+  "leccion": "02-2",
+  "pregunta": "¿Por qué flotan los astronautas de la Estación Espacial si allí la gravedad es casi la de la superficie?",
+  "etiquetas": [
+   "ingravidez",
+   "ISS",
+   "caída libre",
+   "órbita",
+   "peso"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Si saltas dentro de un ascensor que cae, tú y el ascensor caéis a la vez y parece que flotas. La estación espacial **está cayendo todo el rato** hacia la Tierra, con los astronautas dentro."
+    },
+    {
+     "t": "p",
+     "texto": "¿Y por qué no choca? Porque va tan deprisa de lado (unos 28 000 km/h) que, mientras cae, la Tierra se curva por debajo. Cae alrededor de la Tierra sin llegar nunca al suelo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "A unos 400 km de altura, $g=g_0\\left(\\dfrac{R_T}{R_T+h}\\right)^2\\approx8{,}68$ m s⁻², el 89 % de la de la superficie. El peso no desaparece: es la fuerza centrípeta de la órbita."
+    },
+    {
+     "t": "p",
+     "texto": "La estación y los astronautas tienen **la misma aceleración**, $\\vec g$, porque la única fuerza es la gravitatoria y no depende de la masa del cuerpo. Su aceleración relativa es cero: el suelo no los empuja (normal nula) y no sienten su peso. Es **ingravidez aparente**."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Es el principio de equivalencia: en caída libre, localmente, no se puede distinguir la gravedad de su ausencia. Quedan efectos pequeños (microgravedad): la diferencia de $g$ entre puntos de la estación (efecto de marea) y el frenado por la atmósfera residual, del orden de una millonésima de $g$."
+    }
+   ]
+  },
+  "sale_en": [
+   "2023-ResA-A1-b"
+  ],
+  "figura": null,
+  "verificacion": "verif/porque_02.py"
+ },
+ {
+  "id": "W-02-04",
+  "tema": "02",
+  "leccion": "02-1",
+  "pregunta": "¿Por qué la Tierra va más rápido en enero si allí es invierno?",
+  "etiquetas": [
+   "perihelio",
+   "estaciones",
+   "Kepler",
+   "velocidad"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "En enero la Tierra está un poco más cerca del Sol y va un poco más rápida, como un patinador que encoge los brazos. Pero el frío no viene de la distancia: viene de que en invierno los rayos del Sol nos llegan muy inclinados y hay pocas horas de luz."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Perihelio a principios de enero: por la conservación del momento angular, $v_P/v_A=r_A/r_P$, un 3,4 % más rápida. La distancia solo cambia un 3 %; las estaciones se deben a la **inclinación del eje** de la Tierra (23,4°), que cambia la altura del Sol y la duración del día."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Consecuencia curiosa: como va más rápida cerca del perihelio, el invierno del hemisferio norte dura unos días menos que el verano. En el hemisferio sur es al revés."
+    }
+   ]
+  },
+  "sale_en": [
+   "2024-ResB-A2-a"
+  ],
+  "figura": "F-02-1-elipse",
+  "verificacion": "verif/P-02-1-02.py"
+ },
+ {
+  "id": "W-02-05",
+  "tema": "02",
+  "leccion": "02-1",
+  "pregunta": "¿Por qué la gravedad no puede cambiar el momento angular de un planeta?",
+  "etiquetas": [
+   "fuerza central",
+   "momento de una fuerza",
+   "conservación"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Para hacer girar una puerta tienes que empujarla de lado, lejos de las bisagras. Si empujas justo hacia las bisagras, no gira nada. La gravedad del Sol siempre tira justo hacia el Sol: no puede cambiar cómo gira el planeta a su alrededor."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El momento de una fuerza es $\\vec M=\\vec r\\times\\vec F$. Si $\\vec F$ es central (paralela a $\\vec r$), el producto vectorial es nulo. Como $\\vec M=d\\vec L/dt$, el momento angular no cambia."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Al ser $\\vec L$ constante en dirección, $\\vec r$ y $\\vec v$ están siempre en el plano perpendicular a $\\vec L$: la órbita es **plana**. Y al ser constante en módulo, el área barrida por unidad de tiempo es $L/2m$: la 2.ª ley de Kepler."
+    }
+   ]
+  },
+  "sale_en": [
+   "2024-ResB-A2-a"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-02-06",
+  "tema": "02",
+  "leccion": "02-1",
+  "pregunta": "¿Por qué una patinadora gira más rápido al encoger los brazos?",
+  "etiquetas": [
+   "momento angular",
+   "fenómeno cotidiano",
+   "conservación"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Mientras gira sobre el hielo nadie la empuja de lado, así que su «cantidad de giro» se mantiene. Si acerca los brazos al cuerpo, para mantener esa cantidad tiene que girar más rápido. Los planetas hacen lo mismo cuando se acercan al Sol."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Sobre la patinadora no actúa ningún momento externo apreciable (el hielo apenas roza): su momento angular se conserva. Para una masa que gira a distancia $r$, $L=m\\,r\\,v$: si $r$ baja, $v$ sube."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Para un cuerpo extenso $L=I\\omega$, con $I$ el momento de inercia (no se exige). Encoger los brazos reduce $I$ y aumenta $\\omega$. La energía cinética de rotación **aumenta**: la pone ella con sus músculos al tirar de los brazos."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-02-07",
+  "tema": "02",
+  "leccion": "02-3",
+  "pregunta": "¿Por qué un satélite más alto va más despacio pero tiene más energía?",
+  "etiquetas": [
+   "energía mecánica",
+   "órbita",
+   "paradoja",
+   "velocidad orbital"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Subir una mochila a un tercer piso cuesta esfuerzo aunque luego la dejes quieta arriba. Con los satélites pasa igual: al subirlo gastas mucho en la altura, aunque allí arriba vaya más tranquilo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "$E_c=\\frac{GMm}{2r}$ baja al subir, pero $E_p=-\\frac{GMm}{r}$ sube el doble. El total, $E_m=-\\frac{GMm}{2r}$, aumenta (se acerca a cero). Por cada julio de cinética que pierde, gana dos de potencial."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Es la relación del virial para fuerzas $1/r^2$: $2E_c+E_p=0$. Consecuencia práctica: un satélite que roza la atmósfera pierde energía mecánica y… **acelera** al caer a una órbita más baja."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-ExtTit-A-a2",
+   "2024-SupA-A1-a"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-02-08",
+  "tema": "02",
+  "leccion": "02-3",
+  "pregunta": "¿Por qué los satélites geoestacionarios tienen que estar sobre el ecuador?",
+  "etiquetas": [
+   "geoestacionario",
+   "ecuador",
+   "órbita"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Un satélite siempre gira alrededor del centro de la Tierra. Si su órbita estuviera inclinada, pasaría medio día por el norte y medio día por el sur: desde tu casa lo verías subir y bajar. Solo sobre el ecuador puede acompañar a la Tierra sin moverse en el cielo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El plano de cualquier órbita pasa por el centro de la Tierra (fuerza central). Para estar siempre sobre el mismo punto, el satélite debe girar en el plano en el que gira ese punto: solo el ecuador cumple las dos cosas. Además, periodo de un día y mismo sentido de giro."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Con una órbita inclinada y periodo de un día (geosíncrona), desde el suelo el satélite dibuja un «8» en el cielo (un analema). Estrictamente el periodo es el día sidéreo (23 h 56 min), pero en la PAU se usan 24 h."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-02-3-01"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-02-09",
+  "tema": "02",
+  "leccion": "02-3",
+  "pregunta": "¿Por qué se lanzan los cohetes hacia el este y cerca del ecuador?",
+  "etiquetas": [
+   "lanzamiento",
+   "rotación",
+   "fenómeno cotidiano",
+   "energía"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Es como saltar desde un tiovivo: si saltas en el sentido en el que gira, sales disparado más rápido. La Tierra gira hacia el este, y en el ecuador es donde más rápido gira."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Un punto del ecuador se mueve a $2\\pi R_T/T\\approx463$ m/s hacia el este. Si el cohete sale en ese sentido, ya lleva ese «regalo» de velocidad: un 5,9 % de la velocidad orbital rasante (7,9 km/s)."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "En energía el ahorro es mayor de lo que parece, porque lo que cuenta es $v^2$ y el combustible necesario crece de forma exponencial con la velocidad que hay que ganar (ecuación del cohete, no se exige). Por eso la Agencia Espacial Europea lanza desde la Guayana Francesa, a 5° del ecuador."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-02-3-02"
+  ],
+  "figura": null,
+  "verificacion": "verif/porque_02-3.py"
+ }
+]

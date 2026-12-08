@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" role="img" aria-labelledby="F-12-1-2024-ResA-D1-t F-12-1-2024-ResA-D1-d" class="fig">
+<title id="F-12-1-2024-ResA-D1-t">Las cuatro líneas del cadmio</title><desc id="F-12-1-2024-ResA-D1-d">Diagrama de barras de energía. La altura total de cada barra es la energía de un fotón. La parte de abajo, hasta la línea discontinua, es el trabajo de extracción; lo que sobresale por encima es la energía cinética máxima de los electrones emitidos. Solo la línea roja queda por debajo de la línea discontinua.</desc><defs><marker id="F-12-1-2024-ResA-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-12-1-2024-ResA-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-12-1-2024-ResA-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-12-1-2024-ResA-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-12-1-2024-ResA-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-12-1-2024-ResA-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-12-1-2024-ResA-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-12-1-2024-ResA-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-12-1-2024-ResA-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="24.0" class="fig-texto fig-halo" text-anchor="start">Balance de cada fotón:  h·f = W₀ + E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan>,máx</text>
+<text x="14.0" y="44.0" class="fig-nota fig-halo" text-anchor="start">alturas a escala, en 10⁻¹⁹ J</text>
+<line x1="56.0" y1="292.0" x2="470.0" y2="292.0" class="fig-eje" />
+<line x1="56.0" y1="292.0" x2="56.0" y2="56.0" class="vec vec-cota " marker-end="url(#F-12-1-2024-ResA-D1-cota)" />
+<line x1="56.0" y1="152.2" x2="466.0" y2="152.2" class="fig-cota fig-discontinua" />
+<text x="472.0" y="156.2" class="fig-texto fig-pequena fig-halo" text-anchor="start">W₀ =</text>
+<text x="472.0" y="172.2" class="fig-texto fig-pequena fig-halo" text-anchor="start">3,36</text>
+<rect x="88.0" y="163.4" width="58.9" height="128.6" rx="0" class="fig-hueco"/>
+<text x="117.5" y="232.7" class="fig-texto fig-pequena fig-halo" text-anchor="middle">no emite</text>
+<text x="117.5" y="144.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 3,09</text>
+<text x="117.5" y="312.0" class="fig-texto fig-halo" text-anchor="middle">roja</text>
+<text x="117.5" y="330.0" class="fig-nota fig-halo" text-anchor="middle">643,8 nm</text>
+<rect x="183.1" y="152.2" width="58.9" height="139.8" rx="0" class="fig-bloque"/>
+<text x="212.5" y="227.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="183.1" y="138.2" width="58.9" height="14.0" rx="0" class="fig-barra"/>
+<text x="212.5" y="113.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan> = 0,336</text>
+<text x="212.5" y="130.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 3,7</text>
+<text x="212.5" y="312.0" class="fig-texto fig-halo" text-anchor="middle">verde</text>
+<text x="212.5" y="330.0" class="fig-nota fig-halo" text-anchor="middle">538,2 nm</text>
+<rect x="278.1" y="152.2" width="58.9" height="139.8" rx="0" class="fig-bloque"/>
+<text x="307.5" y="227.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="278.1" y="119.5" width="58.9" height="32.6" rx="0" class="fig-barra"/>
+<text x="307.5" y="140.8" class="fig-masa-texto" text-anchor="middle">0,784</text>
+<text x="307.5" y="111.5" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 4,14</text>
+<text x="307.5" y="312.0" class="fig-texto fig-halo" text-anchor="middle">azul</text>
+<text x="307.5" y="330.0" class="fig-nota fig-halo" text-anchor="middle">480 nm</text>
+<rect x="373.1" y="152.2" width="58.9" height="139.8" rx="0" class="fig-bloque"/>
+<text x="402.5" y="227.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="373.1" y="70.0" width="58.9" height="82.2" rx="0" class="fig-barra"/>
+<text x="402.5" y="116.1" class="fig-masa-texto" text-anchor="middle">1,97</text>
+<text x="402.5" y="62.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 5,33</text>
+<text x="402.5" y="312.0" class="fig-texto fig-halo" text-anchor="middle">violeta</text>
+<text x="402.5" y="330.0" class="fig-nota fig-halo" text-anchor="middle">372,9 nm</text>
+<text x="280.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">línea azul: V₀ = 0,49 V</text></svg>

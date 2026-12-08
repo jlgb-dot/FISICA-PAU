@@ -1,0 +1,562 @@
+{
+ "id": "07-1",
+ "tema": "07",
+ "bloque": "C",
+ "titulo": "Ondas armónicas: ecuación, velocidades y fase",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato07mov-ondulatorio, págs. [20]-[63] (tipos de ondas, ecuación de la onda armónica, doble periodicidad, velocidad y aceleración de vibración, diferencia de fase; energía, sonido y Doppler como ampliación; Huygens, difracción, reflexión y refracción cualitativas)",
+ "duracion_min": 60,
+ "prerrequisitos": [
+  "06-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Clasificación de las ondas (mecánicas y electromagnéticas; transversales y longitudinales); transporte de energía sin transporte de materia",
+   "Ecuación de la onda armónica unidimensional: leerla y escribirla a partir de sus magnitudes y de las condiciones iniciales (no su demostración)",
+   "Doble periodicidad: número de onda y frecuencia",
+   "Distinción entre velocidad de propagación y velocidad de vibración; **velocidad y aceleración máximas se deducen siempre**",
+   "**Diferencia de fase entre dos puntos** (se deduce siempre); puntos en fase y en oposición",
+   "Huygens, difracción, reflexión y refracción de ondas, de forma cualitativa (al cambiar de medio no cambia la frecuencia)"
+  ],
+  "no_se_exige": [
+   "Demostración de la ecuación general de la onda armónica",
+   "Efecto Doppler",
+   "Nivel de intensidad sonora en problemas (dB: solo la idea)",
+   "Absorción exponencial e intensidad a varias distancias",
+   "Ondas en dos o tres dimensiones"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Una onda es una **perturbación que viaja** transportando energía sin transportar materia: cada punto del medio repite el movimiento del foco (un MAS) con un **retraso** que crece con la distancia. Por eso hay dos velocidades: la de la onda, constante, y la de cada punto, que oscila."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Imagina una fila de boyas en el mar. Cuando pasa una ola, cada boya **sube y baja en su sitio**; la ola, en cambio, avanza hacia la playa. La boya que está más lejos hace lo mismo que la primera, pero un poco después. La ecuación de onda es la ficha que dice qué hace cada boya en cada instante."
+    }
+   ],
+   "donde_falla": "Las olas del mar no son ondas armónicas perfectas: las partículas de agua describen círculos (no solo suben y bajan) y la velocidad depende de la profundidad y de la longitud de onda. En una cuerda tensa el modelo sí es casi exacto.",
+   "figura": "F-07-1-onda"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Solo ondas **unidimensionales**. Se pide calcular magnitudes a partir de la ecuación y escribir la ecuación a partir de las magnitudes, sin demostrarla, con **clara distinción entre la velocidad de propagación y la velocidad de vibración** de un punto. Se **deducen siempre**: la diferencia de fase entre dos puntos y la velocidad y la aceleración máximas de vibración (§4.2). Reflexión, refracción, difracción e interferencias, solo de forma cualitativa."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Qué es una onda.** Una perturbación que se propaga transportando **energía y cantidad de movimiento, pero no materia**. Se clasifican: por el medio, en **mecánicas** (necesitan un medio: cuerda, sonido, sismos) y **electromagnéticas** (también en el vacío: luz); por la dirección de vibración, en **transversales** (vibran perpendiculares a la propagación: cuerda, luz, ondas S) y **longitudinales** (en la misma dirección: sonido, muelle, ondas P)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-tipos"
+   },
+   {
+    "t": "p",
+    "texto": "**2. Ecuación de la onda armónica.** Si el foco hace un MAS, cada punto lo repite con retraso $x/v_p$:"
+   },
+   {
+    "t": "formula",
+    "latex": "y(x,t)=A\\operatorname{sen}(\\omega t\\mp kx+\\varphi_0)",
+    "simbolos": [
+     {
+      "s": "A",
+      "que": "amplitud",
+      "unidad": "m"
+     },
+     {
+      "s": "\\omega",
+      "que": "frecuencia angular, $2\\pi f$",
+      "unidad": "rad/s"
+     },
+     {
+      "s": "k",
+      "que": "número de onda, $2\\pi/\\lambda$",
+      "unidad": "rad/m"
+     },
+     {
+      "s": "\\varphi_0",
+      "que": "fase inicial",
+      "unidad": "rad"
+     }
+    ],
+    "lectura": "Signo menos: la onda avanza hacia más x. Signo más: hacia menos x. También vale con coseno (cambia la fase inicial)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-onda"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Doble periodicidad.** Fijado un instante (una foto), la onda se repite cada **longitud de onda** $\\lambda$; fijado un punto (un vídeo de ese punto), se repite cada **periodo** $T$. En un periodo, la onda avanza una longitud de onda:"
+   },
+   {
+    "t": "formula",
+    "latex": "v_p=\\frac{\\lambda}{T}=\\lambda f=\\frac{\\omega}{k}",
+    "simbolos": [
+     {
+      "s": "v_p",
+      "que": "velocidad de propagación (depende del **medio**)",
+      "unidad": "m/s"
+     },
+     {
+      "s": "f",
+      "que": "frecuencia (la impone el **foco**)",
+      "unidad": "Hz"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-doble"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Velocidad y aceleración de vibración** (deducción obligatoria). Se deriva respecto a $t$ con $x$ fijo:"
+   },
+   {
+    "t": "formula",
+    "latex": "v=\\frac{\\partial y}{\\partial t}=A\\omega\\cos(\\omega t-kx+\\varphi_0)\\qquad a=\\frac{\\partial v}{\\partial t}=-A\\omega^2\\operatorname{sen}(\\dots)=-\\omega^2y"
+   },
+   {
+    "t": "p",
+    "texto": "Máximos: $v_{\\max}=A\\omega$ (en el centro) y $a_{\\max}=A\\omega^2$ (en los extremos). **Calculadora en radianes.**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Rasgo",
+     "Velocidad de propagación $v_p$",
+     "Velocidad de vibración $v$"
+    ],
+    "filas": [
+     [
+      "Qué mide",
+      "lo rápido que avanza la forma (la energía)",
+      "lo rápido que se mueve un punto"
+     ],
+     [
+      "Dirección",
+      "la de propagación (eje x)",
+      "la de vibración (eje y, en la cuerda)"
+     ],
+     [
+      "Valor",
+      "$\\lambda f=\\omega/k$, constante",
+      "$A\\omega\\cos(\\dots)$, oscila entre $\\pm A\\omega$"
+     ],
+     [
+      "Depende de",
+      "el medio",
+      "A, ω, x y t"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**5. Diferencia de fase** (deducción obligatoria). En un mismo instante, restando las fases de dos puntos:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\Delta\\varphi=k\\,\\Delta x=\\frac{2\\pi}{\\lambda}\\Delta x\\qquad\\text{(un mismo punto en dos instantes: }\\Delta\\varphi=\\omega\\,\\Delta t)"
+   },
+   {
+    "t": "p",
+    "texto": "**En fase** si $\\Delta\\varphi=2n\\pi$ ($\\Delta x=n\\lambda$): hacen lo mismo a la vez. **En oposición** si $\\Delta\\varphi=(2n+1)\\pi$ ($\\Delta x=(2n+1)\\lambda/2$)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-fase"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Escribir la ecuación.** (1) $\\omega=2\\pi f$, $k=2\\pi/\\lambda$ (o $k=\\omega/v_p$); (2) signo según el sentido; (3) fase inicial con $y(0,0)$: si $\\operatorname{sen}\\varphi_0$ admite dos valores, decide el **sentido de la velocidad** en $t=0$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-dos-fases"
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-simulador"
+   },
+   {
+    "t": "p",
+    "texto": "**7. Energía.** La onda transporta energía proporcional a $A^2$ (y a $f^2$); al alejarse de un foco puntual se reparte en más superficie y la amplitud disminuye."
+   },
+   {
+    "t": "p",
+    "texto": "**8. Fenómenos (cualitativos).** **Principio de Huygens**: cada punto de un frente de onda es foco de ondas secundarias; el nuevo frente es su envolvente. **Reflexión**: la onda vuelve al mismo medio (misma $v$, $f$ y $\\lambda$). **Refracción**: pasa a otro medio y cambia de velocidad; la **frecuencia no cambia** y $\\lambda=v/f$ cambia en la misma proporción. **Difracción**: la onda rodea obstáculos o se abre tras rendijas de tamaño comparable a $\\lambda$. Las **interferencias** se estudian en el tema 08."
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-medio"
+   },
+   {
+    "t": "figura",
+    "ref": "F-07-1-difraccion"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La demostración de la ecuación de onda; el efecto Doppler (no ha caído nunca); la absorción exponencial; problemas de intensidad a varias distancias."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Sonido y decibelios",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "El sonido es una onda longitudinal mecánica (340 m/s en el aire, audible entre 20 Hz y 20 kHz). El nivel de intensidad sonora es $\\beta=10\\log(I/I_0)$ en decibelios, con $I_0=10^{-12}$ W/m²: cada +10 dB, la intensidad se multiplica por 10. Las Directrices citan el decibelio como unidad, pero no lo incluyen en los contenidos."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Sentido de propagación",
+    "texto": "**«Signos distintos, hacia +x»**: $\\omega t-kx$ (o $kx-\\omega t$) avanza hacia $+x$; $\\omega t+kx$, hacia $-x$.",
+    "por_que_funciona": "La fase se mantiene si $x$ crece a la vez que $t$: $\\omega t-kx=\\text{cte}\\Rightarrow x=v_pt+\\dots$"
+   },
+   {
+    "para": "Diferencia de fase",
+    "texto": "**«Una longitud de onda, una vuelta»**: $\\dfrac{\\Delta\\varphi}{2\\pi}=\\dfrac{\\Delta x}{\\lambda}$."
+   },
+   {
+    "para": "Máximos de vibración",
+    "texto": "**«Cada derivada saca una ω»**: $A\\to A\\omega\\to A\\omega^2$."
+   },
+   {
+    "para": "Qué cambia al cambiar de medio",
+    "texto": "**«El foco manda en f, el medio manda en v»**; $\\lambda$ obedece a los dos."
+   },
+   {
+    "para": "Calculadora",
+    "texto": "**«Onda en RAD»**: las fases de la ecuación están en radianes."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "MAS ↔ onda armónica",
+    "cabecera": [
+     "Rasgo",
+     "MAS",
+     "Onda armónica",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Ecuación",
+      "$y(t)=A\\operatorname{sen}(\\omega t+\\varphi_0)$",
+      "$y(x,t)=A\\operatorname{sen}(\\omega t-kx+\\varphi_0)$",
+      "—"
+     ],
+     [
+      "Periodicidad",
+      "en el tiempo ($T$)",
+      "en el tiempo ($T$) y en el espacio ($\\lambda$)",
+      "—"
+     ],
+     [
+      "$v_{\\max}$, $a_{\\max}$",
+      "$A\\omega$, $A\\omega^2$",
+      "iguales, para cada punto",
+      "—"
+     ],
+     [
+      "Qué se mueve",
+      "un cuerpo",
+      "cada punto en su sitio; viaja la forma",
+      "El MAS no transporta energía de un lugar a otro"
+     ]
+    ],
+    "donde_falla": "Un MAS es un único oscilador; la onda es una cadena de osciladores acoplados, y por eso la energía viaja."
+   },
+   {
+    "titulo": "Onda transversal ↔ longitudinal",
+    "cabecera": [
+     "Rasgo",
+     "Transversal",
+     "Longitudinal",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Vibración",
+      "perpendicular a la propagación",
+      "en la dirección de propagación",
+      "—"
+     ],
+     [
+      "Ejemplos",
+      "cuerda, luz, ondas S",
+      "sonido, muelle, ondas P",
+      "—"
+     ],
+     [
+      "En líquidos y gases",
+      "no (las mecánicas)",
+      "sí",
+      "La luz es transversal y viaja en el vacío"
+     ],
+     [
+      "Ecuación",
+      "$y(x,t)$",
+      "desplazamiento $s(x,t)$, misma forma",
+      "—"
+     ]
+    ],
+    "donde_falla": "La regla «transversales no viajan por fluidos» vale para ondas mecánicas; las electromagnéticas son transversales y no necesitan medio."
+   },
+   {
+    "titulo": "Onda ↔ partícula",
+    "cabecera": [
+     "Rasgo",
+     "Onda",
+     "Partícula",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Qué transporta",
+      "energía, no materia",
+      "materia y energía",
+      "—"
+     ],
+     [
+      "Dónde está",
+      "extendida en una región",
+      "localizada en un punto",
+      "—"
+     ],
+     [
+      "Al coincidir dos",
+      "se superponen e interfieren (pueden anularse)",
+      "chocan; no se anulan",
+      "—"
+     ],
+     [
+      "Ante una rendija o esquina",
+      "se difracta si la abertura es del orden de $\\lambda$",
+      "sigue en línea recta o rebota",
+      "—"
+     ],
+     [
+      "Ejemplo",
+      "ola, sonido",
+      "canica, bala",
+      "La luz y los electrones muestran las dos caras (bloque D)"
+     ]
+    ],
+    "donde_falla": "Es una separación clásica. En física cuántica un electrón se difracta como una onda y la luz entrega su energía en paquetes (fotones): se verá en la dualidad onda-corpúsculo."
+   }
+  ],
+  "deducciones": [
+   "fase",
+   "vmax",
+   "amax"
+  ],
+  "errores": [
+   {
+    "error": "Confundir velocidad de propagación y de vibración.",
+    "coste": "el apartado",
+    "como_evitarlo": "$v_p=\\lambda f$ es constante; $v=\\partial y/\\partial t$ oscila."
+   },
+   {
+    "error": "Calculadora en grados.",
+    "coste": "el resultado",
+    "como_evitarlo": "Comprueba RAD antes de empezar el bloque C."
+   },
+   {
+    "error": "Usar $v_{\\max}=A\\omega$ o $\\Delta\\varphi=k\\Delta x$ sin deducirlas.",
+    "coste": "0,25 cada una",
+    "como_evitarlo": "Una línea: derivar o restar fases."
+   },
+   {
+    "error": "Signo de $kx$ al revés.",
+    "coste": "0,25",
+    "como_evitarlo": "Signos distintos → hacia $+x$."
+   },
+   {
+    "error": "Confundir $f$ y $\\omega$ ($\\omega=f$).",
+    "coste": "factor 2π",
+    "como_evitarlo": "$\\omega$ en rad/s, $f$ en Hz: $\\omega=2\\pi f$."
+   },
+   {
+    "error": "Creer que la frecuencia cambia al cambiar de medio.",
+    "coste": "el razonamiento",
+    "como_evitarlo": "La impone el foco; cambia $\\lambda$."
+   },
+   {
+    "error": "Quedarse con una sola fase inicial cuando hay dos.",
+    "coste": "la justificación",
+    "como_evitarlo": "Mira el signo de la velocidad en $t=0$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-07-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2025-TitB-C-b2",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-ExtTit-C-b",
+    "nivel": 2,
+    "nota": "Ejercicio obligatorio de 2026 (ondas sísmicas)."
+   },
+   {
+    "ref": "2023-SupB-C1-b",
+    "nivel": 2,
+    "nota": "Aceleración de vibración: un resultado nulo que hay que interpretar."
+   },
+   {
+    "ref": "2025-TitA-C-b1",
+    "nivel": 3,
+    "nota": "Escribir la ecuación y diferencias de fase."
+   },
+   {
+    "ref": "2024-ResB-C2-b",
+    "nivel": 3,
+    "nota": "Fase inicial con dos soluciones."
+   },
+   {
+    "ref": "P-07-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-07-1-01"
+   },
+   {
+    "ref": "2026-OrdTit-C-a2"
+   },
+   {
+    "ref": "Q-07-1-02"
+   }
+  ],
+  "porque": [
+   "W-07-01",
+   "W-07-02",
+   "W-07-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-07-1-01",
+    "enunciado": "En $y=0{,}2\\operatorname{sen}(6t+3x)$ (SI), la onda avanza…",
+    "opciones": [
+     "hacia +x a 2 m/s",
+     "hacia −x a 2 m/s",
+     "hacia −x a 0,5 m/s",
+     "hacia +x a 18 m/s"
+    ],
+    "correcta": 1,
+    "explicacion": "Signo más → hacia $-x$; $v_p=\\omega/k=6/3=2$ m/s."
+   },
+   {
+    "id": "T-07-1-02",
+    "enunciado": "Al pasar una onda a otro medio, ¿qué magnitud se conserva?",
+    "opciones": [
+     "la velocidad",
+     "la longitud de onda",
+     "la frecuencia",
+     "el número de onda"
+    ],
+    "correcta": 2,
+    "explicacion": "La frecuencia la impone el foco; $v$ y $\\lambda$ cambian."
+   },
+   {
+    "id": "T-07-1-03",
+    "enunciado": "Dos puntos separados $\\lambda/2$ en un mismo instante están…",
+    "opciones": [
+     "en fase",
+     "en oposición de fase",
+     "en cuadratura",
+     "depende del instante"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\Delta\\varphi=k\\lambda/2=\\pi$."
+   },
+   {
+    "id": "T-07-1-04",
+    "enunciado": "Si se duplica la frecuencia de una onda en la misma cuerda, la longitud de onda…",
+    "opciones": [
+     "se duplica",
+     "no cambia",
+     "se reduce a la mitad",
+     "se reduce a la cuarta parte"
+    ],
+    "correcta": 2,
+    "explicacion": "$v_p$ fija (mismo medio): $\\lambda=v_p/f$."
+   },
+   {
+    "id": "T-07-1-05",
+    "enunciado": "La velocidad máxima de vibración de un punto es…",
+    "opciones": [
+     "$\\lambda f$",
+     "$\\omega/k$",
+     "$A\\omega$",
+     "$A\\omega^2$"
+    ],
+    "correcta": 2,
+    "explicacion": "Se deduce derivando $y$ respecto a $t$."
+   },
+   {
+    "id": "T-07-1-06",
+    "enunciado": "¿Qué transporta una onda?",
+    "opciones": [
+     "materia",
+     "energía, sin transportar materia",
+     "solo masa",
+     "nada"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada punto oscila en su sitio; viaja la energía."
+   },
+   {
+    "id": "T-07-1-07",
+    "enunciado": "El sonido en el aire es una onda…",
+    "opciones": [
+     "transversal y electromagnética",
+     "longitudinal y mecánica",
+     "transversal y mecánica",
+     "longitudinal y electromagnética"
+    ],
+    "correcta": 1,
+    "explicacion": "Compresiones y enrarecimientos del aire."
+   },
+   {
+    "id": "T-07-1-08",
+    "enunciado": "La difracción es apreciable cuando el obstáculo es…",
+    "opciones": [
+     "mucho mayor que λ",
+     "del orden de λ",
+     "transparente",
+     "metálico"
+    ],
+    "correcta": 1,
+    "explicacion": "Por eso el sonido rodea las esquinas y la luz casi no."
+   }
+  ]
+ }
+}

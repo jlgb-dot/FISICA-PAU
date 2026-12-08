@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="F-13-2-2024-ResB-D1-t F-13-2-2024-ResB-D1-d" class="fig">
+<title id="F-13-2-2024-ResB-D1-t">Cadena del radón-222 al plomo-206</title><desc id="F-13-2-2024-ResB-D1-d">Cada emisión alfa baja cuatro unidades el número másico y dos el atómico; cada beta menos sube una el atómico sin cambiar el másico. Se llega al plomo 206 con cuatro alfas y cuatro betas.</desc><defs><marker id="F-13-2-2024-ResB-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-2024-ResB-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-2024-ResB-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-2024-ResB-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-2024-ResB-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-2024-ResB-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-2024-ResB-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-2024-ResB-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-2024-ResB-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="24.0" class="fig-texto fig-halo" text-anchor="start">A</text>
+<line x1="54.0" y1="28.0" x2="54.0" y2="374.0" class="fig-eje" />
+<line x1="54.0" y1="374.0" x2="540.0" y2="374.0" class="fig-eje" />
+<text x="540.0" y="412.0" class="fig-texto fig-halo" text-anchor="end">Z</text>
+<text x="46.0" y="59.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">222</text>
+<text x="46.0" y="129.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">218</text>
+<text x="46.0" y="199.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">214</text>
+<text x="46.0" y="269.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">210</text>
+<text x="46.0" y="339.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">206</text>
+<line x1="108.0" y1="370.0" x2="108.0" y2="378.0" class="fig-eje" />
+<text x="108.0" y="394.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">82</text>
+<line x1="204.0" y1="370.0" x2="204.0" y2="378.0" class="fig-eje" />
+<text x="204.0" y="394.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">83</text>
+<line x1="300.0" y1="370.0" x2="300.0" y2="378.0" class="fig-eje" />
+<text x="300.0" y="394.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">84</text>
+<line x1="396.0" y1="370.0" x2="396.0" y2="378.0" class="fig-eje" />
+<text x="396.0" y="394.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">85</text>
+<line x1="492.0" y1="370.0" x2="492.0" y2="378.0" class="fig-eje" />
+<text x="492.0" y="394.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">86</text>
+<line x1="465.7" y1="61.5" x2="328.2" y2="115.8" class="vec vec-fuerza " marker-end="url(#F-13-2-2024-ResB-D1-fuerza)" />
+<text x="404.0" y="85.0" class="fig-texto fig-etq-fuerza fig-halo" text-anchor="start">α</text>
+<line x1="273.7" y1="131.5" x2="136.2" y2="185.8" class="vec vec-fuerza " marker-end="url(#F-13-2-2024-ResB-D1-fuerza)" />
+<text x="212.0" y="155.0" class="fig-texto fig-etq-fuerza fig-halo" text-anchor="start">α</text>
+<line x1="136.0" y1="194.0" x2="174.0" y2="194.0" class="vec vec-campo " marker-end="url(#F-13-2-2024-ResB-D1-campo)" />
+<text x="156.0" y="187.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<line x1="232.0" y1="194.0" x2="270.0" y2="194.0" class="vec vec-campo " marker-end="url(#F-13-2-2024-ResB-D1-campo)" />
+<text x="252.0" y="187.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<line x1="273.7" y1="201.5" x2="136.2" y2="255.8" class="vec vec-fuerza " marker-end="url(#F-13-2-2024-ResB-D1-fuerza)" />
+<text x="212.0" y="225.0" class="fig-texto fig-etq-fuerza fig-halo" text-anchor="start">α</text>
+<line x1="136.0" y1="264.0" x2="174.0" y2="264.0" class="vec vec-campo " marker-end="url(#F-13-2-2024-ResB-D1-campo)" />
+<text x="156.0" y="257.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<line x1="232.0" y1="264.0" x2="270.0" y2="264.0" class="vec vec-campo " marker-end="url(#F-13-2-2024-ResB-D1-campo)" />
+<text x="252.0" y="257.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<line x1="273.7" y1="271.5" x2="136.2" y2="325.8" class="vec vec-fuerza " marker-end="url(#F-13-2-2024-ResB-D1-fuerza)" />
+<text x="212.0" y="295.0" class="fig-texto fig-etq-fuerza fig-halo" text-anchor="start">α</text>
+<rect x="467.0" y="39.0" width="50.0" height="30.0" rx="6" class="fig-celda-activa"/>
+<text x="492.0" y="59.0" class="fig-texto fig-halo" text-anchor="middle">Rn</text>
+<rect x="275.0" y="109.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="300.0" y="129.0" class="fig-texto fig-halo" text-anchor="middle">Po</text>
+<rect x="83.0" y="179.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="108.0" y="199.0" class="fig-texto fig-halo" text-anchor="middle">Pb</text>
+<rect x="179.0" y="179.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="204.0" y="199.0" class="fig-texto fig-halo" text-anchor="middle">Bi</text>
+<rect x="275.0" y="179.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="300.0" y="199.0" class="fig-texto fig-halo" text-anchor="middle">Po</text>
+<rect x="83.0" y="249.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="108.0" y="269.0" class="fig-texto fig-halo" text-anchor="middle">Pb</text>
+<rect x="179.0" y="249.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="204.0" y="269.0" class="fig-texto fig-halo" text-anchor="middle">Bi</text>
+<rect x="275.0" y="249.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="300.0" y="269.0" class="fig-texto fig-halo" text-anchor="middle">Po</text>
+<rect x="83.0" y="319.0" width="50.0" height="30.0" rx="6" class="fig-celda-activa"/>
+<text x="108.0" y="339.0" class="fig-texto fig-halo" text-anchor="middle">Pb</text>
+<text x="300.0" y="422.0" class="fig-nota fig-halo" text-anchor="middle">Camino real de la cadena. El balance (4 α y 4 β⁻) no depende del orden.</text></svg>

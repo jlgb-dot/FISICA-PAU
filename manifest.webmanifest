@@ -1,0 +1,12 @@
+{
+ "name": "Física PAU Andalucía 2026-27",
+ "short_name": "Física PAU",
+ "description": "Teoría, deducciones, problemas resueltos y exámenes de la PAU de Física de Andalucía.",
+ "lang": "es-ES",
+ "start_url": "./#/aprender",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7F6F2",
+ "theme_color": "#1F5FAD",
+ "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

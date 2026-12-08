@@ -1,0 +1,382 @@
+{
+ "id": "02-3",
+ "tema": "02",
+ "bloque": "A",
+ "titulo": "Satélites y órbitas",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato02campgravitatorio, págs. [98]-[107] (satélites: velocidad orbital, geoestacionarios, velocidad de escape, energía orbital, energía comunicada)",
+ "duracion_min": 50,
+ "prerrequisitos": [
+  "02-1",
+  "02-2"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Velocidad orbital, periodo, 3.ª ley de Kepler y energía mecánica en órbita circular (**deducidas siempre**)",
+   "Órbita geoestacionaria",
+   "Energía para poner en órbita, cambiar de órbita o escapar desde una órbita",
+   "Velocidad de escape"
+  ],
+  "no_se_exige": [
+   "Órbitas elípticas cuantitativas",
+   "Maniobras de transferencia (Hohmann)",
+   "Ecuación del cohete"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Un satélite **está cayendo** todo el rato hacia la Tierra, pero va tan rápido de lado que nunca llega: la gravedad hace de **fuerza centrípeta**, y de esa igualdad salen su velocidad, su periodo y su energía."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "El cañón de Newton: desde lo alto de una montaña disparas una bala en horizontal. Despacio, cae cerca. Más rápido, más lejos. Si va lo bastante rápido, cae hacia la Tierra al mismo ritmo al que la superficie se curva por debajo: **nunca llega al suelo**. Eso es una órbita."
+    }
+   ],
+   "donde_falla": "No hay montañas tan altas y el aire frenaría la bala. Los cohetes reales despegan en vertical, salen de la atmósfera y luego se inclinan hasta ir en horizontal a la velocidad orbital.",
+   "figura": "F-02-3-canon"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Velocidad orbital, periodo, energía mecánica en órbita, 3.ª ley de Kepler y velocidad de escape **se deducen siempre** antes de aplicarlas (§4.2). Los problemas de órbitas incluyen la geoestacionaria."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. La ecuación clave.** En una órbita circular, la única fuerza es la gravitatoria y hace de fuerza centrípeta:"
+   },
+   {
+    "t": "formula",
+    "latex": "G\\frac{Mm}{r^2}=m\\frac{v^2}{r}\\qquad r=R+h",
+    "simbolos": [
+     {
+      "s": "r",
+      "que": "radio de la órbita (desde el centro)",
+      "unidad": "m"
+     },
+     {
+      "s": "h",
+      "que": "altura sobre la superficie",
+      "unidad": "m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "De ella salen, **deduciéndolas cada vez**:"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Magnitud",
+     "Expresión",
+     "Lectura"
+    ],
+    "filas": [
+     [
+      "Velocidad orbital",
+      "$v=\\sqrt{\\dfrac{GM}{r}}$",
+      "más lejos, más lento"
+     ],
+     [
+      "Periodo",
+      "$T=\\dfrac{2\\pi r}{v}=2\\pi\\sqrt{\\dfrac{r^3}{GM}}$",
+      "más lejos, más tarda"
+     ],
+     [
+      "3.ª ley de Kepler",
+      "$T^2=\\dfrac{4\\pi^2}{GM}r^3$",
+      "constante para un mismo astro"
+     ],
+     [
+      "Energía cinética",
+      "$E_c=\\dfrac{GMm}{2r}$",
+      "baja al subir"
+     ],
+     [
+      "Energía mecánica",
+      "$E_m=-\\dfrac{GMm}{2r}=\\dfrac{E_p}{2}=-E_c$",
+      "negativa: ligado; sube al subir"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Ninguna depende de la masa del satélite, salvo las energías (que son proporcionales a $m$)."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Órbita geoestacionaria.** Periodo de un día (24 h en la PAU), en el **plano del ecuador** y en el mismo sentido que la Tierra: el satélite parece quieto en el cielo. Radio $4{,}23\\cdot10^7$ m (unos 36 000 km de altura)."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Balances de energía con satélites.** La energía que hay que **comunicar** es la diferencia de energías mecánicas:"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Situación",
+     "Energía que hay que aportar"
+    ],
+    "filas": [
+     [
+      "Poner en órbita desde la superficie (sin rotación)",
+      "$E_{m,orb}-\\left(-\\dfrac{GMm}{R}\\right)$"
+     ],
+     [
+      "Cambiar de la órbita 1 a la 2",
+      "$E_{m2}-E_{m1}$"
+     ],
+     [
+      "Escapar desde una órbita",
+      "$0-E_{m,orb}=\\dfrac{GMm}{2r}$"
+     ],
+     [
+      "Escapar desde la superficie",
+      "$\\tfrac12mv_e^2$ con $v_e=\\sqrt{2GM/R}$"
+     ]
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-02-2-satelite"
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Ecuación clave",
+    "texto": "**«Gravedad = centrípeta»**: de ahí sale todo."
+   },
+   {
+    "para": "Energías en órbita",
+    "texto": "**«Mitad y al revés»**: $E_m=E_p/2=-E_c$."
+   },
+   {
+    "para": "Altura y velocidad",
+    "texto": "**«Más alto, más lento, más tarda y más energía»**."
+   },
+   {
+    "para": "Geoestacionario",
+    "texto": "**«Un día, sobre el ecuador, hacia el este»**."
+   },
+   {
+    "para": "Escape desde una órbita",
+    "texto": "**«Para escapar, energía cero»**: hay que aportar $|E_m|$, que coincide con la energía cinética que ya tiene."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Satélite ↔ carga en un campo magnético",
+    "cabecera": [
+     "Rasgo",
+     "Satélite",
+     "Carga en B uniforme",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Fuerza centrípeta",
+      "gravitatoria",
+      "de Lorentz",
+      "—"
+     ],
+     [
+      "Ecuación",
+      "$G\\frac{Mm}{r^2}=m\\frac{v^2}{r}$",
+      "$|q|vB=m\\frac{v^2}{R}$",
+      "—"
+     ],
+     [
+      "Radio y velocidad",
+      "más lejos, más lento",
+      "más rápido, radio mayor",
+      "Relaciones opuestas"
+     ],
+     [
+      "Periodo",
+      "depende de $r$",
+      "no depende de $v$",
+      "—"
+     ],
+     [
+      "Trabajo de la fuerza",
+      "nulo en órbita circular",
+      "siempre nulo",
+      "En una órbita elíptica la gravedad sí trabaja"
+     ]
+    ],
+    "donde_falla": "La estructura es la misma (fuerza centrípeta), pero la gravedad depende de la distancia y la fuerza magnética de la velocidad: por eso las dependencias salen al revés."
+   }
+  ],
+  "deducciones": [
+   "vorb",
+   "Torb",
+   "kepler3",
+   "Emorb",
+   "vesc"
+  ],
+  "errores": [
+   {
+    "error": "Usar la altura en lugar del radio de la órbita.",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe $r=R_T+h$ en los datos, siempre."
+   },
+   {
+    "error": "Aplicar $v$, $T$ o $E_m$ sin deducirlas.",
+    "coste": "−0,25 cada una",
+    "como_evitarlo": "Dos líneas desde $F_g=ma_n$; vale la pena."
+   },
+   {
+    "error": "Calcular la energía en la superficie con $mgh$.",
+    "coste": "el resultado",
+    "como_evitarlo": "Con satélites, siempre $E_p=-GMm/r$."
+   },
+   {
+    "error": "Dejar el periodo en horas o minutos.",
+    "coste": "el resultado",
+    "como_evitarlo": "Pasa a segundos en la línea de datos."
+   },
+   {
+    "error": "Decir que la energía mecánica disminuye al subir.",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "Es negativa: al acercarse a cero, **aumenta**."
+   },
+   {
+    "error": "Redondear el radio antes de restar $R_T$.",
+    "coste": "−0,1",
+    "como_evitarlo": "Guarda 4 cifras en $r$ si luego calculas la altura."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-02-3-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2023-SupB-A1-b",
+    "nivel": 2
+   },
+   {
+    "ref": "P-02-3-02",
+    "nivel": 3,
+    "nota": "Es el problema del **modelo oficial 26-27**, con sus criterios de corrección."
+   },
+   {
+    "ref": "2024-TitA-A2-b",
+    "nivel": 3
+   },
+   {
+    "ref": "P-02-3-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-ExtTit-A-a2"
+   },
+   {
+    "ref": "2024-SupA-A1-a"
+   }
+  ],
+  "porque": [
+   "W-02-07",
+   "W-02-08",
+   "W-02-09"
+  ],
+  "minitest": [
+   {
+    "id": "T-02-3-01",
+    "enunciado": "Si el radio de una órbita circular se multiplica por 4, la velocidad orbital…",
+    "opciones": [
+     "se multiplica por 4",
+     "se divide por 2",
+     "se divide por 4",
+     "no cambia"
+    ],
+    "correcta": 1,
+    "explicacion": "$v\\propto1/\\sqrt r$: $1/\\sqrt4=1/2$."
+   },
+   {
+    "id": "T-02-3-02",
+    "enunciado": "La energía mecánica de un satélite en órbita circular es…",
+    "opciones": [
+     "positiva",
+     "nula",
+     "negativa e igual a $E_p/2$",
+     "igual a la cinética"
+    ],
+    "correcta": 2,
+    "explicacion": "$E_m=-GMm/2r=E_p/2=-E_c$."
+   },
+   {
+    "id": "T-02-3-03",
+    "enunciado": "Dos satélites de 100 kg y 1000 kg en la misma órbita…",
+    "opciones": [
+     "el pesado va más rápido",
+     "van a la misma velocidad",
+     "el ligero va más rápido",
+     "el pesado tiene menos energía"
+    ],
+    "correcta": 1,
+    "explicacion": "La velocidad orbital no depende de la masa del satélite."
+   },
+   {
+    "id": "T-02-3-04",
+    "enunciado": "Un satélite geoestacionario debe…",
+    "opciones": [
+     "estar a cualquier altura",
+     "girar sobre el ecuador con periodo de un día",
+     "pasar por los polos",
+     "tener la masa de la Tierra"
+    ],
+    "correcta": 1,
+    "explicacion": "Periodo de un día, plano ecuatorial y mismo sentido de giro."
+   },
+   {
+    "id": "T-02-3-05",
+    "enunciado": "Para pasar un satélite a una órbita más alta hay que…",
+    "opciones": [
+     "frenarlo",
+     "aportar energía",
+     "quitarle energía",
+     "no hace falta energía"
+    ],
+    "correcta": 1,
+    "explicacion": "$E_m$ aumenta (se acerca a cero) al subir: hay que aportar la diferencia."
+   },
+   {
+    "id": "T-02-3-06",
+    "enunciado": "La energía para que un satélite escape desde su órbita es igual a…",
+    "opciones": [
+     "su energía potencial",
+     "su energía cinética en la órbita",
+     "el doble de su energía cinética",
+     "cero"
+    ],
+    "correcta": 1,
+    "explicacion": "$0-E_m=-E_m=E_c$."
+   },
+   {
+    "id": "T-02-3-07",
+    "enunciado": "En la 3.ª ley de Kepler, $T^2/r^3$ depende de…",
+    "opciones": [
+     "la masa del satélite",
+     "la masa del astro central",
+     "la altura",
+     "la velocidad"
+    ],
+    "correcta": 1,
+    "explicacion": "$4\\pi^2/GM$: solo de la masa del astro central."
+   }
+  ]
+ }
+}

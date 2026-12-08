@@ -1,0 +1,4031 @@
+{
+ "banco_sha256": "0395127e4697f699962c6bdac58caf9b53069da1121072115cf0203816ef1dea",
+ "items": {
+  "2018-ResA-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01b-2",
+   "huella_enunciado": "99dc990c29e63b02"
+  },
+  "2018-SupSep-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "de88a117e33d9a6d"
+  },
+  "2019-ResA-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "124e17a0d8a6950e"
+  },
+  "2019-ResA-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "3aedcb17f1837d0b"
+  },
+  "2019-ResA-OA-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "0c37bf69745bb02c"
+  },
+  "2019-ResA-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "05-1",
+   "huella_enunciado": "5fdf593becd6a292"
+  },
+  "2019-ResA-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "97d229c65d42f045"
+  },
+  "2019-ResA-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "ce87eded64580b64"
+  },
+  "2019-ResA-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "21faf149bf13fc0d"
+  },
+  "2019-ResA-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-1",
+   "huella_enunciado": "2c4cc1e304644d09"
+  },
+  "2019-ResA-OB-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "0af3b1255f08b61e"
+  },
+  "2019-ResA-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-2",
+   "huella_enunciado": "92b2b5e1b1f511f2"
+  },
+  "2019-ResA-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "115e18fdb118b5fd"
+  },
+  "2019-ResA-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "74b83f3ef1149d90"
+  },
+  "2019-ResA-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "6709b6975c3b8db5"
+  },
+  "2019-ResA-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "cf3b67acfa83202d"
+  },
+  "2019-ResA-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "7a033a97b40b71ec"
+  },
+  "2019-ResB-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "fb2da9fbc56b4039"
+  },
+  "2019-ResB-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "b8abf65fc166a83a"
+  },
+  "2019-ResB-OA-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "5ed5da0ef82d99b9"
+  },
+  "2019-ResB-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "556d834b8c2135c0"
+  },
+  "2019-ResB-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "6de339a58f9dc8e3"
+  },
+  "2019-ResB-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "15cc3d30156b9af5"
+  },
+  "2019-ResB-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "3396da46b91a390f"
+  },
+  "2019-ResB-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "52cff66b2b865452"
+  },
+  "2019-ResB-OB-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "2b21f3607f571e41"
+  },
+  "2019-ResB-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "ba9c3498f5258f38"
+  },
+  "2019-ResB-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "1234f65331b42726"
+  },
+  "2019-ResB-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "9ae485f284f62ac9"
+  },
+  "2019-ResB-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "d3e932c14d6b3f5e"
+  },
+  "2019-ResB-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "27446ed414e6d0c6"
+  },
+  "2019-ResB-OB-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "10c45575d9314ffd"
+  },
+  "2019-ResB-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "10c407609da6dc02"
+  },
+  "2019-SupJun-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "1f6a93f76f3f0c2f"
+  },
+  "2019-SupJun-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "82e6d6dd0151e736"
+  },
+  "2019-SupJun-OA-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "1372634b85570f2a"
+  },
+  "2019-SupJun-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "86d7db1d726cb05d"
+  },
+  "2019-SupJun-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "11a14578beeebe0c"
+  },
+  "2019-SupJun-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "ef472c48b296ea96"
+  },
+  "2019-SupJun-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "e0a0bc522861380c"
+  },
+  "2019-SupJun-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-2",
+   "huella_enunciado": "5dd1ebe2fd73651e"
+  },
+  "2019-SupJun-OB-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "d044c01292625d0f"
+  },
+  "2019-SupJun-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "ff6a4e52ef44839a"
+  },
+  "2019-SupJun-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "2db96d6c4110a658"
+  },
+  "2019-SupJun-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "dd4145731fa65ac8"
+  },
+  "2019-SupJun-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "072a30961cc686ce"
+  },
+  "2019-SupJun-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "7c3535768f474a89"
+  },
+  "2019-SupJun-OB-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "7fee1233d0cd548b"
+  },
+  "2019-SupJun-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "1d74ed2a67c83c77"
+  },
+  "2019-SupSep-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "473282d206e76e23"
+  },
+  "2019-SupSep-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "03b080d57607de6e"
+  },
+  "2019-SupSep-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "467391a2e40d460a"
+  },
+  "2019-SupSep-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "de4757f552e27132"
+  },
+  "2019-SupSep-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "056856ee5ff4fa10"
+  },
+  "2019-SupSep-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "159339d7e0218c99"
+  },
+  "2019-SupSep-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "d06e69d33d2d8fc7"
+  },
+  "2019-SupSep-OB-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "766197cb4e3838d8"
+  },
+  "2019-SupSep-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "9f9d2d2963471ade"
+  },
+  "2019-SupSep-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "651c0a48412ccc4d"
+  },
+  "2019-SupSep-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "03-1",
+   "huella_enunciado": "2dd237d18549dc4d"
+  },
+  "2019-SupSep-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "f66c2871ac398c32"
+  },
+  "2019-SupSep-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "8f03af341758e49a"
+  },
+  "2019-SupSep-OB-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "72ce33209f9b6442"
+  },
+  "2019-SupSep-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "e92edf38e6ee6c87"
+  },
+  "2019-TitJun-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "f90de38c1af51d4b"
+  },
+  "2019-TitJun-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "bcc651990bd17d70"
+  },
+  "2019-TitJun-OA-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "5ac17713da3e2650"
+  },
+  "2019-TitJun-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "d9aaedfb73f1cd76"
+  },
+  "2019-TitJun-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "f8ce60280af64d2c"
+  },
+  "2019-TitJun-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "6fe29923cd77f6a0"
+  },
+  "2019-TitJun-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "eaa4ccffb3aeae08"
+  },
+  "2019-TitJun-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-1",
+   "huella_enunciado": "ae98611fc5e9f6f5"
+  },
+  "2019-TitJun-OB-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "964a9adb9cf10a61"
+  },
+  "2019-TitJun-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "112da4256b9e01d2"
+  },
+  "2019-TitJun-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "1eefbcb6735b11b3"
+  },
+  "2019-TitJun-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "90c484f771e92b98"
+  },
+  "2019-TitJun-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "c97353bed371a538"
+  },
+  "2019-TitJun-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "2332b42b5b803e36"
+  },
+  "2019-TitJun-OB-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "cb678cb082dd982c"
+  },
+  "2019-TitJun-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-1",
+   "huella_enunciado": "7f7d50e2ef1a76a9"
+  },
+  "2019-TitSep-OA-P1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "4a388bf99788d7bb"
+  },
+  "2019-TitSep-OA-P1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "01c-1",
+   "huella_enunciado": "367a1499a42aabee"
+  },
+  "2019-TitSep-OA-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "c2162de319f610f6"
+  },
+  "2019-TitSep-OA-P2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "9f891c4ef511d469"
+  },
+  "2019-TitSep-OA-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "c81e90e31985fb98"
+  },
+  "2019-TitSep-OA-P3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "a15d350cdba073fa"
+  },
+  "2019-TitSep-OA-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "5a6d67d417171914"
+  },
+  "2019-TitSep-OA-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-2",
+   "huella_enunciado": "c6f6fd9edced02f8"
+  },
+  "2019-TitSep-OB-P1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "79b6f1d9bbee6e2d"
+  },
+  "2019-TitSep-OB-P2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "4ce64a7b5602a901"
+  },
+  "2019-TitSep-OB-P2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "60a64e4952851738"
+  },
+  "2019-TitSep-OB-P3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "66ee369a0aa6bdbd"
+  },
+  "2019-TitSep-OB-P3-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "3c964a319ae4f011"
+  },
+  "2019-TitSep-OB-P4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "cc8f6173834140be"
+  },
+  "2019-TitSep-OB-P4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-1",
+   "huella_enunciado": "39bb5693b3346ba0"
+  },
+  "2020-ExA-E1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "4da5974c9cb5a1be"
+  },
+  "2020-ExA-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "509789b404d9845e"
+  },
+  "2020-ExA-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "f3e4308414ac4fcd"
+  },
+  "2020-ExA-E2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "49eca36171d65a5c"
+  },
+  "2020-ExA-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "2fe58988e48dc3dd"
+  },
+  "2020-ExA-E3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "b636e1cf7c0ea7b8"
+  },
+  "2020-ExA-E4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "4e0cf659c8538ef4"
+  },
+  "2020-ExA-E5-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "02144dbe91902ec7"
+  },
+  "2020-ExA-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "85e85dd8d71f8029"
+  },
+  "2020-ExA-E6-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "722f5d8a36a408ce"
+  },
+  "2020-ExA-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "cb9c8c4920f33896"
+  },
+  "2020-ExA-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "75019539f8d73f37"
+  },
+  "2020-ExA-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "de1e6873cfa52be4"
+  },
+  "2020-ExA-E8-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "4bad32cd5770c1d0"
+  },
+  "2020-ExB-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "92720c4771c6bc13"
+  },
+  "2020-ExB-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "7d682f8238863cbe"
+  },
+  "2020-ExB-E2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "9fff147532658be5"
+  },
+  "2020-ExB-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "7f5bdce79776752a"
+  },
+  "2020-ExB-E3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "5c53185481b0bc29"
+  },
+  "2020-ExB-E4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "0c60d838a231d97b"
+  },
+  "2020-ExB-E4-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-2",
+   "huella_enunciado": "d19e16202242218c"
+  },
+  "2020-ExB-E5-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "59fcd4b1c9bd8fd7"
+  },
+  "2020-ExB-E5-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-3",
+   "huella_enunciado": "eca66d7227634295"
+  },
+  "2020-ExB-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "7de758d449cbf0a0"
+  },
+  "2020-ExB-E6-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "b7b6a8dfde9e6a7f"
+  },
+  "2020-ExB-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "7cd9ec68ceb2c902"
+  },
+  "2020-ExB-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "77c7bfea773305c8"
+  },
+  "2020-ExB-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "f6e398ba32a10c5e"
+  },
+  "2020-ExB-E8-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-1",
+   "huella_enunciado": "a5f3daff882074d1"
+  },
+  "2020-ExC-E1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "14c683265a598e3b"
+  },
+  "2020-ExC-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "387e21848cda2a1c"
+  },
+  "2020-ExC-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "026c3cd299acea5f"
+  },
+  "2020-ExC-E2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "aedd1dbdfe1a5022"
+  },
+  "2020-ExC-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "218957f534b770d6"
+  },
+  "2020-ExC-E3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "428c64fd140ec9ea"
+  },
+  "2020-ExC-E4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "6699bb22e74eb054"
+  },
+  "2020-ExC-E4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "8a218788294d5010"
+  },
+  "2020-ExC-E5-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "e6050d6b604d36ca"
+  },
+  "2020-ExC-E5-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "e566b3aed3b5d900"
+  },
+  "2020-ExC-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "25238609c17fe7b9"
+  },
+  "2020-ExC-E6-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "1a020b37035c3b5a"
+  },
+  "2020-ExC-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "ec76a54695ce8224"
+  },
+  "2020-ExC-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "d62e3605c37e5fce"
+  },
+  "2020-ExC-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "f83c966bda7c760e"
+  },
+  "2020-ExC-E8-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-1",
+   "huella_enunciado": "3ef0518161375099"
+  },
+  "2020-ExD-E1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "3ccc971ee6104bc3"
+  },
+  "2020-ExD-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "be26b7b55de3df55"
+  },
+  "2020-ExD-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "371dd3c87285c688"
+  },
+  "2020-ExD-E2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "4c6771a3f359515d"
+  },
+  "2020-ExD-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "8fd49c29fb28b4b9"
+  },
+  "2020-ExD-E3-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "217ed6dc6b0ec127"
+  },
+  "2020-ExD-E4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "e49fc534bdd00f94"
+  },
+  "2020-ExD-E4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "3c07a0dd738cb7ff"
+  },
+  "2020-ExD-E5-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "d4cd132a1e623692"
+  },
+  "2020-ExD-E5-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "c7b9dddfb1e8c654"
+  },
+  "2020-ExD-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "0492920a19f3c42b"
+  },
+  "2020-ExD-E6-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "d5f3d941192738cb"
+  },
+  "2020-ExD-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "01a22aae9b728fc8"
+  },
+  "2020-ExD-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "5381f994f6dcb533"
+  },
+  "2020-ExD-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "6f4a88a51a47cde3"
+  },
+  "2020-ExD-E8-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "ce44b63a3198e575"
+  },
+  "2020-ExE-E1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "a2b1280e108363e4"
+  },
+  "2020-ExE-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "0973f30c4e988089"
+  },
+  "2020-ExE-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "2e8fc23fdd05612f"
+  },
+  "2020-ExE-E2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "80010f3e2062dedb"
+  },
+  "2020-ExE-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "1d8eca49666228a1"
+  },
+  "2020-ExE-E3-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "1f145a94fa7ff15e"
+  },
+  "2020-ExE-E4-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "86b4ab9b7b16467a"
+  },
+  "2020-ExE-E4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "3780acb7c1db11e7"
+  },
+  "2020-ExE-E5-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "73f0a089ae58c725"
+  },
+  "2020-ExE-E5-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "413ee96af7ca42ee"
+  },
+  "2020-ExE-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "28196812bfcf2702"
+  },
+  "2020-ExE-E6-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "85babb7e42116124"
+  },
+  "2020-ExE-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "2039fe6e1b16e47a"
+  },
+  "2020-ExE-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "3d6606fc0dafa542"
+  },
+  "2020-ExE-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "4e0c23df096d881f"
+  },
+  "2020-ExE-E8-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "bd5e91c57fa3143b"
+  },
+  "2020-ExF-E1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "1bfd8f995f437a11"
+  },
+  "2020-ExF-E1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "8497aea642cdbd85"
+  },
+  "2020-ExF-E2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "60943ddb296d75d5"
+  },
+  "2020-ExF-E2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "3b62d79e08b21222"
+  },
+  "2020-ExF-E3-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "0c0a5891187ee04e"
+  },
+  "2020-ExF-E3-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "4ee2f7e95baa814e"
+  },
+  "2020-ExF-E4-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "c145cfd121589e1d"
+  },
+  "2020-ExF-E5-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "5be8725aadf56401"
+  },
+  "2020-ExF-E5-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "4ef2737a8d2e1aea"
+  },
+  "2020-ExF-E6-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "7aecadff12858bc3"
+  },
+  "2020-ExF-E6-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "01a",
+   "huella_enunciado": "c42dd9213358458a"
+  },
+  "2020-ExF-E7-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "1f9ea6009109810b"
+  },
+  "2020-ExF-E7-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "115d6b5505748d77"
+  },
+  "2020-ExF-E8-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "737a9e1306981431"
+  },
+  "2020-ExF-E8-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "41b4aa6806f0aede"
+  },
+  "2021-ExtResB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "81952709be3affd4"
+  },
+  "2021-ExtResB-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "969dd3d342fd9063"
+  },
+  "2021-ExtResB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "2ae185d6333cff7b"
+  },
+  "2021-ExtResB-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "7a79d76a78d2fe2a"
+  },
+  "2021-ExtResB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "19bea8a4a34dc2a3"
+  },
+  "2021-ExtResB-B1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "05-1",
+   "huella_enunciado": "4fb0f504edb1c73b"
+  },
+  "2021-ExtResB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "37414ec3844eaf98"
+  },
+  "2021-ExtResB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "51d5e4174c7b9a4a"
+  },
+  "2021-ExtResB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "082e7870bdf196cd"
+  },
+  "2021-ExtResB-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "73d5a776d889bec8"
+  },
+  "2021-ExtResB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "8bdb9c12185f9263"
+  },
+  "2021-ExtResB-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "1b14462a64980be7"
+  },
+  "2021-ExtResB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "ca9141845fba8783"
+  },
+  "2021-ExtResB-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "ccb1f37409261910"
+  },
+  "2021-ExtResB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "1555a61845dbf49f"
+  },
+  "2021-ExtResB-D2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-1",
+   "huella_enunciado": "26e84008de499196"
+  },
+  "2021-ExtSup-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "ec1fd6052c690f8a"
+  },
+  "2021-ExtSup-A1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "01c-1",
+   "huella_enunciado": "63a44a9c03a41c63"
+  },
+  "2021-ExtSup-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "1b7b542a2f8a269f"
+  },
+  "2021-ExtSup-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "93e39818595a9662"
+  },
+  "2021-ExtSup-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "8a5ea5260eef4f78"
+  },
+  "2021-ExtSup-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "b05288487c4e800d"
+  },
+  "2021-ExtSup-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "d1a0b5e9de309dc4"
+  },
+  "2021-ExtSup-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "9c1e662b6dff8f75"
+  },
+  "2021-ExtSup-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "702392cb83028549"
+  },
+  "2021-ExtSup-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "388af172c57b6198"
+  },
+  "2021-ExtSup-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "d2a449340bf93ea7"
+  },
+  "2021-ExtSup-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "2b3eaaf5c35deec5"
+  },
+  "2021-ExtSup-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "ff16859f4a86fe2a"
+  },
+  "2021-ExtSup-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-1",
+   "huella_enunciado": "ae3c07bce1690b84"
+  },
+  "2021-ExtSup-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "ba86257e490ed39b"
+  },
+  "2021-ExtSup-D2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "13-2",
+   "huella_enunciado": "4996d4e4334919e6"
+  },
+  "2021-ExtTit-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "76be0d39445dcfdd"
+  },
+  "2021-ExtTit-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "8fe949f8f53fe3ad"
+  },
+  "2021-ExtTit-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "08c2c39bd6305f8c"
+  },
+  "2021-ExtTit-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "4bc3472f32a8fffd"
+  },
+  "2021-ExtTit-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "1ac17ae14cb8c3f8"
+  },
+  "2021-ExtTit-B1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "43d11b25fbc7f139"
+  },
+  "2021-ExtTit-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "3f3dc65eaca2349a"
+  },
+  "2021-ExtTit-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "ec84bb50ef807b91"
+  },
+  "2021-ExtTit-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "dc5d21cb783280f8"
+  },
+  "2021-ExtTit-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "08-1",
+   "huella_enunciado": "05acd0dd40d6567e"
+  },
+  "2021-ExtTit-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "5b56072f501ca303"
+  },
+  "2021-ExtTit-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "35131a8e646f0866"
+  },
+  "2021-ExtTit-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "e0286069d8bb46a0"
+  },
+  "2021-ExtTit-D1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-2",
+   "huella_enunciado": "7b3f9fa1f1395151"
+  },
+  "2021-ExtTit-D2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "87391abf50037f6e"
+  },
+  "2021-OrdRes-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "2f34ddff1c18ee77"
+  },
+  "2021-OrdRes-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "bcc08e61b0a44f87"
+  },
+  "2021-OrdRes-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "6c5766964c0790a8"
+  },
+  "2021-OrdRes-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "b2935853d1249465"
+  },
+  "2021-OrdRes-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "44f2f1ea0aeb7b58"
+  },
+  "2021-OrdRes-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "7f3547e727095f62"
+  },
+  "2021-OrdRes-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "335ce777cd94c3f2"
+  },
+  "2021-OrdRes-B2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "b3ec6fb2803779c4"
+  },
+  "2021-OrdRes-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "e1894c621aa6d6d6"
+  },
+  "2021-OrdRes-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "a46864fc569b14c6"
+  },
+  "2021-OrdRes-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "88fa85eb4f9cc861"
+  },
+  "2021-OrdRes-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "25b1327535c167de"
+  },
+  "2021-OrdRes-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "788d8b3cabb41be9"
+  },
+  "2021-OrdRes-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-1",
+   "huella_enunciado": "7aff43b6a00fb294"
+  },
+  "2021-OrdRes-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "a9a798a9dcb231b4"
+  },
+  "2021-OrdRes-D2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-1",
+   "huella_enunciado": "db7d025678feb86d"
+  },
+  "2021-OrdSup-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "4382380d6e925964"
+  },
+  "2021-OrdSup-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "dcf2270de986511d"
+  },
+  "2021-OrdSup-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "60899e37606ae20b"
+  },
+  "2021-OrdSup-A2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "01c-1",
+   "huella_enunciado": "0abe9e46d6816424"
+  },
+  "2021-OrdSup-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "d5da2c25a3a8f6d2"
+  },
+  "2021-OrdSup-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "8a94f353d728bd36"
+  },
+  "2021-OrdSup-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "11032fd2102b0dc7"
+  },
+  "2021-OrdSup-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "5ca2b2fb43375a5f"
+  },
+  "2021-OrdSup-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "f5583463d08e8554"
+  },
+  "2021-OrdSup-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "86e98d41aea3ecfa"
+  },
+  "2021-OrdSup-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "b7aac5642cf8c93b"
+  },
+  "2021-OrdSup-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "d7c835e5572c4ae9"
+  },
+  "2021-OrdSup-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "dfca1bb4a6f55de1"
+  },
+  "2021-OrdSup-D1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-2",
+   "huella_enunciado": "de5f0bbd4a4b90d9"
+  },
+  "2021-OrdSup-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "473ffd0f9ce3105d"
+  },
+  "2021-OrdSup-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "44c97daf60bd3453"
+  },
+  "2021-OrdTit-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01a",
+   "huella_enunciado": "27891bd8c11cdfa4"
+  },
+  "2021-OrdTit-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "2a2e515dc5b68afd"
+  },
+  "2021-OrdTit-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "ace3c9a7377b6c02"
+  },
+  "2021-OrdTit-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "76e0ed2dccf173ea"
+  },
+  "2021-OrdTit-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "972f6b8db7df2de6"
+  },
+  "2021-OrdTit-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "bb2082b60a0b3353"
+  },
+  "2021-OrdTit-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "6662cd146980f2ef"
+  },
+  "2021-OrdTit-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "ea17a6bcc8c08732"
+  },
+  "2021-OrdTit-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "2746c16b66899258"
+  },
+  "2021-OrdTit-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "56161ce6f9ae51fa"
+  },
+  "2021-OrdTit-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "09223bbdae7f999f"
+  },
+  "2021-OrdTit-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "bfb2a86a68b34aeb"
+  },
+  "2021-OrdTit-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "0acc0a65a9d32648"
+  },
+  "2021-OrdTit-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "13-2",
+   "huella_enunciado": "13f0979c1551b673"
+  },
+  "2021-OrdTit-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "8408635334a5d50c"
+  },
+  "2021-OrdTit-D2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "12-2",
+   "huella_enunciado": "12e848baebb659f6"
+  },
+  "2022-ExtRes-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "5634c8865c45b9c1"
+  },
+  "2022-ExtRes-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "c903d2817bcb54a6"
+  },
+  "2022-ExtRes-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "c5bbb65faee9573d"
+  },
+  "2022-ExtRes-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "fceb451019248cf5"
+  },
+  "2022-ExtRes-B1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "e63a35fcfdf111a9"
+  },
+  "2022-ExtRes-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "68a11110de062692"
+  },
+  "2022-ExtRes-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "0f12fde8da22c51d"
+  },
+  "2022-ExtRes-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "9fdd3f30a40eae55"
+  },
+  "2022-ExtRes-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "e7b36c866110ad84"
+  },
+  "2022-ExtRes-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "0026ff1c5c53bb86"
+  },
+  "2022-ExtRes-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "0d6c5b54995f23e2"
+  },
+  "2022-ExtRes-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "9e74891695f99a0c"
+  },
+  "2022-ExtRes-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "ee656f5d535e8c02"
+  },
+  "2022-ExtRes-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "8bd3a8600bbc053f"
+  },
+  "2022-ExtRes-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "8e243f89ce680bef"
+  },
+  "2022-ExtSup-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "59e6b15631368636"
+  },
+  "2022-ExtSup-A1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-2",
+   "huella_enunciado": "cdb6def604de0567"
+  },
+  "2022-ExtSup-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "5e01e657d59da12d"
+  },
+  "2022-ExtSup-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "6a3a153fc0552810"
+  },
+  "2022-ExtSup-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "36bfe6502240439b"
+  },
+  "2022-ExtSup-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "da016eed3e8f19c8"
+  },
+  "2022-ExtSup-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "852bc915c63dae98"
+  },
+  "2022-ExtSup-B2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "94d8558065ce9ebc"
+  },
+  "2022-ExtSup-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "2d51161ba3e5b687"
+  },
+  "2022-ExtSup-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "f4904f2f9dac017b"
+  },
+  "2022-ExtSup-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "0ab97999d9b6c185"
+  },
+  "2022-ExtSup-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "08-1",
+   "huella_enunciado": "024a1d3ae32935a8"
+  },
+  "2022-ExtSup-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "0899e104c3d97962"
+  },
+  "2022-ExtSup-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "1cd4618e7184ab0d"
+  },
+  "2022-ExtSup-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "ae4b1af539d7be09"
+  },
+  "2022-ExtSup-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "c96f690305069c7f"
+  },
+  "2022-ExtTit-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "69714940c7da1931"
+  },
+  "2022-ExtTit-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "9426d6317d6f38ea"
+  },
+  "2022-ExtTit-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "33380121ec7250aa"
+  },
+  "2022-ExtTit-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "b429b8e2615634dc"
+  },
+  "2022-ExtTit-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "a6cbb82e71f02319"
+  },
+  "2022-ExtTit-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "1e05c5c8de498402"
+  },
+  "2022-ExtTit-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "5d7755d215f53ed3"
+  },
+  "2022-ExtTit-B2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "8fd2143112729433"
+  },
+  "2022-ExtTit-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "e4e36e5ad2e500ec"
+  },
+  "2022-ExtTit-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "5b33aab92cf4bd0b"
+  },
+  "2022-ExtTit-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "2452a05ac6226de5"
+  },
+  "2022-ExtTit-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "327402914331de3d"
+  },
+  "2022-ExtTit-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "9760ddff566b15bb"
+  },
+  "2022-ExtTit-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "409af7173c6b3be6"
+  },
+  "2022-ExtTit-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "38efcb20e954e441"
+  },
+  "2022-ExtTit-D2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-2",
+   "huella_enunciado": "601f6b467c7a2dfd"
+  },
+  "2022-OrdRes-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "50f75625f05a8507"
+  },
+  "2022-OrdRes-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "edc728bd483f5c97"
+  },
+  "2022-OrdRes-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "0a445f4a9684cb0b"
+  },
+  "2022-OrdRes-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "5fe127cf1bebc79f"
+  },
+  "2022-OrdRes-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "0a7c6b002fe4573a"
+  },
+  "2022-OrdRes-B1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "c405b2d5f0607ea1"
+  },
+  "2022-OrdRes-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "771299f992f88c36"
+  },
+  "2022-OrdRes-B2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "03ad322fcf77934a"
+  },
+  "2022-OrdRes-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "e80830a1147a8897"
+  },
+  "2022-OrdRes-C1-b": {
+   "tipo": "problema",
+   "nivel": 4,
+   "leccion": "10-1",
+   "huella_enunciado": "d6971b4b416b2f9d"
+  },
+  "2022-OrdRes-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "97a9dc536a4018d1"
+  },
+  "2022-OrdRes-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "f6ed755facae1c30"
+  },
+  "2022-OrdRes-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "c0cb2cc6e908c122"
+  },
+  "2022-OrdRes-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "1dd6e8b49fb68f41"
+  },
+  "2022-OrdRes-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "253631ae0a6e824d"
+  },
+  "2022-OrdRes-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "9a4525963e06f322"
+  },
+  "2022-OrdSup-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "105b369a4b75d80d"
+  },
+  "2022-OrdSup-A1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-3",
+   "huella_enunciado": "81d03284b3e0dbc6"
+  },
+  "2022-OrdSup-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "813405609db53698"
+  },
+  "2022-OrdSup-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "0095baf3e5124b50"
+  },
+  "2022-OrdSup-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "e6abb0bd409bbe99"
+  },
+  "2022-OrdSup-B1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "03-1",
+   "huella_enunciado": "3fe9ca2eb257ea9e"
+  },
+  "2022-OrdSup-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "0ae88ee663b99cca"
+  },
+  "2022-OrdSup-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "8d882473a300f126"
+  },
+  "2022-OrdSup-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "09c36a0c67495cce"
+  },
+  "2022-OrdSup-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "1a31b358e6f8ba3c"
+  },
+  "2022-OrdSup-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "96c71f7974cecc7f"
+  },
+  "2022-OrdSup-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "88ae41407a5cca85"
+  },
+  "2022-OrdSup-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "300ed64d95b3a64c"
+  },
+  "2022-OrdSup-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "fca752a2497ef1bf"
+  },
+  "2022-OrdSup-D2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "13-2",
+   "huella_enunciado": "d1b9a631cbf34d45"
+  },
+  "2022-OrdTit-A1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "01c-1",
+   "huella_enunciado": "73189ddf513a0f8d"
+  },
+  "2022-OrdTit-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "8431b2dfa8c17eca"
+  },
+  "2022-OrdTit-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "412c53bce0e01170"
+  },
+  "2022-OrdTit-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "0763d9ac116ab7b0"
+  },
+  "2022-OrdTit-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "dccd2c8a9bc355f5"
+  },
+  "2022-OrdTit-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "fcaf3f88f0a9b4e8"
+  },
+  "2022-OrdTit-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "52fe6acbda5434dd"
+  },
+  "2022-OrdTit-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "b5b448cb1cae188f"
+  },
+  "2022-OrdTit-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "48d7d6196cccd208"
+  },
+  "2022-OrdTit-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "eed7fc52bcf209f1"
+  },
+  "2022-OrdTit-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "d6d815e4ff34d7ca"
+  },
+  "2022-OrdTit-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "76913e0968ae0ca8"
+  },
+  "2022-OrdTit-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "ce896228c9357526"
+  },
+  "2022-OrdTit-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "83d505b9ddb2bad9"
+  },
+  "2023-ResA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "c0dfa0df826a0d1f"
+  },
+  "2023-ResA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "e5236db6ad0ea68b"
+  },
+  "2023-ResA-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "053c249040580fb8"
+  },
+  "2023-ResA-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "528e52a7c27b9b29"
+  },
+  "2023-ResA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "6fab7cf2bb2ff41f"
+  },
+  "2023-ResA-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "3e5b2d598b993786"
+  },
+  "2023-ResA-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "7538ebf9ec19af7a"
+  },
+  "2023-ResA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "96f823198e9eedd0"
+  },
+  "2023-ResA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "e96af9396cc41b64"
+  },
+  "2023-ResA-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "51cafa8657e7cb56"
+  },
+  "2023-ResA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "32642352beb14771"
+  },
+  "2023-ResA-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "c5012d6b330c6118"
+  },
+  "2023-ResA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "300aec90b241d77e"
+  },
+  "2023-ResA-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "5de50e51a6cce98d"
+  },
+  "2023-ResA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "52627946dcf66d91"
+  },
+  "2023-ResB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01a",
+   "huella_enunciado": "a1adfacd9b06eda7"
+  },
+  "2023-ResB-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "986c13128246c511"
+  },
+  "2023-ResB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "6377ba6fb765d361"
+  },
+  "2023-ResB-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "0d3f37398f800679"
+  },
+  "2023-ResB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "f6a047d58fa4b716"
+  },
+  "2023-ResB-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01a",
+   "huella_enunciado": "7124a297f512f169"
+  },
+  "2023-ResB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "43b082c085f8c47f"
+  },
+  "2023-ResB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "8d6eabe6f9f5f4cc"
+  },
+  "2023-ResB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "63050f7648611950"
+  },
+  "2023-ResB-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "20ef76213def5d54"
+  },
+  "2023-ResB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "37a01e76e335c8fd"
+  },
+  "2023-ResB-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "ec82cc95eb5748d1"
+  },
+  "2023-ResB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "16f506cd98f289c7"
+  },
+  "2023-ResB-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-1",
+   "huella_enunciado": "58811b0df8497d3f"
+  },
+  "2023-ResB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "01d170084bb4c6b5"
+  },
+  "2023-ResB-D2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "13-2",
+   "huella_enunciado": "9a763f3931058d95"
+  },
+  "2023-SupA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "b2070d642186e739"
+  },
+  "2023-SupA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "f15e645930c7c3a0"
+  },
+  "2023-SupA-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "bb4f4fd984ecb284"
+  },
+  "2023-SupA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "39e24920a984f638"
+  },
+  "2023-SupA-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "7f69635ab833a9f5"
+  },
+  "2023-SupA-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "93e15d6f83b6714d"
+  },
+  "2023-SupA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "7e753c51382a7fc5"
+  },
+  "2023-SupA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "cdd4fda0d05bb807"
+  },
+  "2023-SupA-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "524fc5dc68badd4a"
+  },
+  "2023-SupA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "48921afca45ec5b3"
+  },
+  "2023-SupA-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "08-1",
+   "huella_enunciado": "74be02cc85dbb7ca"
+  },
+  "2023-SupA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "7eee163836125669"
+  },
+  "2023-SupA-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "59913b79466269cb"
+  },
+  "2023-SupA-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "2427047f3f3ed4db"
+  },
+  "2023-SupA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "e26bacc97661d581"
+  },
+  "2023-SupB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "8d61189113777dbc"
+  },
+  "2023-SupB-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "ac143d89f935cfa4"
+  },
+  "2023-SupB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "4b0cedb4776e5f9e"
+  },
+  "2023-SupB-A2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "01c-1",
+   "huella_enunciado": "95256a7a307a7942"
+  },
+  "2023-SupB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "c35ff6a4bcf5925b"
+  },
+  "2023-SupB-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "865886dd6c79412c"
+  },
+  "2023-SupB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "acf2af7ae2c1f7fe"
+  },
+  "2023-SupB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "73e0d8d1eafab292"
+  },
+  "2023-SupB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "e4e30e0968baf7b0"
+  },
+  "2023-SupB-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "d8079dac7cacfb32"
+  },
+  "2023-SupB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "4f6d2e7bb2257f62"
+  },
+  "2023-SupB-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "c0745b74b641a30a"
+  },
+  "2023-SupB-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "46664587656cbbb9"
+  },
+  "2023-SupB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "9b84406d00ab7e58"
+  },
+  "2023-SupB-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "8ac894499fc5deee"
+  },
+  "2023-TitA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "62275138a66d3e68"
+  },
+  "2023-TitA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "1d7dbd9e16125bed"
+  },
+  "2023-TitA-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "7cdd3dbc0330e7c5"
+  },
+  "2023-TitA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "1f97f5b7f853f695"
+  },
+  "2023-TitA-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "bf1c490f9dc11a6a"
+  },
+  "2023-TitA-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "7ed92004a8d6cf6a"
+  },
+  "2023-TitA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "0e469bab70f7edf9"
+  },
+  "2023-TitA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "3e53462b1a8ed20b"
+  },
+  "2023-TitA-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "9b6c05c72eb9b7e2"
+  },
+  "2023-TitA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "f94f829c06004ac1"
+  },
+  "2023-TitA-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "a1145d9c66221954"
+  },
+  "2023-TitA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "f940a358f2af79ea"
+  },
+  "2023-TitA-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "f5a1150c7d3c7ea6"
+  },
+  "2023-TitA-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "f27c31830465bd76"
+  },
+  "2023-TitA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "1a85eb0962cd9986"
+  },
+  "2023-TitB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "8f5d5351cd3f29a2"
+  },
+  "2023-TitB-A1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-3",
+   "huella_enunciado": "aeae06b5c09e1554"
+  },
+  "2023-TitB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "98a7e2ef7884e077"
+  },
+  "2023-TitB-A2-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-2",
+   "huella_enunciado": "28f870068cce26f1"
+  },
+  "2023-TitB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "aca5f7f25dd37e83"
+  },
+  "2023-TitB-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "f298a5d833b0bd8a"
+  },
+  "2023-TitB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "32bc0e859d36dc29"
+  },
+  "2023-TitB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "f6ea1113bb24fdde"
+  },
+  "2023-TitB-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "6fd7b963fb41db45"
+  },
+  "2023-TitB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "b988767eaba962ca"
+  },
+  "2023-TitB-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "f514631cd860de01"
+  },
+  "2023-TitB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "731a9c18ef7f522b"
+  },
+  "2023-TitB-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "2572caa9db74a227"
+  },
+  "2023-TitB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "b85382994952a668"
+  },
+  "2023-TitB-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "4fcf773b5d985108"
+  },
+  "2024-ResA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "def0dede2380429d"
+  },
+  "2024-ResA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "ec0a281208227387"
+  },
+  "2024-ResA-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "b70861acea1c1212"
+  },
+  "2024-ResA-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "030463fbb3a34105"
+  },
+  "2024-ResA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "684a411a604a68ca"
+  },
+  "2024-ResA-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "2b8fd82f289f63d8"
+  },
+  "2024-ResA-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "0cfb58f238819944"
+  },
+  "2024-ResA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "e88d8b22cbfb5e7d"
+  },
+  "2024-ResA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "582e9cf59e0b80eb"
+  },
+  "2024-ResA-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "71be22169e63227c"
+  },
+  "2024-ResA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "fdc804c2c8545a5f"
+  },
+  "2024-ResA-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "c3ba8813e921982c"
+  },
+  "2024-ResA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "8024e0caba7016e2"
+  },
+  "2024-ResA-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "246f587581e0e914"
+  },
+  "2024-ResA-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "d57d05cfae14533f"
+  },
+  "2024-ResA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "bd1eb7326a6ddcca"
+  },
+  "2024-ResB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "b8c72dfced5179db"
+  },
+  "2024-ResB-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "766e23b0b7d99849"
+  },
+  "2024-ResB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-1",
+   "huella_enunciado": "d9deb5a0c20f13dc"
+  },
+  "2024-ResB-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "cc3e80c312a61fac"
+  },
+  "2024-ResB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "c5bd2706beacdfcc"
+  },
+  "2024-ResB-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "5bd730613b7e651f"
+  },
+  "2024-ResB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "55c2b737cd8af832"
+  },
+  "2024-ResB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01b-2",
+   "huella_enunciado": "981fd28f9cf8fb77"
+  },
+  "2024-ResB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "f279142f9945f45b"
+  },
+  "2024-ResB-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "f6dcf14028e45d33"
+  },
+  "2024-ResB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "08-1",
+   "huella_enunciado": "fe729cedbbdbea18"
+  },
+  "2024-ResB-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "07-1",
+   "huella_enunciado": "84975b71a10b6f1f"
+  },
+  "2024-ResB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "776d582a6c500d48"
+  },
+  "2024-ResB-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "13-2",
+   "huella_enunciado": "62d9d0efafc9c007"
+  },
+  "2024-ResB-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "961a5b346a0e7518"
+  },
+  "2024-SupA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "979d4409722650cb"
+  },
+  "2024-SupA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "bdfc99aae514b8ba"
+  },
+  "2024-SupA-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "060c76cacf183a15"
+  },
+  "2024-SupA-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "413c987203e028a7"
+  },
+  "2024-SupA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "2f98676f0e24d915"
+  },
+  "2024-SupA-B1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "4338a1f344cf7a9b"
+  },
+  "2024-SupA-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "930f5a468962fad2"
+  },
+  "2024-SupA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "799eab72d761be13"
+  },
+  "2024-SupA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "113acdc05d5a769e"
+  },
+  "2024-SupA-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "a4220151733ee47b"
+  },
+  "2024-SupA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "06-1",
+   "huella_enunciado": "9728eb88d0fd8aca"
+  },
+  "2024-SupA-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "06-1",
+   "huella_enunciado": "06e64d6a4cfdd797"
+  },
+  "2024-SupA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "969d5c15762ca517"
+  },
+  "2024-SupA-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-1",
+   "huella_enunciado": "c341cc260f93ce36"
+  },
+  "2024-SupA-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "601426b5596c4546"
+  },
+  "2024-SupA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "c16025d91676db14"
+  },
+  "2024-SupB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "469ac1dc577dd35d"
+  },
+  "2024-SupB-A1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "01c-1",
+   "huella_enunciado": "bf8b65b68b619b88"
+  },
+  "2024-SupB-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "d15fc1153abf454e"
+  },
+  "2024-SupB-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "db3c58f34904e393"
+  },
+  "2024-SupB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "7359a53b819c8828"
+  },
+  "2024-SupB-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "b761a62cc8d98e14"
+  },
+  "2024-SupB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "efae557afb798844"
+  },
+  "2024-SupB-C1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "556cce4d81235859"
+  },
+  "2024-SupB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "e08b8ce7ec027435"
+  },
+  "2024-SupB-C2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "7a33c147bb9d28bb"
+  },
+  "2024-SupB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "c708b137908aec67"
+  },
+  "2024-SupB-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "13-1",
+   "huella_enunciado": "d911b5765167b3d7"
+  },
+  "2024-SupB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "1df58353bda27b61"
+  },
+  "2024-SupB-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "b31434c83223bb55"
+  },
+  "2024-TitA-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "a70e2be2f7e3095b"
+  },
+  "2024-TitA-A1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "1b938bccee58e2d8"
+  },
+  "2024-TitA-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "ba911592e3a1438c"
+  },
+  "2024-TitA-A2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-3",
+   "huella_enunciado": "0a62f96cecc1a097"
+  },
+  "2024-TitA-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "7e4ebf0f1d7060bc"
+  },
+  "2024-TitA-B1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "a677155f4cab4206"
+  },
+  "2024-TitA-B2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "eda5cd1412b39ec0"
+  },
+  "2024-TitA-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "51b9d02a84c19a46"
+  },
+  "2024-TitA-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "9deb17ab8c3a88c8"
+  },
+  "2024-TitA-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "4fac1e45357fa4f8"
+  },
+  "2024-TitA-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "e4aceec45f36778f"
+  },
+  "2024-TitA-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "6803f5084b98c2af"
+  },
+  "2024-TitA-D1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "e46536d2e8796878"
+  },
+  "2024-TitA-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "db767dac4d1596e1"
+  },
+  "2024-TitA-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "ca5722c6c2c990e6"
+  },
+  "2024-TitB-A1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "eccd887cfeba101a"
+  },
+  "2024-TitB-A1-b": {
+   "tipo": "problema",
+   "nivel": 1,
+   "leccion": "02-2",
+   "huella_enunciado": "76fa718bbb4e27d2"
+  },
+  "2024-TitB-A2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "9f7d91e49cd9e74c"
+  },
+  "2024-TitB-A2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "f28e616098181c37"
+  },
+  "2024-TitB-B1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "6a6e870e88db9f03"
+  },
+  "2024-TitB-B1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "b91a9d35a917910f"
+  },
+  "2024-TitB-B2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "758ac5a33f5b9803"
+  },
+  "2024-TitB-B2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "acd5149c7bd47156"
+  },
+  "2024-TitB-C1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "cd837c557b1fb9ab"
+  },
+  "2024-TitB-C1-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "87acd79a2dfff606"
+  },
+  "2024-TitB-C2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "7c217533b3450148"
+  },
+  "2024-TitB-C2-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "07-1",
+   "huella_enunciado": "9a8153f81cfcbb47"
+  },
+  "2024-TitB-D1-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "0a2d497c43333540"
+  },
+  "2024-TitB-D1-b": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-1",
+   "huella_enunciado": "e7036004189920a8"
+  },
+  "2024-TitB-D2-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "cac688158df06a5a"
+  },
+  "2024-TitB-D2-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "ae3d8141c989da6b"
+  },
+  "2025-Sup1A-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "956160c59b388217"
+  },
+  "2025-Sup1A-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "fe8388cc39d69f4f"
+  },
+  "2025-Sup1A-A-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-2",
+   "huella_enunciado": "6769edf790ef4157"
+  },
+  "2025-Sup1A-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "dba337b6a652aafc"
+  },
+  "2025-Sup1A-B-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "0adc8a82a08accac"
+  },
+  "2025-Sup1A-B-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "b0f427241d0534d6"
+  },
+  "2025-Sup1A-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "06-1",
+   "huella_enunciado": "d89980807ded75ca"
+  },
+  "2025-Sup1A-C-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "a380ee1c3876cd3c"
+  },
+  "2025-Sup1A-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "239da3ea6e64ee4c"
+  },
+  "2025-Sup1A-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "855df00a18bb19e5"
+  },
+  "2025-Sup1A-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "6ef4d31d43d1606b"
+  },
+  "2025-Sup1A-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "37b71986f60f9e86"
+  },
+  "2025-Sup1B-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-1",
+   "huella_enunciado": "6746aac254de9aea"
+  },
+  "2025-Sup1B-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "1b92c757be479b42"
+  },
+  "2025-Sup1B-A-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "7b887cec53cfa028"
+  },
+  "2025-Sup1B-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "c363267aa0e20cd8"
+  },
+  "2025-Sup1B-B-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "7fe3d00082d9592f"
+  },
+  "2025-Sup1B-B-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "04-1",
+   "huella_enunciado": "4dcb71386b6b58e6"
+  },
+  "2025-Sup1B-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "8dac816d22a07415"
+  },
+  "2025-Sup1B-C-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "bf1e24526f6beaf1"
+  },
+  "2025-Sup1B-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "06-1",
+   "huella_enunciado": "5feda88bd10533d3"
+  },
+  "2025-Sup1B-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "80833c500c9a52dc"
+  },
+  "2025-Sup1B-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "f159551efb51c182"
+  },
+  "2025-Sup1B-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "a9b4d08eb1224cb5"
+  },
+  "2025-Sup2A-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "5248389d3a93da71"
+  },
+  "2025-Sup2A-A-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "01c-1",
+   "huella_enunciado": "31489f59f0d0951e"
+  },
+  "2025-Sup2A-A-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-1",
+   "huella_enunciado": "177994e662a4fcd0"
+  },
+  "2025-Sup2A-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "13afa63e022cc4a5"
+  },
+  "2025-Sup2A-B-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "cd6761ed2239267b"
+  },
+  "2025-Sup2A-B-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "4474203aaf2b591f"
+  },
+  "2025-Sup2A-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "270b9cb0b59faa28"
+  },
+  "2025-Sup2A-C-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "d2b7c0607cba764c"
+  },
+  "2025-Sup2A-C-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "09-1",
+   "huella_enunciado": "5091561b3240c118"
+  },
+  "2025-Sup2A-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "6efb06183f2f1785"
+  },
+  "2025-Sup2A-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "955b9ce44c952ba5"
+  },
+  "2025-Sup2A-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "d40b251cddfd3a31"
+  },
+  "2025-Sup2B-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "9369e8650ba2654e"
+  },
+  "2025-Sup2B-A-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-2",
+   "huella_enunciado": "90d6c631b804c590"
+  },
+  "2025-Sup2B-A-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "4bf9945bf12bfb86"
+  },
+  "2025-Sup2B-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "9986809d72b3f9f1"
+  },
+  "2025-Sup2B-B-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "10e38d5b551efceb"
+  },
+  "2025-Sup2B-B-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "b9754402b06df661"
+  },
+  "2025-Sup2B-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "09-1",
+   "huella_enunciado": "30a4761f16bd5ff9"
+  },
+  "2025-Sup2B-C-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "10-1",
+   "huella_enunciado": "b537d6639531acdb"
+  },
+  "2025-Sup2B-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "6ae376a1cba4123f"
+  },
+  "2025-Sup2B-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-1",
+   "huella_enunciado": "5e7dbb9e5631ea9b"
+  },
+  "2025-Sup2B-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "fe1cc97d87d815b0"
+  },
+  "2025-Sup2B-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "227300b79fa4ea91"
+  },
+  "2025-TitA-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "588878ab43175432"
+  },
+  "2025-TitA-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "58f828ba75f0c284"
+  },
+  "2025-TitA-A-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "02-2",
+   "huella_enunciado": "d75cc3874794f5b9"
+  },
+  "2025-TitA-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "5c25984c56cc6015"
+  },
+  "2025-TitA-B-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "f00c6d7dce9b3294"
+  },
+  "2025-TitA-B-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "2fd6280d0db452c5"
+  },
+  "2025-TitA-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "37940ff3d4be9967"
+  },
+  "2025-TitA-C-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "07-1",
+   "huella_enunciado": "b46a8e19b7532b1c"
+  },
+  "2025-TitA-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "71f04ba57e832095"
+  },
+  "2025-TitA-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "23d71bd87d1ef1f5"
+  },
+  "2025-TitA-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "0daa726e08b03d6a"
+  },
+  "2025-TitA-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "1ead66429b564d0f"
+  },
+  "2025-TitB-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "a814f0351d111f9d"
+  },
+  "2025-TitB-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "3c4050cca5398127"
+  },
+  "2025-TitB-A-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-3",
+   "huella_enunciado": "f74b1534688423f8"
+  },
+  "2025-TitB-B-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "b7fc94cf853ca447"
+  },
+  "2025-TitB-B-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "597a131e1b012d3c"
+  },
+  "2025-TitB-B-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "c4ef37dccc0a8641"
+  },
+  "2025-TitB-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "6c522402989fb3b5"
+  },
+  "2025-TitB-C-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "09-1",
+   "huella_enunciado": "46e91cf5bbb35742"
+  },
+  "2025-TitB-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "616e7d155e769b1e"
+  },
+  "2025-TitB-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "96bc855c70a45b22"
+  },
+  "2025-TitB-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "4f34d6cc7df288fb"
+  },
+  "2025-TitB-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-1",
+   "huella_enunciado": "d615b9ab16c781c3"
+  },
+  "2026-ExtTit-A-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "122594c73d48c6ae"
+  },
+  "2026-ExtTit-A-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-3",
+   "huella_enunciado": "f495b84b99df3493"
+  },
+  "2026-ExtTit-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "eb685640942795b6"
+  },
+  "2026-ExtTit-A-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "3ad12551f623dfcd"
+  },
+  "2026-ExtTit-B-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "78fa538527646603"
+  },
+  "2026-ExtTit-B-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "2c1b6c2e66f93f48"
+  },
+  "2026-ExtTit-B-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "05-1",
+   "huella_enunciado": "a1773d7e3d24573f"
+  },
+  "2026-ExtTit-B-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "03-1",
+   "huella_enunciado": "45ebb9e61e9672bd"
+  },
+  "2026-ExtTit-C-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "06-1",
+   "huella_enunciado": "037a2111acc3b1b3"
+  },
+  "2026-ExtTit-C-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "07-1",
+   "huella_enunciado": "71c4424596c0d14c"
+  },
+  "2026-ExtTit-D-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "13-2",
+   "huella_enunciado": "a610a942289ab51b"
+  },
+  "2026-ExtTit-D-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "753dfe18363347c4"
+  },
+  "2026-ExtTit-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "13-2",
+   "huella_enunciado": "1716390a67cb2a48"
+  },
+  "2026-ExtTit-D-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "12-2",
+   "huella_enunciado": "f64e0e92fcf4c417"
+  },
+  "2026-OrdInc-A-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "02-2",
+   "huella_enunciado": "84d94b63ee217da5"
+  },
+  "2026-OrdInc-A-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "6dbc48df6a74f991"
+  },
+  "2026-OrdInc-A-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "02-2",
+   "huella_enunciado": "c007a59fbd95a190"
+  },
+  "2026-OrdInc-A-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "01c-1",
+   "huella_enunciado": "8d8967e7c33dacb0"
+  },
+  "2026-OrdInc-B-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "883e8aaee516705c"
+  },
+  "2026-OrdInc-B-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "04-1",
+   "huella_enunciado": "43311ff4f0bdaa6e"
+  },
+  "2026-OrdInc-B-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "83b0edf9c9673f96"
+  },
+  "2026-OrdInc-B-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "04-1",
+   "huella_enunciado": "9be3b019b725c297"
+  },
+  "2026-OrdInc-C-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "975a56a1090c3bda"
+  },
+  "2026-OrdInc-C-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "06-1",
+   "huella_enunciado": "ed8a1546e4fde3ff"
+  },
+  "2026-OrdInc-C-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "a97324f1672e03d4"
+  },
+  "2026-OrdInc-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "06-1",
+   "huella_enunciado": "e98417b71a4963d1"
+  },
+  "2026-OrdInc-D-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "587d204f3f7066b6"
+  },
+  "2026-OrdInc-D-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "b704290e03a86d22"
+  },
+  "2026-OrdTit-A-a": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "01c-1",
+   "huella_enunciado": "dca42cfe55b36165"
+  },
+  "2026-OrdTit-A-b": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "01c-1",
+   "huella_enunciado": "2c81cce4e2f29199"
+  },
+  "2026-OrdTit-B-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "05-1",
+   "huella_enunciado": "0e19ff573d60855f"
+  },
+  "2026-OrdTit-B-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "03-1",
+   "huella_enunciado": "dbde41d32e1c2f12"
+  },
+  "2026-OrdTit-B-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "05-1",
+   "huella_enunciado": "c3b5c760f5fd0a43"
+  },
+  "2026-OrdTit-B-b2": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "03-1",
+   "huella_enunciado": "3368031a82bfab9f"
+  },
+  "2026-OrdTit-C-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "10-1",
+   "huella_enunciado": "7ee378117e9a149a"
+  },
+  "2026-OrdTit-C-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "07-1",
+   "huella_enunciado": "c29711173b34bf42"
+  },
+  "2026-OrdTit-C-b1": {
+   "tipo": "problema",
+   "nivel": 3,
+   "leccion": "10-1",
+   "huella_enunciado": "e2d4139bb3e7349b"
+  },
+  "2026-OrdTit-C-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "08-1",
+   "huella_enunciado": "d83e059a298a70db"
+  },
+  "2026-OrdTit-D-a1": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-1",
+   "huella_enunciado": "4c88a18dc0761396"
+  },
+  "2026-OrdTit-D-a2": {
+   "tipo": "cuestion",
+   "nivel": null,
+   "leccion": "12-2",
+   "huella_enunciado": "cb56a213babf16a2"
+  },
+  "2026-OrdTit-D-b1": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-1",
+   "huella_enunciado": "f88a3795bc6609fb"
+  },
+  "2026-OrdTit-D-b2": {
+   "tipo": "problema",
+   "nivel": 2,
+   "leccion": "12-2",
+   "huella_enunciado": "896dcc20c45eca3c"
+  }
+ }
+}

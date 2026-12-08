@@ -1,0 +1,113 @@
+[
+ {
+  "id": "W-04-01",
+  "tema": "04",
+  "leccion": "04-1",
+  "pregunta": "¿Por qué las auroras se ven cerca de los polos?",
+  "etiquetas": [
+   "aurora",
+   "fenómeno cotidiano",
+   "Lorentz",
+   "campo terrestre"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El Sol lanza partículas con carga. El campo magnético de la Tierra las desvía y las obliga a ir enrolladas alrededor de sus líneas, como cuentas en un hilo. Esas líneas bajan hasta el suelo cerca de los polos: allí las partículas chocan con el aire y lo hacen brillar."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La fuerza de Lorentz es perpendicular a $\\vec v$ y a $\\vec B$. La componente de la velocidad paralela a $\\vec B$ no sufre fuerza y la perpendicular hace girar a la partícula: el resultado es una **hélice** alrededor de la línea de campo. Las líneas del campo terrestre entran en la Tierra cerca de los polos magnéticos, y por ahí llegan las partículas a la atmósfera."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Cerca del ecuador las líneas son paralelas al suelo: las partículas que llegan desde el Sol tienen velocidad casi perpendicular al campo y son desviadas de vuelta al espacio. El campo magnético terrestre es un escudo; los colores vienen del oxígeno (verde y rojo) y del nitrógeno (violeta) excitados por los choques."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-04-1-01",
+   "2026-OrdInc-B-a2"
+  ],
+  "figura": "F-04-1-lorentz",
+  "verificacion": null
+ },
+ {
+  "id": "W-04-02",
+  "tema": "04",
+  "leccion": "04-1",
+  "pregunta": "¿Por qué la fuerza magnética no puede acelerar ni frenar una carga?",
+  "etiquetas": [
+   "trabajo",
+   "Lorentz",
+   "no conservativo",
+   "energía cinética"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La fuerza magnética siempre empuja de lado, nunca hacia delante ni hacia atrás. Es como el timón de un barco: lo hace girar, pero no lo hace ir más rápido ni más despacio."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "$\\vec F=q\\vec v\\times\\vec B$ es siempre perpendicular a $\\vec v$, así que su potencia $\\vec F\\cdot\\vec v$ es cero en todo momento: **no hace trabajo** y la energía cinética no cambia. Solo cambia la dirección de la velocidad. Para acelerar partículas se usan campos **eléctricos** (como en el problema de la partícula alfa); el magnético solo las guía."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Por eso no tiene sentido una «energía potencial magnética» de una carga: una energía potencial necesita una fuerza conservativa que dependa solo de la posición, y la de Lorentz depende de la velocidad. Además, las líneas de $\\vec B$ son **cerradas**: la circulación de $\\vec B$ alrededor de una corriente no es nula. Es lo que las Directrices llaman «campo no conservativo»."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-04-1-01",
+   "P-04-1-02"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-04-03",
+  "tema": "04",
+  "leccion": "04-1",
+  "pregunta": "¿Por qué un imán atrae un clip si dentro de él no hay cables con corriente?",
+  "etiquetas": [
+   "imanes",
+   "corrientes",
+   "origen del campo magnético",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Dentro de cada átomo hay electrones que se mueven y giran: son corrientes diminutas, cada una como un imán minúsculo. En un imán, millones de esos imanes diminutos apuntan hacia el mismo lado y se suman. En un clip están desordenados, pero al acercar el imán se ordenan y el clip se convierte en imán por un rato."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Todo campo magnético lo crean **cargas en movimiento**: corrientes en un cable o corrientes atómicas. Por eso una espira o una bobina con corriente tienen líneas de campo como las de un imán, con su polo norte y su polo sur, y por eso no existen polos sueltos: si partes un imán, tienes dos imanes."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "En los materiales ferromagnéticos (hierro, níquel, cobalto) esos imanes atómicos —sobre todo el espín del electrón— se alinean por zonas (dominios). Por encima de una temperatura (punto de Curie) el orden se pierde y el imán deja de serlo. El detalle no se exige; sí la idea de que imanes y corrientes son lo mismo."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-04-1-hilo",
+  "verificacion": null
+ }
+]

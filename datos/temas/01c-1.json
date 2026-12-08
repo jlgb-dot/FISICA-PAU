@@ -1,0 +1,426 @@
+{
+ "id": "01c-1",
+ "tema": "01c",
+ "bloque": "A",
+ "titulo": "Plano inclinado: fuerzas, trabajo y energía",
+ "estado": "repaso",
+ "version": 1,
+ "fuente_fipato": "fipato01dinamica [42]-[51] (leyes de Newton, fuerzas, plano inclinado) y fipato01trabajoyenergia [64]-[81]",
+ "duracion_min": 45,
+ "prerrequisitos": [
+  "00"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Esquema de las fuerzas sobre un cuerpo apoyado, con o sin rozamiento",
+   "Trabajo de cada fuerza y trabajo total; signo del trabajo",
+   "Teorema de la energía cinética",
+   "Fuerzas conservativas: trabajo independiente del camino, $W=-\\Delta E_p$; solo importan las diferencias de energía potencial",
+   "Balances de energía con rozamiento ($W_{NC}=\\Delta E_m$)"
+  ],
+  "no_se_exige": [
+   "Cuerpos enlazados y poleas (no caen en la PAU reciente)",
+   "Dinámica circular fuera de las órbitas y de las cargas en campos"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Para un cuerpo que se desliza, las **fuerzas** dicen hacia dónde acelera y la **energía** dice cuánto llega a correr: el trabajo del rozamiento es la energía que se pierde por el camino."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "La energía es como el dinero de una cuenta. La energía potencial es el ahorro (depende de la altura); la cinética, el dinero en el bolsillo (depende de la velocidad). Bajar una cuesta es pasar ahorro al bolsillo; el rozamiento es una comisión que el banco se queda en cada movimiento."
+    }
+   ],
+   "donde_falla": "El dinero no se crea, pero tampoco se convierte en «calor»: la comisión del rozamiento no desaparece, se va a la energía interna de las superficies. Y el «cero» del ahorro (la altura de referencia) lo eliges tú; el del bolsillo no.",
+   "figura": "F-01c-1-plano"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "En el bloque A: cuerpos **apoyados** sobre superficies con o sin rozamiento, con **esquema de fuerzas**, y balances de energía. Es el apartado b) que más se repite (30 problemas desde 2019)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Leyes de Newton.** Si la fuerza neta es nula, el cuerpo sigue en reposo o con velocidad constante. Si no, acelera según $\\sum\\vec F=m\\vec a$. Y las fuerzas van por parejas: acción y reacción, sobre cuerpos distintos."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Las fuerzas de un cuerpo apoyado.**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Fuerza",
+     "Dirección",
+     "Módulo"
+    ],
+    "filas": [
+     [
+      "Peso $\\vec P$",
+      "vertical, hacia abajo",
+      "$P=mg$"
+     ],
+     [
+      "Normal $\\vec N$",
+      "perpendicular a la superficie, hacia fuera",
+      "la que haga falta para que no se hunda"
+     ],
+     [
+      "Rozamiento $\\vec F_r$",
+      "paralelo a la superficie, contrario al deslizamiento",
+      "$F_r=\\mu N$"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**3. Plano inclinado.** Ejes: X a lo largo del plano e Y perpendicular. El peso se descompone; la normal equilibra la componente perpendicular:"
+   },
+   {
+    "t": "formula",
+    "latex": "P_x=mg\\sin\\alpha\\qquad P_y=mg\\cos\\alpha\\qquad N=mg\\cos\\alpha\\qquad F_r=\\mu mg\\cos\\alpha",
+    "simbolos": [
+     {
+      "s": "\\alpha",
+      "que": "inclinación del plano",
+      "unidad": "°"
+     },
+     {
+      "s": "\\mu",
+      "que": "coeficiente de rozamiento",
+      "unidad": "—"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-01c-1-plano"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Trabajo de una fuerza constante.** Escalar. Depende del ángulo $\\alpha$ entre la fuerza y el desplazamiento:"
+   },
+   {
+    "t": "formula",
+    "latex": "W=\\vec F\\cdot\\Delta\\vec r=F\\,d\\cos\\alpha",
+    "simbolos": [
+     {
+      "s": "W",
+      "que": "trabajo",
+      "unidad": "J"
+     }
+    ]
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Ángulo",
+     "Signo",
+     "Ejemplo"
+    ],
+    "filas": [
+     [
+      "0°",
+      "$W>0$",
+      "la fuerza con la que tiras"
+     ],
+     [
+      "90°",
+      "$W=0$",
+      "la normal; el peso en horizontal"
+     ],
+     [
+      "180°",
+      "$W<0$",
+      "el rozamiento"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**5. Teorema de la energía cinética.** El trabajo de **todas** las fuerzas es la variación de energía cinética:"
+   },
+   {
+    "t": "formula",
+    "latex": "W_T=\\Delta E_c=\\tfrac12mv_f^2-\\tfrac12mv_0^2"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Fuerzas conservativas.** El peso y la fuerza elástica: su trabajo **no depende del camino**, solo de los puntos inicial y final. Por eso tienen energía potencial, con"
+   },
+   {
+    "t": "formula",
+    "latex": "W_{cons}=-\\Delta E_p\\qquad E_p=mgh\\ (\\text{cerca del suelo})\\qquad E_{pe}=\\tfrac12kx^2"
+   },
+   {
+    "t": "p",
+    "texto": "El cero de $E_p$ lo eliges tú (el suelo, el pie del plano…): lo que tiene significado físico es la **diferencia** de energía potencial. El rozamiento no es conservativo: su trabajo depende del camino (más largo, más trabajo)."
+   },
+   {
+    "t": "p",
+    "texto": "**7. Balance de energía.** Si actúan fuerzas no conservativas, su trabajo cambia la energía mecánica:"
+   },
+   {
+    "t": "formula",
+    "latex": "W_{NC}=\\Delta E_m\\qquad\\Leftrightarrow\\qquad W_{NC}+E_{c,A}+E_{p,A}=E_{c,B}+E_{p,B}"
+   },
+   {
+    "t": "p",
+    "texto": "Sin fuerzas no conservativas que trabajen, $E_m$ se conserva. La normal no cuenta: no trabaja."
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Signo del trabajo",
+    "texto": "**«Fíjate bien en α»**: 0° suma, 90° no cuenta, 180° resta.",
+    "por_que_funciona": "Es el coseno: 1, 0 y −1."
+   },
+   {
+    "para": "Componentes del peso",
+    "texto": "**«El seno empuja cuesta abajo; el coseno aprieta contra el plano».** $P_x=mg\\sin\\alpha$, $N=mg\\cos\\alpha$.",
+    "por_que_funciona": "Comprueba con 0°: sin plano inclinado no hay empuje (sen 0 = 0) y aprieta todo el peso (cos 0 = 1)."
+   },
+   {
+    "para": "Balance",
+    "texto": "**«Lo que no conserva, se lo cobra la mecánica»**: $W_{NC}=\\Delta E_m$."
+   },
+   {
+    "para": "Trabajo total",
+    "texto": "**«Todas las fuerzas, la cinética»**: $W_T=\\Delta E_c$. **«Solo las conservativas, la potencial»**: $W_c=-\\Delta E_p$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Método de fuerzas ↔ método de energía",
+    "cabecera": [
+     "Rasgo",
+     "Fuerzas (Newton)",
+     "Energía (balance)",
+     "Dónde falla la comparación"
+    ],
+    "filas": [
+     [
+      "Magnitudes",
+      "vectores: ejes y componentes",
+      "escalares: se suman sin ángulos",
+      "Con energía no sabes la dirección de nada"
+     ],
+     [
+      "Da directamente",
+      "aceleración, tiempos",
+      "velocidades, distancias, alturas",
+      "La energía no da el tiempo"
+     ],
+     [
+      "Cuándo usar",
+      "te piden $a$, $t$ o fuerzas",
+      "te piden $v$ o $d$ entre dos puntos",
+      "Si la fuerza cambia por el camino, solo sirve la energía"
+     ]
+    ],
+    "donde_falla": "Los dos métodos dan lo mismo cuando se pueden usar los dos; la energía es más corta, pero no da información sobre el tiempo ni las direcciones."
+   },
+   {
+    "titulo": "Fuerza conservativa ↔ no conservativa",
+    "cabecera": [
+     "Rasgo",
+     "Conservativa (peso, muelle)",
+     "No conservativa (rozamiento, motor)",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Trabajo",
+      "no depende del camino",
+      "depende del camino",
+      "—"
+     ],
+     [
+      "En un camino cerrado",
+      "$W=0$",
+      "$W\\ne0$ (el rozamiento, negativo)",
+      "—"
+     ],
+     [
+      "Energía potencial",
+      "sí, $W=-\\Delta E_p$",
+      "no tiene",
+      "—"
+     ],
+     [
+      "Efecto en $E_m$",
+      "la conserva",
+      "la cambia: $W_{NC}=\\Delta E_m$",
+      "Un motor (no conservativa) puede aumentarla"
+     ]
+    ],
+    "donde_falla": "«No conservativa» no significa «disipativa»: una persona que empuja hace trabajo positivo y aumenta la energía mecánica."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Usar la altura en lugar de la longitud del plano en el trabajo del rozamiento (o al revés en $mgh$).",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe en los datos $d$ (a lo largo del plano) y $h=d\\sin\\alpha$ por separado."
+   },
+   {
+    "error": "Poner $N=mg$ en un plano inclinado (o $N=mg\\cos\\alpha$ en el tramo horizontal).",
+    "coste": "el resultado",
+    "como_evitarlo": "Calcula la normal en cada tramo con $\\sum F_y=0$."
+   },
+   {
+    "error": "Dar el trabajo del rozamiento positivo.",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "Rozamiento: 180°, siempre negativo."
+   },
+   {
+    "error": "Olvidar el esquema de fuerzas.",
+    "coste": "0,25 (modelo oficial)",
+    "como_evitarlo": "Dibújalo siempre en los problemas de plano inclinado."
+   },
+   {
+    "error": "Calculadora en radianes.",
+    "coste": "el resultado",
+    "como_evitarlo": "Comprueba que $\\sin30°=0{,}5$ antes de empezar."
+   },
+   {
+    "error": "Contar la normal en el balance de energía.",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "La normal no trabaja: no aparece en $W_{NC}$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-01c-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2026-OrdTit-A-b",
+    "nivel": 2
+   },
+   {
+    "ref": "P-01c-1-02",
+    "nivel": 2,
+    "nota": "Es el problema del **modelo oficial 26-27**, con sus criterios de corrección."
+   },
+   {
+    "ref": "2026-OrdInc-A-b2",
+    "nivel": 3
+   },
+   {
+    "ref": "P-01c-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-01c-1-01"
+   },
+   {
+    "ref": "2026-ExtTit-A-a1"
+   }
+  ],
+  "porque": [
+   "W-01c-01",
+   "W-01c-02",
+   "W-01c-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-01c-1-01",
+    "enunciado": "En un plano inclinado de ángulo α, la normal vale…",
+    "opciones": [
+     "$mg$",
+     "$mg\\sin\\alpha$",
+     "$mg\\cos\\alpha$",
+     "$mg\\tan\\alpha$"
+    ],
+    "correcta": 2,
+    "explicacion": "Equilibra la componente del peso perpendicular al plano: $mg\\cos\\alpha$."
+   },
+   {
+    "id": "T-01c-1-02",
+    "enunciado": "El trabajo del peso cuando un cuerpo se desliza 10 m en horizontal es…",
+    "opciones": [
+     "$mg\\cdot10$",
+     "cero",
+     "negativo",
+     "depende del rozamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "Peso y desplazamiento forman 90°: $W=0$."
+   },
+   {
+    "id": "T-01c-1-03",
+    "enunciado": "Si el trabajo total sobre un cuerpo es nulo…",
+    "opciones": [
+     "está en reposo",
+     "su energía cinética no cambia",
+     "no actúan fuerzas",
+     "su energía mecánica se conserva"
+    ],
+    "correcta": 1,
+    "explicacion": "$W_T=\\Delta E_c=0$. Puede moverse (con rapidez constante) y puede haber fuerzas que se compensan."
+   },
+   {
+    "id": "T-01c-1-04",
+    "enunciado": "¿Cuál de estas fuerzas es conservativa?",
+    "opciones": [
+     "el rozamiento",
+     "la fuerza de un motor",
+     "el peso",
+     "la resistencia del aire"
+    ],
+    "correcta": 2,
+    "explicacion": "Su trabajo solo depende de la altura inicial y final."
+   },
+   {
+    "id": "T-01c-1-05",
+    "enunciado": "Un bloque baja por un plano con rozamiento a velocidad constante. Su energía mecánica…",
+    "opciones": [
+     "se conserva",
+     "aumenta",
+     "disminuye",
+     "es nula"
+    ],
+    "correcta": 2,
+    "explicacion": "$E_c$ constante y $E_p$ baja: $E_m$ disminuye, y lo que pierde es el trabajo del rozamiento."
+   },
+   {
+    "id": "T-01c-1-06",
+    "enunciado": "Un cuerpo sube 2 m por la vertical. Si eliges el cero de $E_p$ en el techo, su $\\Delta E_p$…",
+    "opciones": [
+     "cambia de signo",
+     "es la misma que con el cero en el suelo",
+     "es nula",
+     "depende de la masa del techo"
+    ],
+    "correcta": 1,
+    "explicacion": "El origen cambia los valores de $E_p$, pero no sus diferencias: lo que tiene sentido físico es $\\Delta E_p$."
+   },
+   {
+    "id": "T-01c-1-07",
+    "enunciado": "En el tobogán de 2026 (15 kg, 2 m, μ = 0,25, 30°), si el niño pesara 30 kg llegaría abajo…",
+    "opciones": [
+     "más rápido",
+     "más despacio",
+     "igual de rápido",
+     "sin velocidad"
+    ],
+    "correcta": 2,
+    "explicacion": "Todos los términos del balance llevan la masa: se simplifica."
+   }
+  ]
+ }
+}

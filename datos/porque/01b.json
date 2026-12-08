@@ -1,0 +1,113 @@
+[
+ {
+  "id": "W-01b-01",
+  "tema": "01b",
+  "leccion": "01b-2",
+  "pregunta": "¿Por qué la ropa se escurre en la lavadora al centrifugar?",
+  "etiquetas": [
+   "centrifugado",
+   "inercia",
+   "fuerza centrípeta",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El tambor sujeta la ropa y la obliga a dar vueltas, pero el agua se cuela por los agujeros. Como nada la sujeta, sigue recta y se va."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "A 1200 vueltas por minuto y 25 cm de radio, mantener algo girando exige una aceleración de unas 403 veces $g$. La pared del tambor empuja la ropa hacia el centro; sobre el agua de los agujeros no puede, y sale tangencialmente por inercia."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Desde el sistema que gira con el tambor sí se describe con una fuerza centrífuga $m\\omega^2r$: es una fuerza de inercia, útil para calcular, pero sin ningún cuerpo que la ejerza. En la PAU trabaja siempre desde fuera."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": null,
+  "verificacion": "verif/porque_01b.py"
+ },
+ {
+  "id": "W-01b-02",
+  "tema": "01b",
+  "leccion": "01b-2",
+  "pregunta": "¿Por qué no se cae el agua de un cubo que giras por encima de la cabeza?",
+  "etiquetas": [
+   "circunferencia vertical",
+   "velocidad mínima",
+   "caída"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El agua sí está cayendo, pero el cubo cae a la vez y no la deja atrás. Si giras demasiado despacio, el agua cae antes que el cubo y te mojas."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Arriba, peso y fuerza del fondo apuntan al centro: $mg+N=mv^2/r$. Mientras $v\\ge\\sqrt{gr}$, $N\\ge0$ y el agua sigue tocando el fondo. Con un radio de 1 m basta con 3,1 m/s."
+    },
+    {
+     "t": "figura",
+     "ref": "F-01b-circular"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Con $v<\\sqrt{gr}$ el agua no cae en vertical: sale de la circunferencia siguiendo una parábola, con la velocidad que tenía al despegarse. Y se despega antes de llegar arriba."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-01b-2-02"
+  ],
+  "figura": "F-01b-circular",
+  "verificacion": "verif/porque_01b.py"
+ },
+ {
+  "id": "W-01b-03",
+  "tema": "01b",
+  "leccion": "01b-2",
+  "pregunta": "¿Por qué un muelle deja de cumplir la ley de Hooke si lo estiras mucho?",
+  "etiquetas": [
+   "Hooke",
+   "límite elástico",
+   "aproximación"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Un muelle estirado un poco vuelve a su sitio. Si tiras muchísimo, el metal se «descoloca» por dentro y ya no vuelve igual."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Hooke es una aproximación para deformaciones pequeñas: la fuerza es proporcional al estiramiento. Más allá del límite elástico los átomos cambian de sitio y la deformación es permanente."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Cerca de cualquier equilibrio estable, la energía potencial se parece a una parábola: $E_p\\approx E_0+\\tfrac12kx^2$. Por eso el modelo del muelle (y el MAS) sirve para moléculas, puentes o péndulos con oscilaciones pequeñas, y falla cuando la amplitud crece."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-01b-2-03"
+  ],
+  "figura": "F-01b-muelle",
+  "verificacion": null
+ }
+]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" role="img" aria-labelledby="F-04-1-2020-ExD-t F-04-1-2020-ExD-d" class="fig">
+<title id="F-04-1-2020-ExD-t">Esquema del problema 2020-ExD-E2-b</title><desc id="F-04-1-2020-ExD-d">El electrón avanza hacia la derecha en un campo magnético que entra en el papel. La fuerza magnética sobre él apunta hacia abajo. Para que siga recto, un campo eléctrico hacia abajo (placa positiva arriba) ejerce sobre el electrón una fuerza igual hacia arriba.</desc><defs><marker id="F-04-1-2020-ExD-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-04-1-2020-ExD-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-04-1-2020-ExD-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-04-1-2020-ExD-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-04-1-2020-ExD-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-04-1-2020-ExD-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-04-1-2020-ExD-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-04-1-2020-ExD-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-04-1-2020-ExD-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<g opacity=".55">
+<circle cx="330.0" cy="90.0" r="6" class="fig-Bmarca"/><path d="M326.3,86.3 L333.7,93.7 M333.7,86.3 L326.3,93.7" class="fig-Bmarca"/>
+<circle cx="390.0" cy="90.0" r="6" class="fig-Bmarca"/><path d="M386.3,86.3 L393.7,93.7 M393.7,86.3 L386.3,93.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="90.0" r="6" class="fig-Bmarca"/><path d="M446.3,86.3 L453.7,93.7 M453.7,86.3 L446.3,93.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="150.0" r="6" class="fig-Bmarca"/><path d="M326.3,146.3 L333.7,153.7 M333.7,146.3 L326.3,153.7" class="fig-Bmarca"/>
+<circle cx="390.0" cy="150.0" r="6" class="fig-Bmarca"/><path d="M386.3,146.3 L393.7,153.7 M393.7,146.3 L386.3,153.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="150.0" r="6" class="fig-Bmarca"/><path d="M446.3,146.3 L453.7,153.7 M453.7,146.3 L446.3,153.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="210.0" r="6" class="fig-Bmarca"/><path d="M326.3,206.3 L333.7,213.7 M333.7,206.3 L326.3,213.7" class="fig-Bmarca"/>
+<circle cx="390.0" cy="210.0" r="6" class="fig-Bmarca"/><path d="M386.3,206.3 L393.7,213.7 M393.7,206.3 L386.3,213.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="210.0" r="6" class="fig-Bmarca"/><path d="M446.3,206.3 L453.7,213.7 M453.7,206.3 L446.3,213.7" class="fig-Bmarca"/>
+</g>
+<rect x="60" y="36" width="420" height="12" class="fig-placa"/>
+<rect x="60" y="252" width="420" height="12" class="fig-placa"/>
+<text x="492.0" y="48.0" class="fig-texto fig-halo" text-anchor="start">+</text>
+<text x="492.0" y="264.0" class="fig-texto fig-halo" text-anchor="start">−</text>
+<line x1="420.0" y1="95.0" x2="420.0" y2="205.0" class="vec vec-campo " marker-end="url(#F-04-1-2020-ExD-campo)" />
+<g class="fig-etq-campo"><text x="430.0" y="190.0" class="fig-texto fig-etq-campo">E</text><path d="M430.0,175.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="70" y1="150" x2="490" y2="150" class="fig-tray"/>
+<circle cx="170.0" cy="150.0" r="11" class="fig-carga fig-carga-neg"/><text x="170.0" y="156.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<line x1="183.0" y1="150.0" x2="262.0" y2="150.0" class="vec vec-vel " marker-end="url(#F-04-1-2020-ExD-vel)" />
+<g class="fig-etq-vel"><text x="252.0" y="138.0" class="fig-texto fig-etq-vel">v</text><path d="M252.0,123.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="170.0" y1="163.0" x2="170.0" y2="222.0" class="vec vec-fuerza " marker-end="url(#F-04-1-2020-ExD-fuerza)" />
+<g class="fig-etq-fuerza"><text x="136.0" y="210.0" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">m</tspan></text><path d="M136.0,195.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="170.0" y1="137.0" x2="170.0" y2="78.0" class="vec vec-fuerza " marker-end="url(#F-04-1-2020-ExD-fuerza)" />
+<g class="fig-etq-fuerza"><text x="136.0" y="96.0" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">e</tspan></text><path d="M136.0,81.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="10.0" y="20.0" class="fig-nota fig-halo" text-anchor="start">B entra en el papel · horizontal: +x · vertical: +y</text></svg>

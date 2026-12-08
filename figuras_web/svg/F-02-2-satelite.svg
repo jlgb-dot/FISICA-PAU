@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 370" role="img" aria-labelledby="F-02-2-satelite-t F-02-2-satelite-d" class="fig fig-satelite">
+<title id="F-02-2-satelite-t">Satélite en órbita circular</title>
+<desc id="F-02-2-satelite-d">La Tierra de radio R_T y un satélite en una órbita circular de radio r = R_T + h. Sobre el satélite, la fuerza gravitatoria apunta al centro de la Tierra y la velocidad es tangente a la órbita. Figura no a escala.</desc>
+<defs><marker id="F-02-2-satelite-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-02-2-satelite-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-02-2-satelite-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<circle cx="190" cy="185" r="148" class="fig-orbita"/>
+<circle cx="190" cy="185" r="78" class="fig-tierra"/>
+<circle cx="190" cy="185" r="3" class="fig-punto"/>
+<line x1="190" y1="185" x2="122.5" y2="224.0" class="fig-cota" marker-end="url(#F-02-2-satelite-cota)"/>
+<text x="150.2" y="196.5" class="fig-texto fig-texto-claro" text-anchor="middle">R<tspan baseline-shift="sub" font-size="70%">T</tspan></text>
+<line x1="190" y1="185" x2="306.6" y2="93.9" class="fig-cota fig-discontinua"/>
+<text x="258.4" y="113.8" class="fig-texto" text-anchor="end">r</text>
+<text x="16" y="356" class="fig-texto fig-pequena">r = R<tspan baseline-shift="sub" font-size="70%">T</tspan> + h: distancia del centro de la Tierra al satélite</text>
+<line x1="261.3" y1="149.6" x2="316.5" y2="106.5" class="fig-cota" marker-start="url(#F-02-2-satelite-cota)" marker-end="url(#F-02-2-satelite-cota)"/>
+<text x="302.9" y="138.0" class="fig-texto">h</text>
+<line x1="306.6" y1="93.9" x2="260.9" y2="129.6" class="vec vec-fuerza" marker-end="url(#F-02-2-satelite-fuerza)"/>
+<g class="fig-etq-fuerza"><text x="265.5" y="102.0" class="fig-texto fig-etq-fuerza">F</text><path d="M265.5,87.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="306.6" y1="93.9" x2="263.5" y2="38.7" class="vec vec-vel" marker-end="url(#F-02-2-satelite-vel)"/>
+<g class="fig-etq-vel"><text x="281.5" y="58.7" class="fig-texto fig-etq-vel">v</text><path d="M281.5,43.7 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<rect x="297.6" y="87.9" width="18" height="12" rx="2" class="fig-satelite-cuerpo"/>
+<line x1="284.6" y1="93.9" x2="328.6" y2="93.9" class="fig-panel"/>
+<text x="190" y="190" class="fig-texto fig-texto-claro" text-anchor="middle">Tierra</text>
+<text x="510" y="360" class="fig-nota" text-anchor="end">No a escala</text>
+</svg>

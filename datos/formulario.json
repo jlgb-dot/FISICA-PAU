@@ -1,0 +1,1127 @@
+{
+ "titulo": "Formulario y constantes · PAU Física Andalucía 2026-27",
+ "fuente": "formulario_y_constantes.md (Fase C)",
+ "avisos": [
+  "Alcance: Directrices y Orientaciones Física 2026-27. Lo que no se exige va marcado como **no se exige**.",
+  "🔶 = expresión que las Directrices obligan a **deducir antes de aplicarla** (§4.2). Si no se deduce, se pierden puntos.",
+  "Notación: vectores con flecha ($\\vec g$), módulos sin ella ($g$). Unidades del SI salvo aviso. Los valores derivados (§8) están calculados con código (`scripts/check_formulario.py`)."
+ ],
+ "secciones": [
+  {
+   "id": "0-repaso-previo-vectores-din-mica-trabaj",
+   "titulo": "0. Repaso previo (vectores, dinámica, trabajo y energía)",
+   "nivel": 2,
+   "bloque": "0",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\vec a\\cdot\\vec b = ab\\cos\\theta$ ; $|\\vec a\\times\\vec b| = ab\\sin\\theta$",
+       "productos escalar y vectorial",
+       "—"
+      ],
+      [
+       "$\\sum\\vec F = m\\vec a$",
+       "2.ª ley de Newton",
+       "N"
+      ],
+      [
+       "$P = mg$ ; en un plano inclinado: $P_x = mg\\sin\\alpha$, $N = mg\\cos\\alpha$",
+       "peso y sus componentes",
+       "N"
+      ],
+      [
+       "$F_r = \\mu N$",
+       "rozamiento dinámico",
+       "N"
+      ],
+      [
+       "$W = \\vec F\\cdot\\Delta\\vec r = F\\,d\\cos\\theta$",
+       "trabajo de una fuerza constante",
+       "J"
+      ],
+      [
+       "$E_c = \\tfrac12 mv^2$ ; $E_p = mgh$ (cerca de la superficie) ; $E_{pe} = \\tfrac12 kx^2$",
+       "energías",
+       "J"
+      ],
+      [
+       "$W_{\\text{total}} = \\Delta E_c$",
+       "teorema de la energía cinética",
+       "J"
+      ],
+      [
+       "$W_{\\text{cons}} = -\\Delta E_p$",
+       "fuerzas conservativas",
+       "J"
+      ],
+      [
+       "$W_{\\text{no cons}} = \\Delta E_m$",
+       "balance con rozamiento ($W_{F_r} = -\\mu N d < 0$)",
+       "J"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-campo-gravitatorio",
+   "titulo": "A. Campo gravitatorio",
+   "nivel": 2,
+   "bloque": "A",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\vec F = -G\\dfrac{Mm}{r^2}\\,\\vec u_r$",
+       "ley de gravitación universal",
+       "N"
+      ],
+      [
+       "$\\vec g = -G\\dfrac{M}{r^2}\\,\\vec u_r$ ; $g = \\dfrac{GM}{r^2}$",
+       "intensidad de campo de una masa puntual",
+       "N kg⁻¹ = m s⁻²"
+      ],
+      [
+       "$V = -G\\dfrac{M}{r}$ (con $V(\\infty) = 0$)",
+       "potencial gravitatorio",
+       "J kg⁻¹"
+      ],
+      [
+       "$E_p = -G\\dfrac{Mm}{r}$",
+       "energía potencial gravitatoria",
+       "J"
+      ],
+      [
+       "$W_{A\\to B} = -\\Delta E_p = -m\\,(V_B - V_A)$",
+       "trabajo del campo",
+       "J"
+      ],
+      [
+       "$\\vec g_T = \\sum\\vec g_i$ ; $V_T = \\sum V_i$",
+       "superposición: vectores con vectores, escalares con escalares (máximo **dos masas** sobre una tercera)",
+       "—"
+      ],
+      [
+       "$g_0 = \\dfrac{GM_T}{R_T^2}$ ; $g(h) = g_0\\dfrac{R_T^2}{(R_T+h)^2}$",
+       "g en la superficie y a una altura h (la deducción de $g_0$ **no se exige**)",
+       "m s⁻²"
+      ],
+      [
+       "$v_{orb} = \\sqrt{\\dfrac{GM}{r}}$",
+       "velocidad orbital ($F_g$ = fuerza centrípeta), con $r = R + h$",
+       "m s⁻¹"
+      ],
+      [
+       "$T = \\dfrac{2\\pi r}{v} = 2\\pi\\sqrt{\\dfrac{r^3}{GM}}$",
+       "periodo orbital",
+       "s"
+      ],
+      [
+       "$T^2 = \\dfrac{4\\pi^2}{GM}\\,r^3$",
+       "3.ª ley de Kepler (órbita circular)",
+       "s²"
+      ],
+      [
+       "$E_m = E_c + E_p = -\\dfrac{GMm}{2r}$ ; $E_c = \\dfrac{GMm}{2r}$",
+       "energía mecánica en una órbita circular",
+       "J"
+      ],
+      [
+       "$v_e = \\sqrt{\\dfrac{2GM}{R}}$",
+       "velocidad de escape desde la superficie ($E_m = 0$)",
+       "m s⁻¹"
+      ],
+      [
+       "$\\Delta E = E_{m,\\text{final}} - E_{m,\\text{inicial}}$",
+       "energía para poner en órbita o cambiar de órbita",
+       "J"
+      ],
+      [
+       "$\\vec L = \\vec r\\times m\\vec v$ ; $L = mrv\\sin\\alpha$",
+       "momento angular **de una partícula** (único caso que se exige)",
+       "kg m² s⁻¹"
+      ],
+      [
+       "$\\vec M = \\vec r\\times\\vec F = 0 \\Rightarrow \\vec L = \\text{cte}$",
+       "fuerza central: se conserva L ($r_p v_p = r_a v_a$ en perihelio y afelio)",
+       "—"
+      ],
+      [
+       "Kepler: 1.ª órbitas elípticas · 2.ª áreas iguales en tiempos iguales · 3.ª $T^2 \\propto r^3$",
+       "leyes de Kepler",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "vorb",
+      "Torb",
+      "kepler3",
+      "Emorb",
+      "vesc",
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "gradiente; deducción de g terrestre; más de dos masas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-campo-electromagn-tico",
+   "titulo": "B. Campo electromagnético",
+   "nivel": 2,
+   "bloque": "B",
+   "bloques": []
+  },
+  {
+   "id": "b-1-campo-el-ctrico",
+   "titulo": "B.1 Campo eléctrico",
+   "nivel": 3,
+   "bloque": "B",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\vec F = K\\dfrac{qQ}{r^2}\\,\\vec u_r$ ; $K = \\dfrac{1}{4\\pi\\varepsilon_0}$",
+       "ley de Coulomb",
+       "N"
+      ],
+      [
+       "$\\vec E = K\\dfrac{Q}{r^2}\\,\\vec u_r$ ; $\\vec F = q\\vec E$",
+       "campo de una carga puntual",
+       "N C⁻¹ = V m⁻¹"
+      ],
+      [
+       "$V = K\\dfrac{Q}{r}$",
+       "potencial (el signo es el de Q)",
+       "V = J C⁻¹"
+      ],
+      [
+       "$E_p = K\\dfrac{qQ}{r}$",
+       "energía potencial de dos cargas",
+       "J"
+      ],
+      [
+       "$W_{A\\to B} = -\\Delta E_p = -q\\,(V_B - V_A)$",
+       "trabajo del campo",
+       "J"
+      ],
+      [
+       "$E = \\dfrac{\\Delta V}{d}$ (campo uniforme) ; $\\vec E$ apunta hacia potenciales decrecientes",
+       "relación campo-potencial en 1D",
+       "V m⁻¹"
+      ],
+      [
+       "$qΔV = \\tfrac12 mv^2 \\Rightarrow v = \\sqrt{\\dfrac{2|q|\\,\\Delta V}{m}}$",
+       "velocidad de una carga acelerada por una ΔV; potencial de frenado: $eV_0 = E_{c,máx}$",
+       "m s⁻¹"
+      ],
+      [
+       "superposición: $\\vec E_T = \\sum\\vec E_i$ ; $V_T = \\sum V_i$",
+       "máximo **dos cargas** sobre una tercera",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "vdv",
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-2-campo-magn-tico",
+   "titulo": "B.2 Campo magnético",
+   "nivel": 3,
+   "bloque": "B",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\vec F = q\\,\\vec v\\times\\vec B$ ; $F = |q|vB\\sin\\theta$",
+       "fuerza de Lorentz (solo su expresión, de forma operativa)",
+       "N"
+      ],
+      [
+       "$\\vec F = q(\\vec E + \\vec v\\times\\vec B)$ ; sin desviación si $E = vB$",
+       "campos E y B a la vez (selector de velocidades)",
+       "—"
+      ],
+      [
+       "$R = \\dfrac{mv}{|q|B}$",
+       "radio de giro de una carga con $\\vec v \\perp \\vec B$",
+       "m"
+      ],
+      [
+       "$T = \\dfrac{2\\pi m}{|q|B}$ ; $\\omega = \\dfrac{|q|B}{m}$",
+       "periodo y frecuencia angular del giro",
+       "s ; rad s⁻¹"
+      ],
+      [
+       "$W_{F_B} = 0$",
+       "la fuerza magnética no cambia el módulo de $\\vec v$",
+       "J"
+      ],
+      [
+       "$B = \\dfrac{\\mu_0 I}{2\\pi d}$",
+       "campo de un hilo rectilíneo e indefinido (líneas circulares, regla de la mano derecha; se aplica sin deducirla)",
+       "T"
+      ],
+      [
+       "$\\vec F = I\\,\\vec L\\times\\vec B$",
+       "fuerza sobre un conductor rectilíneo (se aplica sin deducirla)",
+       "N"
+      ],
+      [
+       "$\\dfrac{F}{L} = \\dfrac{\\mu_0 I_1 I_2}{2\\pi d}$",
+       "fuerza por unidad de longitud entre dos hilos paralelos: atractiva si las corrientes van en el mismo sentido, repulsiva si van en sentidos opuestos",
+       "N m⁻¹"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      "radioB",
+      null,
+      null,
+      null,
+      null,
+      "FL"
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "expresiones de B de una espira, una bobina o un solenoide; deducción matemática de B del hilo y de F sobre una corriente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-3-inducci-n-electromagn-tica",
+   "titulo": "B.3 Inducción electromagnética",
+   "nivel": 3,
+   "bloque": "B",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\Phi = \\vec B\\cdot\\vec S = BS\\cos\\theta$ (con N espiras: $N B S\\cos\\theta$)",
+       "flujo magnético (escalar; superficies planas)",
+       "Wb = T m²"
+      ],
+      [
+       "$\\varepsilon = -\\dfrac{d\\Phi}{dt}$ ; $\\varepsilon_{media} = -\\dfrac{\\Delta\\Phi}{\\Delta t}$",
+       "ley de Faraday-Lenz: el signo indica que la corriente inducida se opone a la variación del flujo",
+       "V"
+      ],
+      [
+       "$I = \\dfrac{\\varepsilon}{R}$",
+       "corriente inducida",
+       "A"
+      ],
+      [
+       "$\\Phi(t) = NBS\\cos(\\omega t + \\varphi_0)$ ; $\\varepsilon(t) = NBS\\omega\\sin(\\omega t + \\varphi_0)$ ; $\\varepsilon_{máx} = NBS\\omega$",
+       "espira que gira (alternador; corriente alterna)",
+       "V"
+      ],
+      [
+       "$\\varepsilon = Blv$",
+       "lado móvil de longitud l con $\\vec v \\perp \\vec B$",
+       "V"
+      ],
+      [
+       "$\\omega = 2\\pi f$ ; rpm → rad s⁻¹: $\\times\\dfrac{2\\pi}{60}$",
+       "cambio de unidades frecuente",
+       "rad s⁻¹"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "transformadores, autoinducción."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-vibraciones-y-ondas",
+   "titulo": "C. Vibraciones y ondas",
+   "nivel": 2,
+   "bloque": "C",
+   "bloques": []
+  },
+  {
+   "id": "c-1-movimiento-arm-nico-simple",
+   "titulo": "C.1 Movimiento armónico simple",
+   "nivel": 3,
+   "bloque": "C",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$x(t) = A\\sin(\\omega t + \\varphi_0)$ (o con coseno)",
+       "ecuación del MAS (no se exige deducirla; la fase depende del origen de tiempos)",
+       "m"
+      ],
+      [
+       "$v(t) = A\\omega\\cos(\\omega t + \\varphi_0)$ ; $a(t) = -A\\omega^2\\sin(\\omega t + \\varphi_0) = -\\omega^2 x$",
+       "velocidad y aceleración",
+       "m s⁻¹ ; m s⁻²"
+      ],
+      [
+       "$v_{máx} = A\\omega$ ; $a_{máx} = A\\omega^2$",
+       "máximos de vibración",
+       "m s⁻¹ ; m s⁻²"
+      ],
+      [
+       "$v = \\pm\\omega\\sqrt{A^2 - x^2}$",
+       "velocidad en función de la posición",
+       "m s⁻¹"
+      ],
+      [
+       "$\\omega = \\dfrac{2\\pi}{T} = 2\\pi f$ ; muelle: $\\omega = \\sqrt{\\dfrac{k}{m}}$ ; péndulo simple: $\\omega = \\sqrt{\\dfrac{g}{L}}$ (oscilaciones pequeñas)",
+       "frecuencia angular",
+       "rad s⁻¹"
+      ],
+      [
+       "$E_m = \\tfrac12 kA^2$ ; $E_c = \\tfrac12 k(A^2 - x^2)$ ; $E_p = \\tfrac12 kx^2$",
+       "energía del oscilador",
+       "J"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      "vmax",
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-2-ondas",
+   "titulo": "C.2 Ondas",
+   "nivel": 3,
+   "bloque": "C",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$y(x,t) = A\\sin(\\omega t \\mp kx + \\varphi_0)$",
+       "onda armónica 1D: $-kx$ va hacia +X y $+kx$ hacia −X",
+       "m"
+      ],
+      [
+       "$k = \\dfrac{2\\pi}{\\lambda}$ ; $\\omega = \\dfrac{2\\pi}{T}$ ; $v = \\dfrac{\\lambda}{T} = \\lambda f = \\dfrac{\\omega}{k}$",
+       "doble periodicidad y velocidad de propagación",
+       "rad m⁻¹ ; m s⁻¹"
+      ],
+      [
+       "$v_y = \\dfrac{\\partial y}{\\partial t} = A\\omega\\cos(\\omega t \\mp kx + \\varphi_0)$",
+       "velocidad de **vibración** (no confundir con la de propagación)",
+       "m s⁻¹"
+      ],
+      [
+       "$\\Delta\\varphi = k\\,\\Delta x = \\dfrac{2\\pi}{\\lambda}\\Delta x$ (en fase: $\\Delta x = n\\lambda$ ; oposición: $\\Delta x = (2n+1)\\dfrac{\\lambda}{2}$)",
+       "diferencia de fase entre dos puntos",
+       "rad"
+      ],
+      [
+       "$y = 2A\\sin(kx)\\cos(\\omega t)$",
+       "onda estacionaria (se escribe a partir de las dos ondas viajeras; no se exige deducirla)",
+       "m"
+      ],
+      [
+       "nodos: $\\sin kx = 0 \\Rightarrow x = n\\dfrac{\\lambda}{2}$ ; vientres: $x = (2n+1)\\dfrac{\\lambda}{4}$ (si la ecuación lleva $\\cos kx$, se intercambian)",
+       "nodos y vientres",
+       "m"
+      ],
+      [
+       "cuerda fija por los dos extremos: $L = n\\dfrac{\\lambda_n}{2}$ ; $f_n = n\\dfrac{v}{2L}$",
+       "modos normales (armónicos)",
+       "Hz"
+      ],
+      [
+       "Interferencia y difracción: **solo cualitativas**; difracción notable si el obstáculo tiene un tamaño del orden de λ",
+       "—",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      "fase",
+      null,
+      "nodos",
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "Doppler; intensidad y nivel sonoro en dB (decisión de la Fase C: solo una caja informativa de nivel básico, $\\beta = 10\\log\\dfrac{I}{I_0}$, en dB)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-3-luz-y-ondas-electromagn-ticas",
+   "titulo": "C.3 Luz y ondas electromagnéticas",
+   "nivel": 3,
+   "bloque": "C",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$c = \\lambda f$ ; $n = \\dfrac{c}{v}$ ; $\\lambda_{medio} = \\dfrac{\\lambda_0}{n}$ (la frecuencia **no** cambia)",
+       "índice de refracción",
+       "—"
+      ],
+      [
+       "$\\theta_i = \\theta_r$",
+       "ley de la reflexión",
+       "—"
+      ],
+      [
+       "$n_1\\sin\\theta_1 = n_2\\sin\\theta_2$",
+       "ley de Snell (ángulos medidos desde la normal)",
+       "—"
+      ],
+      [
+       "$\\sin\\theta_L = \\dfrac{n_2}{n_1}$ (solo si $n_1 > n_2$)",
+       "ángulo límite; reflexión total si $\\theta > \\theta_L$ (fibra óptica)",
+       "—"
+      ],
+      [
+       "Lámina de caras paralelas: el rayo sale paralelo al incidente (desplazado)",
+       "—",
+       "—"
+      ],
+      [
+       "Dispersión: n depende de λ (prisma, arco iris)",
+       "—",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      "limite",
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c-4-ptica-geom-trica-criterio-de-signos",
+   "titulo": "C.4 Óptica geométrica (criterio de signos **DIN**: luz de izquierda a derecha, origen en el centro óptico o el vértice, positivo a la derecha y hacia arriba; **hay que escribirlo** en el examen)",
+   "nivel": 3,
+   "bloque": "C",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$\\dfrac{1}{s'} - \\dfrac{1}{s} = \\dfrac{1}{f'}$ ; $f = -f'$",
+       "lentes delgadas (convergente $f' > 0$, divergente $f' < 0$)",
+       "m⁻¹"
+      ],
+      [
+       "$A_L = \\dfrac{y'}{y} = \\dfrac{s'}{s}$",
+       "aumento lateral en lentes",
+       "—"
+      ],
+      [
+       "$P = \\dfrac{1}{f'}$",
+       "potencia (con f' en m)",
+       "dioptrías (m⁻¹)"
+      ],
+      [
+       "$\\dfrac{1}{s'} + \\dfrac{1}{s} = \\dfrac{1}{f} = \\dfrac{2}{R}$ ; $f = \\dfrac{R}{2}$",
+       "espejos esféricos (cóncavo $f < 0$, convexo $f > 0$)",
+       "m⁻¹"
+      ],
+      [
+       "$A_L = \\dfrac{y'}{y} = -\\dfrac{s'}{s}$",
+       "aumento lateral en espejos",
+       "—"
+      ],
+      [
+       "Espejo plano: $s' = -s$, $y' = y$ (imagen virtual, derecha e igual)",
+       "—",
+       "—"
+      ],
+      [
+       "Lectura: $|A_L| > 1$ mayor · $A_L < 0$ invertida · lente: real si $s' > 0$ · espejo: real si $s' < 0$",
+       "naturaleza de la imagen",
+       "—"
+      ],
+      [
+       "Trazado: rayo paralelo → pasa por F' (o parece salir de él) · rayo por el centro óptico → no se desvía · rayo por F → sale paralelo",
+       "hay que **explicarlo** siempre",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "focal a partir de los radios y del índice (ecuación del constructor de lentes); dioptrio esférico; instrumentos y asociaciones de lentes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-f-sica-cu-ntica-nuclear-y-de-part-cula",
+   "titulo": "D. Física cuántica, nuclear y de partículas",
+   "nivel": 2,
+   "bloque": "D",
+   "bloques": []
+  },
+  {
+   "id": "d-1-cu-ntica",
+   "titulo": "D.1 Cuántica",
+   "nivel": 3,
+   "bloque": "D",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "$E = hf = \\dfrac{hc}{\\lambda}$",
+       "energía de un fotón (Planck)",
+       "J (o eV)"
+      ],
+      [
+       "$hf = W_0 + E_{c,máx}$ ; $W_0 = hf_0 = \\dfrac{hc}{\\lambda_0}$",
+       "efecto fotoeléctrico (Einstein); hay emisión solo si $f > f_0$; la intensidad cambia el número de electrones, no su energía",
+       "J"
+      ],
+      [
+       "$E_{c,máx} = e\\,V_0$",
+       "potencial de frenado",
+       "J ; V"
+      ],
+      [
+       "$\\lambda = \\dfrac{h}{p} = \\dfrac{h}{mv}$ ; con $E_c$: $\\lambda = \\dfrac{h}{\\sqrt{2mE_c}}$ ; acelerada por ΔV: $\\lambda = \\dfrac{h}{\\sqrt{2m|q|\\Delta V}}$",
+       "longitud de onda de De Broglie (no relativista)",
+       "m"
+      ],
+      [
+       "$\\Delta x\\,\\Delta p \\ge \\dfrac{h}{4\\pi}$",
+       "principio de incertidumbre (aplicación directa)",
+       "J s"
+      ],
+      [
+       "1 eV = 1,6·10⁻¹⁹ J",
+       "cambio de unidad imprescindible",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      "vdv",
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-2-nuclear-y-part-culas",
+   "titulo": "D.2 Nuclear y partículas",
+   "nivel": 3,
+   "bloque": "D",
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Expresión",
+      "Qué es",
+      "Unidades SI"
+     ],
+     "filas": [
+      [
+       "${}^A_Z X$: A = Z + N",
+       "notación de un núclido",
+       "—"
+      ],
+      [
+       "α: ${}^A_Z X \\to {}^{A-4}_{Z-2}Y + {}^4_2\\text{He}$ ; β⁻: ${}^A_Z X \\to {}^{A}_{Z+1}Y + e^- + \\bar\\nu$ ; γ: sin cambio de A ni de Z",
+       "leyes del desplazamiento",
+       "—"
+      ],
+      [
+       "$N = N_0 e^{-\\lambda t}$ ; $m = m_0 e^{-\\lambda t}$ ; $A = \\lambda N = A_0 e^{-\\lambda t}$",
+       "ley de desintegración radiactiva",
+       "— ; Bq = s⁻¹"
+      ],
+      [
+       "$T_{1/2} = \\dfrac{\\ln 2}{\\lambda}$",
+       "periodo de semidesintegración (constante λ en s⁻¹, o en la unidad de tiempo que se use)",
+       "s"
+      ],
+      [
+       "$N = \\dfrac{m}{M}N_A$",
+       "núcleos a partir de la masa",
+       "—"
+      ],
+      [
+       "$\\Delta m = Z m_p + (A - Z)m_n - m_{núcleo}$",
+       "defecto de masa",
+       "kg o u"
+      ],
+      [
+       "$E_e = \\Delta m\\,c^2$ ; $E_e/A$",
+       "energía de enlace y energía por nucleón (máxima cerca del ⁵⁶Fe)",
+       "J o MeV"
+      ],
+      [
+       "$Q = (\\sum m_{reactivos} - \\sum m_{productos})\\,c^2$",
+       "energía de una reacción (se conservan A, Z y la masa-energía)",
+       "J o MeV"
+      ],
+      [
+       "Dominios: atómico ≈ 10⁻¹⁰ m y eV · nuclear ≈ 10⁻¹⁴ m y MeV",
+       "órdenes de magnitud",
+       "—"
+      ],
+      [
+       "Interacciones: gravitatoria, electromagnética, nuclear fuerte, nuclear débil",
+       "—",
+       "—"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "no_se_exige",
+     "titulo": "No se exige",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "relatividad salvo $E = mc^2$; modelos nucleares; modelos y espectros atómicos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "constantes-tal-como-aparecen-en-las-cabe",
+   "titulo": "Constantes (tal como aparecen en las cabeceras de los exámenes)",
+   "nivel": 2,
+   "bloque": null,
+   "bloques": [
+    {
+     "t": "p",
+     "texto": "Frecuencia = número de apartados b) de 2019-2026 que dan el dato con ese valor exacto (puede haber variantes de escritura)."
+    },
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Constante",
+      "Valor de examen",
+      "Frecuencia 2019-26",
+      "Variantes vistas"
+     ],
+     "filas": [
+      [
+       "Velocidad de la luz",
+       "c = 3·10⁸ m s⁻¹",
+       "61",
+       "—"
+      ],
+      [
+       "Constante de gravitación",
+       "G = 6,67·10⁻¹¹ N m² kg⁻²",
+       "44",
+       "—"
+      ],
+      [
+       "Carga elemental",
+       "e = 1,6·10⁻¹⁹ C",
+       "38",
+       "—"
+      ],
+      [
+       "Constante de Planck",
+       "h = 6,63·10⁻³⁴ J s",
+       "37",
+       "6,6·10⁻³⁴ J s (2009-2016 y un examen de 2020); 6,62·10⁻³⁴ J s (2015)"
+      ],
+      [
+       "Gravedad en la superficie",
+       "g = 9,8 m s⁻²",
+       "35",
+       "10 m s⁻² (2008, 2009, 2010, 2012)"
+      ],
+      [
+       "Masa del electrón",
+       "mₑ = 9,1·10⁻³¹ kg",
+       "21",
+       "9,11·10⁻³¹ kg"
+      ],
+      [
+       "Constante de Coulomb",
+       "K = 9·10⁹ N m² C⁻²",
+       "21",
+       "—"
+      ],
+      [
+       "Índice del aire",
+       "n_aire = 1",
+       "19",
+       "—"
+      ],
+      [
+       "Radio terrestre",
+       "R_T = 6370 km",
+       "16",
+       "6400 km (2008, 2009, 2011)"
+      ],
+      [
+       "Masa de la Tierra",
+       "M_T = 5,98·10²⁴ kg",
+       "16",
+       "6·10²⁴ kg (2008-2016); 5,97·10²⁴ kg (2017)"
+      ],
+      [
+       "Unidad de masa atómica",
+       "1 u = 1,66·10⁻²⁷ kg",
+       "26 (contando \"1u\")",
+       "1,67·10⁻²⁷ kg (2008, 2010, 2012, 2017, 2018)"
+      ],
+      [
+       "Masa del neutrón",
+       "mₙ = 1,008665 u",
+       "13",
+       "—"
+      ],
+      [
+       "Masa del protón",
+       "mₚ = 1,7·10⁻²⁷ kg",
+       "10",
+       "1,67·10⁻²⁷ kg (6); 1,007276 u (6)"
+      ],
+      [
+       "Permeabilidad del vacío",
+       "μ₀ = 4π·10⁻⁷ T m A⁻¹",
+       "8",
+       "en N A⁻² (2012, 2015), unidad equivalente"
+      ],
+      [
+       "Número de Avogadro",
+       "N_A = 6,02·10²³ mol⁻¹",
+       "2",
+       "—"
+      ],
+      [
+       "Índice del agua",
+       "n_agua = 1,33",
+       "3",
+       "—"
+      ],
+      [
+       "Masas de núclidos",
+       "m(⁴₂He) = 4,002603 u · m(³₁H) = 3,016049 u · m(²₁H) = 2,014102 u · m(²³⁵₉₂U) = 235,043930 u",
+       "—",
+       "según el ejercicio"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "t": "caja",
+     "tipo": "aviso",
+     "titulo": "Regla de oro",
+     "bloques": [
+      {
+       "t": "p",
+       "texto": "en cada ejercicio, **solo se pueden usar los datos del enunciado** (instrucción de todos los exámenes desde 2020). Si el enunciado da mₚ = 1,7·10⁻²⁷ kg, se usa ese valor, aunque el del formulario sea 1,67·10⁻²⁷ kg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valores-derivados-tiles-calculados-con-l",
+   "titulo": "Valores derivados útiles (calculados con las constantes de examen)",
+   "nivel": 2,
+   "bloque": null,
+   "bloques": [
+    {
+     "t": "tabla",
+     "cabecera": [
+      "Magnitud",
+      "Valor",
+      "Para qué sirve"
+     ],
+     "filas": [
+      [
+       "$g_0 = GM_T/R_T^2$ con R_T = 6370 km",
+       "9,83 m s⁻²",
+       "comprobar que el dato g = 9,8 m s⁻² es coherente"
+      ],
+      [
+       "Velocidad de escape terrestre",
+       "11,2 km s⁻¹ (11 191 m s⁻¹)",
+       "orden de magnitud"
+      ],
+      [
+       "Velocidad orbital rasante",
+       "7,91 km s⁻¹",
+       "orden de magnitud"
+      ],
+      [
+       "Radio de la órbita geoestacionaria (T = 24 h)",
+       "4,23·10⁷ m (altura ≈ 35 900 km)",
+       "comprobar el resultado"
+      ],
+      [
+       "$1\\,\\text{u}\\cdot c^2$ con 1 u = 1,66·10⁻²⁷ kg",
+       "1,494·10⁻¹⁰ J = 933,75 MeV",
+       "el valor de tablas es 931,5 MeV; la diferencia (0,24 %) viene de los datos redondeados del examen. Usa los del enunciado"
+      ],
+      [
+       "$hc$",
+       "1,989·10⁻²⁵ J m",
+       "fotones"
+      ],
+      [
+       "$hc/e$",
+       "1243 eV nm",
+       "E del fotón en eV con λ en nm"
+      ],
+      [
+       "$\\mu_0/2\\pi$",
+       "2·10⁻⁷ T m A⁻¹",
+       "B de un hilo y F/L entre hilos"
+      ],
+      [
+       "$\\varepsilon_0 = 1/(4\\pi K)$",
+       "8,84·10⁻¹² C² N⁻¹ m⁻²",
+       "si te dan ε₀ en lugar de K"
+      ],
+      [
+       "$m_p/m_e$ (1,67·10⁻²⁷ / 9,1·10⁻³¹)",
+       "1835",
+       "comparar partículas (De Broglie, radio en B). Ojo: con los datos de examen sale 1835; el valor de tablas, con masas más precisas, es 1836. En el examen, usa siempre los datos del enunciado"
+      ],
+      [
+       "ln 2",
+       "0,693",
+       "T½ ↔ λ"
+      ]
+     ],
+     "deduccion": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unidades-y-penalizaciones-directrices-26",
+   "titulo": "Unidades y penalizaciones (Directrices 26-27, §4.2)",
+   "nivel": 2,
+   "bloque": null,
+   "bloques": [
+    {
+     "t": "lista",
+     "items": [
+      "**Unidades:** SI, aunque se admiten las de uso común (día, hora, minuto, unidad astronómica, grado, decibelio, electronvoltio). Si el enunciado pide el resultado en una unidad concreta (p. ej. mJ), darlo en otra cuenta como error.",
+      "**−0,1** por cada unidad que falta o está mal (en la transcripción de datos, en los resultados intermedios y en el final), con un **máximo de −0,25 por apartado b)**. Omitir las unidades al sustituir en una ecuación no penaliza.",
+      "**−0,1** si falta la flecha en una magnitud vectorial más de una vez, o si se pone flecha a una escalar más de una vez.",
+      "**−0,1** si un redondeo intermedio cambia el valor más de un **5 %**.",
+      "**−0,1** por un prefijo mal usado (de pico a tera); si el resultado queda físicamente absurdo, no se da por bueno.",
+      "**−0,1** si el resultado difiere en un **factor 10** sin ser absurdo.",
+      "**−0,1** por un dato mal copiado; no vale el resultado si el error simplifica el problema o lo lleva a un absurdo.",
+      "**Ortografía y redacción:** las dos primeras faltas no penalizan; desde la tercera, −0,10 cada una (una falta repetida cuenta una vez). Redacción y presentación: hasta −0,5. Máximo total: **−1 punto** en la nota global.",
+      "**Resolución analítica** (despejar antes de sustituir): solo si el enunciado la pide o hace falta para justificar la respuesta."
+     ]
+    }
+   ]
+  }
+ ]
+}

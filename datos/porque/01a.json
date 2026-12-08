@@ -1,0 +1,121 @@
+[
+ {
+  "id": "W-01a-01",
+  "tema": "01a",
+  "leccion": "01a",
+  "pregunta": "¿Por qué todos los cuerpos caen igual de rápido si pesan distinto?",
+  "etiquetas": [
+   "caída libre",
+   "masa",
+   "gravedad",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La Tierra tira más fuerte de lo que pesa más, pero lo que pesa más también cuesta más moverlo. Las dos cosas se compensan justo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El peso es $mg$ y la segunda ley da $mg=ma$: la masa se cancela y $a=g$. Solo vale sin rozamiento con el aire: una pluma cae despacio por el aire, no por la gravedad."
+    },
+    {
+     "t": "p",
+     "texto": "Desde 5 m, cualquier cosa tarda 1,01 s en el vacío."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La masa que aparece en $F=GMm/r^2$ (gravitatoria) y la de $F=ma$ (inercial) son en principio conceptos distintos. Que sean iguales está comprobado experimentalmente con enorme precisión y es el punto de partida de la relatividad general (no se exige)."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": null,
+  "verificacion": "verif/porque_01a.py"
+ },
+ {
+  "id": "W-01a-02",
+  "tema": "01a",
+  "leccion": "01a",
+  "pregunta": "¿Por qué hay aceleración si voy siempre a la misma velocidad en una rotonda?",
+  "etiquetas": [
+   "MCU",
+   "aceleración normal",
+   "vector velocidad"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Acelerar no es solo ir más deprisa. Si cambias de dirección, algo te está empujando: en la rotonda lo notas en el cuerpo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La velocidad es un vector. Aunque su módulo no cambie, cambia su dirección, así que $\\vec a=d\\vec v/dt\\neq0$. Apunta al centro y vale $v^2/r$."
+    },
+    {
+     "t": "figura",
+     "ref": "F-01a-mcu"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Para un intervalo corto, $\\Delta\\vec v$ forma con las dos velocidades un triángulo semejante al de los dos radios y el arco: $\\Delta v/v\\approx v\\,\\Delta t/r$. Al hacer $\\Delta t\\to0$ resulta exactamente $a=v^2/r$."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-00-1-02"
+  ],
+  "figura": "F-01a-mcu",
+  "verificacion": null
+ },
+ {
+  "id": "W-01a-03",
+  "tema": "01a",
+  "leccion": "01a",
+  "pregunta": "¿Por qué un electrón entre placas se mueve como una pelota lanzada?",
+  "etiquetas": [
+   "campo uniforme",
+   "parábola",
+   "tiro horizontal"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Porque en los dos casos hay algo que empuja siempre igual y hacia el mismo lado, mientras la cosa avanza de frente. El resultado es la misma curva."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "En los dos casos la fuerza es constante: $m\\vec g$ o $q\\vec E$. Fuerza constante perpendicular a la velocidad inicial significa MRU en un eje y MRUA en el otro: una parábola."
+    },
+    {
+     "t": "figura",
+     "ref": "F-01a-horizontal"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La diferencia está en la aceleración: $g$ es igual para todos los cuerpos, pero $qE/m$ depende de la partícula. Por eso un campo eléctrico separa partículas según su relación carga/masa. Además, cerca de los bordes de las placas el campo deja de ser uniforme."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-01a-1-03"
+  ],
+  "figura": "F-01a-horizontal",
+  "verificacion": null
+ }
+]

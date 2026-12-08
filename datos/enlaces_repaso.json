@@ -1,0 +1,122 @@
+{
+ "01c-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "descomponer el peso y producto escalar para el trabajo"
+  }
+ ],
+ "02-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "producto vectorial para el momento angular"
+  }
+ ],
+ "02-2": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "superposición de campos y potenciales"
+  },
+  {
+   "id": "01c-1",
+   "titulo": "Plano inclinado: fuerzas, trabajo y energía",
+   "para": "trabajo, energía potencial y conservación"
+  }
+ ],
+ "02-3": [
+  {
+   "id": "01a",
+   "titulo": "Cinemática: lo que usan los bloques A y B",
+   "para": "movimiento circular uniforme"
+  },
+  {
+   "id": "01b-2",
+   "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+   "para": "quién hace de fuerza centrípeta"
+  },
+  {
+   "id": "01c-1",
+   "titulo": "Plano inclinado: fuerzas, trabajo y energía",
+   "para": "energía mecánica"
+  }
+ ],
+ "03-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "suma vectorial de campos"
+  },
+  {
+   "id": "01a",
+   "titulo": "Cinemática: lo que usan los bloques A y B",
+   "para": "carga en un campo uniforme, con enunciados reales"
+  },
+  {
+   "id": "01b-2",
+   "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+   "para": "cargas colgadas y suspendidas"
+  }
+ ],
+ "04-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "producto vectorial y regla de la mano derecha"
+  },
+  {
+   "id": "01a",
+   "titulo": "Cinemática: lo que usan los bloques A y B",
+   "para": "movimiento circular uniforme"
+  },
+  {
+   "id": "01b-2",
+   "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+   "para": "dinámica circular"
+  }
+ ],
+ "05-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "producto escalar (flujo) y derivadas (fem)"
+  }
+ ],
+ "06-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "derivar senos y cosenos"
+  },
+  {
+   "id": "01b-2",
+   "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+   "para": "ley de Hooke y muelle vertical"
+  },
+  {
+   "id": "01a",
+   "titulo": "Cinemática: lo que usan los bloques A y B",
+   "para": "movimiento circular y periodo"
+  }
+ ],
+ "07-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "derivar senos y cosenos"
+  }
+ ],
+ "12-1": [
+  {
+   "id": "00",
+   "titulo": "Vectores, trigonometría y derivadas",
+   "para": "leer pendientes y cortes de una recta"
+  },
+  {
+   "id": "01a",
+   "titulo": "Cinemática: lo que usan los bloques A y B",
+   "para": "energía y velocidad de una carga acelerada"
+  }
+ ]
+}

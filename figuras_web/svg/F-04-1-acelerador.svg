@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 415" role="img" aria-labelledby="F-04-1-acelerador-t F-04-1-acelerador-d" class="fig">
+<title id="F-04-1-acelerador-t">Partícula acelerada por una diferencia de potencial que entra en un campo magnético</title><desc id="F-04-1-acelerador-d">A la izquierda, dos placas con una diferencia de potencial: una partícula positiva parte del reposo y sale acelerada con velocidad v por un orificio. A la derecha, una región con campo magnético entrante, perpendicular a v: la fuerza magnética la curva hacia arriba y describe media circunferencia de radio R antes de salir.</desc><defs><marker id="F-04-1-acelerador-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-04-1-acelerador-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-04-1-acelerador-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-04-1-acelerador-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-04-1-acelerador-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-04-1-acelerador-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<rect x="50" y="220" width="10" height="160" class="fig-placa"/>
+<rect x="150" y="220" width="10" height="70" class="fig-placa"/>
+<rect x="150" y="310" width="10" height="70" class="fig-placa"/>
+<text x="55.0" y="210.0" class="fig-texto" text-anchor="middle">+</text>
+<text x="155.0" y="210.0" class="fig-texto" text-anchor="middle">−</text>
+<text x="105.0" y="405.0" class="fig-pequena" text-anchor="middle">ΔV acelera</text>
+<line x1="80.0" y1="260.0" x2="130.0" y2="260.0" class="vec vec-campo " marker-end="url(#F-04-1-acelerador-campo)" />
+<g class="fig-etq-campo"><text x="92.0" y="250.0" class="fig-texto fig-etq-campo">E</text><path d="M92.0,235.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<rect x="230" y="40" width="290" height="340" class="fig-Bzona"/>
+<g opacity="0.6">
+<circle cx="250.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M246.3,56.3 L253.7,63.7 M253.7,56.3 L246.3,63.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M286.3,56.3 L293.7,63.7 M293.7,56.3 L286.3,63.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M326.3,56.3 L333.7,63.7 M333.7,56.3 L326.3,63.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M366.3,56.3 L373.7,63.7 M373.7,56.3 L366.3,63.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M406.3,56.3 L413.7,63.7 M413.7,56.3 L406.3,63.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M446.3,56.3 L453.7,63.7 M453.7,56.3 L446.3,63.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M486.3,56.3 L493.7,63.7 M493.7,56.3 L486.3,63.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M246.3,96.3 L253.7,103.7 M253.7,96.3 L246.3,103.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M286.3,96.3 L293.7,103.7 M293.7,96.3 L286.3,103.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M326.3,96.3 L333.7,103.7 M333.7,96.3 L326.3,103.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M366.3,96.3 L373.7,103.7 M373.7,96.3 L366.3,103.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M406.3,96.3 L413.7,103.7 M413.7,96.3 L406.3,103.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M446.3,96.3 L453.7,103.7 M453.7,96.3 L446.3,103.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="100.0" r="6" class="fig-Bmarca"/><path d="M486.3,96.3 L493.7,103.7 M493.7,96.3 L486.3,103.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M246.3,136.3 L253.7,143.7 M253.7,136.3 L246.3,143.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M286.3,136.3 L293.7,143.7 M293.7,136.3 L286.3,143.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M326.3,136.3 L333.7,143.7 M333.7,136.3 L326.3,143.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M366.3,136.3 L373.7,143.7 M373.7,136.3 L366.3,143.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M406.3,136.3 L413.7,143.7 M413.7,136.3 L406.3,143.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M446.3,136.3 L453.7,143.7 M453.7,136.3 L446.3,143.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="140.0" r="6" class="fig-Bmarca"/><path d="M486.3,136.3 L493.7,143.7 M493.7,136.3 L486.3,143.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M246.3,176.3 L253.7,183.7 M253.7,176.3 L246.3,183.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M286.3,176.3 L293.7,183.7 M293.7,176.3 L286.3,183.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M326.3,176.3 L333.7,183.7 M333.7,176.3 L326.3,183.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M366.3,176.3 L373.7,183.7 M373.7,176.3 L366.3,183.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M406.3,176.3 L413.7,183.7 M413.7,176.3 L406.3,183.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M446.3,176.3 L453.7,183.7 M453.7,176.3 L446.3,183.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M486.3,176.3 L493.7,183.7 M493.7,176.3 L486.3,183.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M246.3,216.3 L253.7,223.7 M253.7,216.3 L246.3,223.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M286.3,216.3 L293.7,223.7 M293.7,216.3 L286.3,223.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M326.3,216.3 L333.7,223.7 M333.7,216.3 L326.3,223.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M366.3,216.3 L373.7,223.7 M373.7,216.3 L366.3,223.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M406.3,216.3 L413.7,223.7 M413.7,216.3 L406.3,223.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M446.3,216.3 L453.7,223.7 M453.7,216.3 L446.3,223.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="220.0" r="6" class="fig-Bmarca"/><path d="M486.3,216.3 L493.7,223.7 M493.7,216.3 L486.3,223.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M246.3,256.3 L253.7,263.7 M253.7,256.3 L246.3,263.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M286.3,256.3 L293.7,263.7 M293.7,256.3 L286.3,263.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M326.3,256.3 L333.7,263.7 M333.7,256.3 L326.3,263.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M366.3,256.3 L373.7,263.7 M373.7,256.3 L366.3,263.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M406.3,256.3 L413.7,263.7 M413.7,256.3 L406.3,263.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M446.3,256.3 L453.7,263.7 M453.7,256.3 L446.3,263.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="260.0" r="6" class="fig-Bmarca"/><path d="M486.3,256.3 L493.7,263.7 M493.7,256.3 L486.3,263.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M246.3,296.3 L253.7,303.7 M253.7,296.3 L246.3,303.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M286.3,296.3 L293.7,303.7 M293.7,296.3 L286.3,303.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M326.3,296.3 L333.7,303.7 M333.7,296.3 L326.3,303.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M366.3,296.3 L373.7,303.7 M373.7,296.3 L366.3,303.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M406.3,296.3 L413.7,303.7 M413.7,296.3 L406.3,303.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M446.3,296.3 L453.7,303.7 M453.7,296.3 L446.3,303.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M486.3,296.3 L493.7,303.7 M493.7,296.3 L486.3,303.7" class="fig-Bmarca"/>
+<circle cx="250.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M246.3,336.3 L253.7,343.7 M253.7,336.3 L246.3,343.7" class="fig-Bmarca"/>
+<circle cx="290.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M286.3,336.3 L293.7,343.7 M293.7,336.3 L286.3,343.7" class="fig-Bmarca"/>
+<circle cx="330.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M326.3,336.3 L333.7,343.7 M333.7,336.3 L326.3,343.7" class="fig-Bmarca"/>
+<circle cx="370.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M366.3,336.3 L373.7,343.7 M373.7,336.3 L366.3,343.7" class="fig-Bmarca"/>
+<circle cx="410.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M406.3,336.3 L413.7,343.7 M413.7,336.3 L406.3,343.7" class="fig-Bmarca"/>
+<circle cx="450.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M446.3,336.3 L453.7,343.7 M453.7,336.3 L446.3,343.7" class="fig-Bmarca"/>
+<circle cx="490.0" cy="340.0" r="6" class="fig-Bmarca"/><path d="M486.3,336.3 L493.7,343.7 M493.7,336.3 L486.3,343.7" class="fig-Bmarca"/>
+</g>
+<line x1="66" y1="300" x2="230" y2="300" class="fig-tray"/>
+<circle cx="70.0" cy="300.0" r="10" class="fig-carga fig-carga-pos"/><text x="70.0" y="306.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="76.0" y="282.0" class="fig-pequena" text-anchor="start">v₀ = 0</text>
+<path d="M230,300 A110,110 0 0,0 230,80" class="fig-tray"/>
+<line x1="175.0" y1="322.0" x2="225.0" y2="322.0" class="vec vec-vel " marker-end="url(#F-04-1-acelerador-vel)" />
+<g class="fig-etq-vel"><text x="182.0" y="346.0" class="fig-texto fig-etq-vel">v</text><path d="M182.0,331.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="245.0" y1="300.0" x2="245.0" y2="240.0" class="vec vec-fuerza " marker-end="url(#F-04-1-acelerador-fuerza)" />
+<g class="fig-etq-fuerza"><text x="252.0" y="260.0" class="fig-texto fig-etq-fuerza">F</text><path d="M252.0,245.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="230.0" y1="190.0" x2="340.0" y2="190.0" class="fig-cota" marker-start="url(#F-04-1-acelerador-cota)" marker-end="url(#F-04-1-acelerador-cota)"/>
+<text x="285.0" y="182.0" class="fig-texto" text-anchor="middle">R</text>
+<g class="fig-etq-B"><text x="496.0" y="32.0" class="fig-texto fig-etq-B">B</text><path d="M496.0,17.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="375.0" y="400.0" class="fig-nota" text-anchor="middle">Fuera del campo: MRU. Dentro: media vuelta de radio R.</text></svg>

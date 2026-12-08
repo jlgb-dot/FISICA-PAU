@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 334" role="img" aria-labelledby="F-13-2-central-t F-13-2-central-d" class="fig">
+<title id="F-13-2-central-t">Esquema de una central nuclear de agua a presión</title><desc id="F-13-2-central-d">El reactor, con barras de combustible, barras de control y agua que modera, calienta un circuito cerrado. Ese calor produce vapor en otro circuito, que mueve una turbina unida a un alternador. El vapor se condensa gracias a un tercer circuito que va a la torre de refrigeración.</desc><defs><marker id="F-13-2-central-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-central-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-central-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-central-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-central-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-central-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-central-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-central-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-central-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="20.0" y="70.0" width="140.0" height="180.0" rx="40" class="fig-bloque" />
+<text x="90.0" y="270.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">reactor</text>
+<text x="90.0" y="288.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">agua = moderador</text>
+<rect x="34.0" y="150.0" width="112.0" height="86.0" rx="6" class="fig-agua" />
+<rect x="54.0" y="160.0" width="12.0" height="68.0" rx="2" class="fig-combustible" />
+<rect x="84.0" y="160.0" width="12.0" height="68.0" rx="2" class="fig-combustible" />
+<rect x="114.0" y="160.0" width="12.0" height="68.0" rx="2" class="fig-combustible" />
+<rect x="70.0" y="52.0" width="8.0" height="132.0" rx="2" class="fig-obstaculo" />
+<rect x="100.0" y="52.0" width="8.0" height="132.0" rx="2" class="fig-obstaculo" />
+<text x="90.0" y="40.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">barras de control</text>
+<rect x="205.0" y="90.0" width="50.0" height="150.0" rx="22" class="fig-bloque" />
+<text x="230.0" y="270.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">generador de vapor</text>
+<polyline points="146.0,165.0 190.0,165.0 190.0,130.0 230.0,130.0 230.0,200.0 190.0,200.0 190.0,222.0 146.0,222.0" class="fig-tubo-caliente" />
+<polyline points="255.0,105.0 330.0,105.0 330.0,130.0" class="fig-tubo-vapor" />
+<text x="292.0" y="96.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">vapor</text>
+<path d="M318,130 L370,112 L370,186 L318,168 z" class="fig-bloque"/>
+<text x="344.0" y="154.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">turbina</text>
+<line x1="370.0" y1="149.0" x2="404.0" y2="149.0" class="fig-brazo"/>
+<circle cx="434.0" cy="149.0" r="30" class="fig-bloque" />
+<text x="434.0" y="154.0" class="fig-texto fig-halo" text-anchor="middle">G</text>
+<text x="434.0" y="100.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">alternador</text>
+<line x1="464.0" y1="149.0" x2="530.0" y2="149.0" class="vec vec-I " marker-end="url(#F-13-2-central-I)" />
+<text x="536.0" y="132.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">red</text>
+<rect x="304.0" y="205.0" width="86.0" height="38.0" rx="8" class="fig-bloque" />
+<text x="347.0" y="229.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">condensador</text>
+<polyline points="344.0,178.0 344.0,205.0" class="fig-tubo-vapor" />
+<polyline points="304.0,224.0 270.0,224.0 270.0,215.0 255.0,215.0" class="fig-tubo-frio" />
+<path d="M452,290 Q472,240 462,200 L510,200 Q500,240 520,290 z" class="fig-bloque"/>
+<polyline points="390.0,214.0 466.0,214.0" class="fig-tubo-frio" />
+<polyline points="390.0,234.0 470.0,234.0" class="fig-tubo-frio" />
+<text x="486.0" y="192.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">torre de</text>
+<text x="486.0" y="308.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">refrigeración</text>
+<text x="230.0" y="306.0" class="fig-nota fig-halo" text-anchor="middle">Tres circuitos de agua separados.</text>
+<text x="230.0" y="324.0" class="fig-nota fig-halo" text-anchor="middle">La fisión solo sirve para calentar: el resto es una central térmica.</text></svg>

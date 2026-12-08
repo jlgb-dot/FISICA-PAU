@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 224" role="img" aria-labelledby="F-12-2-2022-ExtTit-D1-t F-12-2-2022-ExtTit-D1-d" class="fig">
+<title id="F-12-2-2022-ExtTit-D1-t">Coche y átomo de helio: qué se puede medir</title><desc id="F-12-2-2022-ExtTit-D1-d">Eje logarítmico. A la izquierda del todo, la longitud de onda del coche; a la derecha, la del átomo de helio, dentro de la zona que el instrumento puede medir, por encima de 5 por 10 elevado a menos 11 metros.</desc><defs><marker id="F-12-2-2022-ExtTit-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-12-2-2022-ExtTit-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-12-2-2022-ExtTit-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-12-2-2022-ExtTit-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-12-2-2022-ExtTit-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-12-2-2022-ExtTit-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-12-2-2022-ExtTit-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-12-2-2022-ExtTit-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-12-2-2022-ExtTit-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="26.0" class="fig-texto fig-halo" text-anchor="start">Longitud de onda en escala logarítmica (cada marca, ×10⁵)</text>
+<rect x="472.0" y="66.0" width="48.0" height="104.0" rx="0" class="fig-visible"/>
+<line x1="30.0" y1="170.0" x2="540.0" y2="170.0" class="vec vec-cota " marker-end="url(#F-12-2-2022-ExtTit-D1-cota)" />
+<line x1="40.0" y1="165.0" x2="40.0" y2="175.0" class="fig-eje" />
+<text x="40.0" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻⁴⁰</text>
+<line x1="112.7" y1="165.0" x2="112.7" y2="175.0" class="fig-eje" />
+<text x="112.7" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻³⁵</text>
+<line x1="185.5" y1="165.0" x2="185.5" y2="175.0" class="fig-eje" />
+<text x="185.5" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻³⁰</text>
+<line x1="258.2" y1="165.0" x2="258.2" y2="175.0" class="fig-eje" />
+<text x="258.2" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻²⁵</text>
+<line x1="330.9" y1="165.0" x2="330.9" y2="175.0" class="fig-eje" />
+<text x="330.9" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻²⁰</text>
+<line x1="403.6" y1="165.0" x2="403.6" y2="175.0" class="fig-eje" />
+<text x="403.6" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻¹⁵</text>
+<line x1="476.4" y1="165.0" x2="476.4" y2="175.0" class="fig-eje" />
+<text x="476.4" y="193.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">10⁻¹⁰</text>
+<text x="540.0" y="212.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">λ (m)</text>
+<line x1="472.0" y1="60.0" x2="472.0" y2="170.0" class="fig-cota fig-discontinua" />
+<text x="466.0" y="74.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">límite 5·10⁻¹¹ m</text>
+<text x="520.0" y="58.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">medible →</text>
+<line x1="72.3" y1="118.0" x2="72.3" y2="170.0" class="fig-cota" />
+<circle cx="72.3" cy="118.0" r="6" class="fig-punto"/>
+<text x="82.3" y="106.0" class="fig-texto fig-halo" text-anchor="start">coche</text>
+<text x="82.3" y="124.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">1,66·10⁻³⁸ m</text>
+<line x1="501.1" y1="118.0" x2="501.1" y2="170.0" class="fig-cota" />
+<line x1="438.0" y1="118.0" x2="501.1" y2="118.0" class="fig-cota" />
+<circle cx="501.1" cy="118.0" r="6" class="fig-punto"/>
+<text x="432.0" y="114.0" class="fig-texto fig-halo" text-anchor="end">átomo de He</text>
+<text x="432.0" y="132.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">4,99·10⁻⁹ m</text></svg>

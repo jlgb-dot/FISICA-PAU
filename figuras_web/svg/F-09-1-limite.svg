@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 322" role="img" aria-labelledby="F-09-1-limite-t F-09-1-limite-d" class="fig">
+<title id="F-09-1-limite-t">Ángulo límite y reflexión total</title><desc id="F-09-1-limite-d">Un foco bajo el agua emite tres rayos hacia la superficie. El primero, con ángulo pequeño, se refracta al aire alejándose de la normal. El segundo incide con el ángulo límite y sale rasante a la superficie. El tercero incide con un ángulo mayor y se refleja por completo dentro del agua.</desc><defs><marker id="F-09-1-limite-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-limite-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-limite-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-limite-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-limite-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-limite-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-limite-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-limite-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-limite-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="10" y="130" width="540" height="160" class="fig-medio-2"/>
+<line x1="10" y1="130" x2="550" y2="130" class="fig-eje"/>
+<text x="20.0" y="120.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">aire, n₂ = 1</text>
+<text x="550.0" y="286.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">agua, n₁ = 1,33</text>
+<line x1="90.0" y1="270.0" x2="164.4" y2="130.0" class="fig-rayo"/>
+<path d="M131.7,191.6 L132.0,200.6 L124.1,196.4 z" class="punta-rayo"/>
+<line x1="164.4" y1="70" x2="164.4" y2="185" class="fig-cota fig-discontinua"/>
+<line x1="164.4" y1="130.0" x2="226.9" y2="51.9" class="fig-rayo"/>
+<path d="M199.4,86.3 L198.1,95.2 L191.0,89.5 z" class="punta-rayo"/>
+<text x="230.9" y="51.9" class="fig-texto fig-pequena fig-halo" text-anchor="start">1: refracta</text>
+<line x1="90.0" y1="270.0" x2="249.7" y2="130.0" class="fig-rayo"/>
+<path d="M179.4,191.6 L176.5,200.1 L170.6,193.4 z" class="punta-rayo"/>
+<line x1="249.7" y1="70" x2="249.7" y2="185" class="fig-cota fig-discontinua"/>
+<line x1="249.7" y1="128.0" x2="359.7" y2="128.0" class="fig-rayo"/>
+<path d="M311.3,128.0 L303.5,132.5 L303.5,123.5 z" class="punta-rayo"/>
+<text x="309.7" y="118.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">2: rasante (90°)</text>
+<path d="M249.7,164.0 A34,34 0 0,1 224.1,152.4" class="fig-cota"/>
+<text x="233.7" y="182.0" class="fig-texto fig-halo" text-anchor="middle">θ<tspan dy="4" font-size="75%">L</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="90.0" y1="270.0" x2="332.5" y2="130.0" class="fig-rayo"/>
+<path d="M225.8,191.6 L221.3,199.4 L216.8,191.6 z" class="punta-rayo"/>
+<line x1="332.5" y1="70" x2="332.5" y2="185" class="fig-cota fig-discontinua"/>
+<line x1="332.5" y1="130.0" x2="507.1" y2="230.8" class="fig-rayo"/>
+<path d="M430.3,186.4 L421.3,186.4 L425.8,178.7 z" class="punta-rayo"/>
+<text x="372.5" y="160.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">3: reflexión total</text>
+<circle cx="90" cy="270" r="7" class="fig-particula"/>
+<text x="78.0" y="274.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">foco</text>
+<text x="280.0" y="312.0" class="fig-nota fig-halo" text-anchor="middle">Por encima de θ<tspan dy="4" font-size="75%">L</tspan><tspan dy="-4">&#8203;</tspan> = arcsen(n₂/n₁) = 48,8° no sale luz: toda se refleja.</text></svg>

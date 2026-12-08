@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 345" role="img" aria-labelledby="F-07-1-difraccion-t F-07-1-difraccion-d" class="fig">
+<title id="F-07-1-difraccion-t">Difracción: abertura grande y abertura del orden de la longitud de onda</title><desc id="F-07-1-difraccion-d">Dos dibujos con frentes de onda planos que llegan a una pared con una abertura. A la izquierda, la abertura es mucho mayor que la longitud de onda: la onda sigue casi recta y solo se curva un poco en los bordes. A la derecha, la abertura es del tamaño de la longitud de onda: al otro lado salen frentes semicirculares, la onda se abre en todas direcciones. Es la difracción, que se explica con el principio de Huygens.</desc><defs><marker id="F-07-1-difraccion-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-07-1-difraccion-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-07-1-difraccion-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-07-1-difraccion-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-07-1-difraccion-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-07-1-difraccion-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-07-1-difraccion-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-07-1-difraccion-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-07-1-difraccion-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="28.0" y1="70" x2="28.0" y2="270" class="fig-frente"/>
+<line x1="50.0" y1="70" x2="50.0" y2="270" class="fig-frente"/>
+<line x1="72.0" y1="70" x2="72.0" y2="270" class="fig-frente"/>
+<line x1="94.0" y1="70" x2="94.0" y2="270" class="fig-frente"/>
+<rect x="86" y="60" width="8" height="50.0" class="fig-obstaculo"/>
+<rect x="86" y="230.0" width="8" height="50.0" class="fig-obstaculo"/>
+<path d="M108.0,114.0 L108.0,226.0" class="fig-frente"/>
+<path d="M108.0,114.0 A22.0,22.0 0 0,0 103.8,103.0" class="fig-frente" opacity=".35"/>
+<path d="M108.0,226.0 A22.0,22.0 0 0,1 103.8,237.0" class="fig-frente" opacity=".35"/>
+<path d="M130.0,114.0 L130.0,226.0" class="fig-frente"/>
+<path d="M130.0,114.0 A44.0,44.0 0 0,0 119.2,92.0" class="fig-frente" opacity=".35"/>
+<path d="M130.0,226.0 A44.0,44.0 0 0,1 119.2,248.0" class="fig-frente" opacity=".35"/>
+<path d="M152.0,114.0 L152.0,226.0" class="fig-frente"/>
+<path d="M152.0,114.0 A66.0,66.0 0 0,0 134.6,81.0" class="fig-frente" opacity=".35"/>
+<path d="M152.0,226.0 A66.0,66.0 0 0,1 134.6,259.0" class="fig-frente" opacity=".35"/>
+<path d="M174.0,114.0 L174.0,226.0" class="fig-frente"/>
+<path d="M174.0,114.0 A88.0,88.0 0 0,0 150.0,70.0" class="fig-frente" opacity=".35"/>
+<path d="M174.0,226.0 A88.0,88.0 0 0,1 150.0,270.0" class="fig-frente" opacity=".35"/>
+<path d="M196.0,114.0 L196.0,226.0" class="fig-frente"/>
+<path d="M196.0,114.0 A110.0,110.0 0 0,0 165.4,59.0" class="fig-frente" opacity=".35"/>
+<path d="M196.0,226.0 A110.0,110.0 0 0,1 165.4,281.0" class="fig-frente" opacity=".35"/>
+<path d="M218.0,114.0 L218.0,226.0" class="fig-frente"/>
+<path d="M218.0,114.0 A132.0,132.0 0 0,0 180.8,48.0" class="fig-frente" opacity=".35"/>
+<path d="M218.0,226.0 A132.0,132.0 0 0,1 180.8,292.0" class="fig-frente" opacity=".35"/>
+<text x="140.0" y="305.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">abertura mucho mayor que λ</text>
+<line x1="26.0" y1="34.0" x2="66.0" y2="34.0" class="vec vec-vel " marker-end="url(#F-07-1-difraccion-vel)" />
+<g class="fig-etq-vel"><text x="72.0" y="40.0" class="fig-texto fig-etq-vel">v<tspan baseline-shift="sub" font-size="70%">p</tspan></text><path d="M72.0,25.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="308.0" y1="70" x2="308.0" y2="270" class="fig-frente"/>
+<line x1="330.0" y1="70" x2="330.0" y2="270" class="fig-frente"/>
+<line x1="352.0" y1="70" x2="352.0" y2="270" class="fig-frente"/>
+<line x1="374.0" y1="70" x2="374.0" y2="270" class="fig-frente"/>
+<rect x="366" y="60" width="8" height="99.0" class="fig-obstaculo"/>
+<rect x="366" y="181.0" width="8" height="99.0" class="fig-obstaculo"/>
+<path d="M370.0,148.0 A22.0,22.0 0 0,1 370.0,192.0" class="fig-frente"/>
+<path d="M370.0,126.0 A44.0,44.0 0 0,1 370.0,214.0" class="fig-frente"/>
+<path d="M370.0,104.0 A66.0,66.0 0 0,1 370.0,236.0" class="fig-frente"/>
+<path d="M370.0,82.0 A88.0,88.0 0 0,1 370.0,258.0" class="fig-frente"/>
+<path d="M370.0,60.0 A110.0,110.0 0 0,1 370.0,280.0" class="fig-frente"/>
+<path d="M370.0,38.0 A132.0,132.0 0 0,1 370.0,302.0" class="fig-frente"/>
+<text x="420.0" y="305.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">abertura del orden de λ</text>
+<line x1="306.0" y1="34.0" x2="346.0" y2="34.0" class="vec vec-vel " marker-end="url(#F-07-1-difraccion-vel)" />
+<g class="fig-etq-vel"><text x="352.0" y="40.0" class="fig-texto fig-etq-vel">v<tspan baseline-shift="sub" font-size="70%">p</tspan></text><path d="M352.0,25.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="280.0" y="335.0" class="fig-nota fig-halo" text-anchor="middle">La onda «dobla» el borde cuando el obstáculo o la rendija son comparables a λ (Huygens).</text></svg>

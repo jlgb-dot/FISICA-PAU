@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 272" role="img" aria-labelledby="F-09-1-polarizacion-t F-09-1-polarizacion-d" class="fig">
+<title id="F-09-1-polarizacion-t">Polarización con dos filtros cruzados</title><desc id="F-09-1-polarizacion-d">La luz natural, que vibra en todas las direcciones perpendiculares a su avance, atraviesa un polarizador vertical y sale vibrando solo en vertical. Un segundo filtro girado 90 grados la bloquea por completo y al final hay oscuridad.</desc><defs><marker id="F-09-1-polarizacion-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-polarizacion-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-polarizacion-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-polarizacion-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-polarizacion-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-polarizacion-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-polarizacion-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-polarizacion-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-polarizacion-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="60.0" y1="174.0" x2="60.0" y2="106.0" class="fig-rayo"/>
+<line x1="43.0" y1="169.4" x2="77.0" y2="110.6" class="fig-rayo"/>
+<line x1="30.6" y1="157.0" x2="89.4" y2="123.0" class="fig-rayo"/>
+<line x1="26.0" y1="140.0" x2="94.0" y2="140.0" class="fig-rayo"/>
+<line x1="30.6" y1="123.0" x2="89.4" y2="157.0" class="fig-rayo"/>
+<line x1="43.0" y1="110.6" x2="77.0" y2="169.4" class="fig-rayo"/>
+<text x="60.0" y="202.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">luz natural</text>
+<circle cx="190" cy="140" r="55" class="fig-medio-2"/>
+<circle cx="190" cy="140" r="55" class="fig-eje"/>
+<line x1="160.0" y1="186.1" x2="160.0" y2="93.9" class="fig-cota"/>
+<line x1="180.0" y1="194.1" x2="180.0" y2="85.9" class="fig-cota"/>
+<line x1="200.0" y1="194.1" x2="200.0" y2="85.9" class="fig-cota"/>
+<line x1="220.0" y1="186.1" x2="220.0" y2="93.9" class="fig-cota"/>
+<text x="190.0" y="218.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">polarizador (vertical)</text>
+<line x1="268.0" y1="174.0" x2="268.0" y2="106.0" class="vec vec-campo " marker-end="url(#F-09-1-polarizacion-campo)" />
+<text x="278.0" y="104.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="start">E</text>
+<circle cx="380" cy="140" r="55" class="fig-medio-2"/>
+<circle cx="380" cy="140" r="55" class="fig-eje"/>
+<line x1="333.9" y1="110.0" x2="426.1" y2="110.0" class="fig-cota"/>
+<line x1="325.9" y1="130.0" x2="434.1" y2="130.0" class="fig-cota"/>
+<line x1="325.9" y1="150.0" x2="434.1" y2="150.0" class="fig-cota"/>
+<line x1="333.9" y1="170.0" x2="426.1" y2="170.0" class="fig-cota"/>
+<text x="380.0" y="218.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">analizador a 90°</text>
+<text x="500.0" y="145.0" class="fig-texto fig-halo" text-anchor="middle">oscuridad</text>
+<text x="280.0" y="262.0" class="fig-nota fig-halo" text-anchor="middle">Solo las ondas transversales se pueden polarizar: es la prueba de que la luz lo es.</text></svg>

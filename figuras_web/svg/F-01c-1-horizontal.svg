@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 340" role="img" aria-labelledby="F-01c-1-horizontal-t F-01c-1-horizontal-d" class="fig">
+<title id="F-01c-1-horizontal-t">Fuerzas sobre un bloque arrastrado en horizontal</title><desc id="F-01c-1-horizontal-d">Bloque sobre un suelo horizontal. Peso hacia abajo y normal hacia arriba, de igual módulo; la fuerza aplicada hacia la derecha, en el sentido del desplazamiento, y el rozamiento hacia la izquierda.</desc><defs><marker id="F-01c-1-horizontal-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-01c-1-horizontal-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker></defs>
+<line x1="40" y1="210" x2="500" y2="210" class="fig-eje"/>
+<rect x="220" y="130" width="100" height="80" rx="3" class="fig-satelite-cuerpo"/>
+<line x1="270.0" y1="170.0" x2="270.0" y2="280.0" class="vec vec-fuerza" marker-end="url(#F-01c-1-horizontal-fuerza)" />
+<line x1="270.0" y1="170.0" x2="270.0" y2="60.0" class="vec vec-fuerza" marker-end="url(#F-01c-1-horizontal-fuerza)" />
+<line x1="270.0" y1="170.0" x2="400.0" y2="170.0" class="vec vec-fuerza" marker-end="url(#F-01c-1-horizontal-fuerza)" />
+<line x1="270.0" y1="170.0" x2="180.0" y2="170.0" class="vec vec-fuerza" marker-end="url(#F-01c-1-horizontal-fuerza)" />
+<g class="fig-etq-fuerza"><text x="278.0" y="278.0" class="fig-texto fig-etq-fuerza">P</text><path d="M278.0,263.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-fuerza"><text x="278.0" y="74.0" class="fig-texto fig-etq-fuerza">N</text><path d="M278.0,59.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-fuerza"><text x="390.0" y="160.0" class="fig-texto fig-etq-fuerza">F</text><path d="M390.0,145.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-fuerza"><text x="174.0" y="160.0" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">r</tspan></text><path d="M174.0,145.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="230" y1="232" x2="330" y2="232" class="vec vec-vel" marker-end="url(#F-01c-1-horizontal-vel)"/>
+<text x="336" y="237" class="fig-texto fig-pequena">desplazamiento</text></svg>

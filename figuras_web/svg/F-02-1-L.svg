@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 335" role="img" aria-labelledby="F-02-1-L-t F-02-1-L-d" class="fig">
+<title id="F-02-1-L-t">Momento angular de una partícula</title><desc id="F-02-1-L-d">Punto O como origen, vector de posición r hasta la partícula de masa m y velocidad v formando un ángulo theta con r. El momento angular L es perpendicular al plano del dibujo y sale del papel (símbolo de punto en un círculo); su módulo es m r v por el seno de theta.</desc><defs><marker id="F-02-1-L-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-02-1-L-pos" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-pos"/></marker></defs>
+<circle cx="120" cy="260" r="4" class="fig-punto"/>
+<text x="110" y="282" class="fig-texto">O</text>
+<line x1="120" y1="260" x2="380" y2="260" class="vec vec-pos" marker-end="url(#F-02-1-L-pos)"/>
+<g class="fig-etq-pos"><text x="250.0" y="288.0" class="fig-texto fig-etq-pos">r</text><path d="M250.0,273.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="380" cy="260" r="8" class="fig-masa"/>
+<text x="392" y="286" class="fig-texto fig-pequena">m</text>
+<line x1="380.0" y1="260.0" x2="440.0" y2="156.1" class="vec vec-vel" marker-end="url(#F-02-1-L-vel)" />
+<g class="fig-etq-vel"><text x="448.0" y="160.1" class="fig-texto fig-etq-vel">v</text><path d="M448.0,145.1 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="380" y1="260" x2="460" y2="260" class="fig-cota fig-discontinua"/>
+<path d="M430,260 A50,50 0 0,0 405.0,216.7" class="fig-cota"/>
+<text x="436" y="240" class="fig-texto">θ</text>
+<circle cx="120" cy="170" r="14" class="fig-L"/><circle cx="120" cy="170" r="3.5" class="fig-L-punto"/>
+<g class="fig-etq-L"><text x="142.0" y="176.0" class="fig-texto fig-etq-L">L</text><path d="M142.0,161.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="100" y="140" class="fig-texto fig-pequena">sale del papel</text>
+<text x="300" y="322" class="fig-texto fig-pequena" text-anchor="middle">L = m r v sen θ · dirección: regla de la mano derecha (de r hacia v)</text></svg>

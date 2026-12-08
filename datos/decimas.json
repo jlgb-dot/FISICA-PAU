@@ -1,0 +1,78 @@
+{
+ "titulo": "Antes de entregar: dónde se pierden décimas",
+ "fuente": "Directrices 26-27, §4.2",
+ "items": [
+  {
+   "id": "u1",
+   "tipo": "unidades",
+   "texto": "Unidades en los **datos que copias**, en los **resultados intermedios** y en el **final** de cada b).",
+   "coste": "−0,1 cada una (máx. −0,25 por b)"
+  },
+  {
+   "id": "u2",
+   "tipo": "unidades",
+   "texto": "Si piden una unidad concreta (mJ, km/s, eV…), el resultado está **en esa unidad**.",
+   "coste": "−0,1"
+  },
+  {
+   "id": "v1",
+   "tipo": "vector",
+   "texto": "Flecha en **todas** las magnitudes vectoriales ($\\vec F$, $\\vec g$, $\\vec E$, $\\vec B$, $\\vec v$).",
+   "coste": "−0,1"
+  },
+  {
+   "id": "v2",
+   "tipo": "escalar",
+   "texto": "**Sin** flecha en escalares ($V$, $E_p$, $W$, $\\Phi$, módulos).",
+   "coste": "−0,1"
+  },
+  {
+   "id": "r1",
+   "tipo": "redondeo",
+   "texto": "Ningún redondeo intermedio cambia el valor más de un **5 %** (guarda 3 cifras).",
+   "coste": "−0,1"
+  },
+  {
+   "id": "p1",
+   "tipo": "prefijo",
+   "texto": "Prefijos bien usados (p, n, µ, m, k, M, G, T). km → m antes de sustituir.",
+   "coste": "−0,1 (o el resultado si queda absurdo)"
+  },
+  {
+   "id": "f1",
+   "tipo": "factor10",
+   "texto": "Orden de magnitud razonable: compara con un valor conocido (g = 9,8 m/s², 11,2 km/s, eV frente a MeV…).",
+   "coste": "−0,1"
+  },
+  {
+   "id": "t1",
+   "tipo": "transcripcion",
+   "texto": "Datos copiados **exactamente** del enunciado y solo esos datos.",
+   "coste": "−0,1 (o el apartado)"
+  },
+  {
+   "id": "d1",
+   "tipo": "deduccion",
+   "texto": "Deducidas antes de usarlas: v orbital, v de escape, Eₘ en órbita, 3.ª ley de Kepler, periodo, radio en B, F/L entre hilos, v por ΔV, nodos y vientres, desfase, v y a máximas, ángulo límite.",
+   "coste": "puntos del criterio"
+  },
+  {
+   "id": "o1",
+   "tipo": "signos_optica",
+   "texto": "En óptica: **criterio de signos escrito** y **trazado de rayos explicado**.",
+   "coste": "puntos del criterio"
+  },
+  {
+   "id": "e1",
+   "tipo": "concepto",
+   "texto": "Cada resultado lleva una frase de interpretación (signo, orden de magnitud, qué significa).",
+   "coste": "puntos del criterio"
+  },
+  {
+   "id": "g1",
+   "tipo": "ortografia",
+   "texto": "Tildes, puntuación y frases completas. Las dos primeras faltas no cuentan; desde la tercera, −0,10 cada una. Redacción y presentación: hasta −0,5. Tope: −1 en la nota.",
+   "coste": "hasta −1"
+  }
+ ]
+}

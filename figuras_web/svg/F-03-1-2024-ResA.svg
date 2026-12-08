@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 340" role="img" aria-labelledby="F-03-1-2024-ResA-t F-03-1-2024-ResA-d" class="fig">
+<title id="F-03-1-2024-ResA-t">Esquema del problema 2024-ResA-B2-b</title><desc id="F-03-1-2024-ResA-d">Carga positiva de 2 microculombios en A (1, 1). En P (2, 2) el campo apunta alejándose de la carga, a 45 grados, con componentes x e y iguales.</desc><defs><marker id="F-03-1-2024-ResA-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-2024-ResA-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-2024-ResA-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-2024-ResA-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-2024-ResA-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-2024-ResA-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-03-1-2024-ResA-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-03-1-2024-ResA-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-03-1-2024-ResA-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="28.0" y1="6" x2="28.0" y2="334" class="fig-rejilla"/>
+<line x1="128.0" y1="6" x2="128.0" y2="334" class="fig-rejilla"/>
+<line x1="228.0" y1="6" x2="228.0" y2="334" class="fig-rejilla"/>
+<line x1="328.0" y1="6" x2="328.0" y2="334" class="fig-rejilla"/>
+<line x1="428.0" y1="6" x2="428.0" y2="334" class="fig-rejilla"/>
+<line x1="6" y1="322.0" x2="534" y2="322.0" class="fig-rejilla"/>
+<line x1="6" y1="222.0" x2="534" y2="222.0" class="fig-rejilla"/>
+<line x1="6" y1="122.0" x2="534" y2="122.0" class="fig-rejilla"/>
+<line x1="8" y1="322.0" x2="530" y2="322.0" class="fig-eje" marker-end="url(#F-03-1-2024-ResA-cota)"/>
+<line x1="128.0" y1="332" x2="128.0" y2="10" class="fig-eje" marker-end="url(#F-03-1-2024-ResA-cota)"/>
+<text x="528.0" y="314.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x (m)</text>
+<text x="136.0" y="20.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y (m)</text>
+<line x1="328.0" y1="122.0" x2="393.1" y2="56.9" class="vec vec-campo " marker-end="url(#F-03-1-2024-ResA-campo)" />
+<g class="fig-etq-campo"><text x="401.1" y="56.9" class="fig-texto fig-etq-campo">E</text><path d="M401.1,41.9 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="228.0" cy="222.0" r="13" class="fig-carga fig-carga-pos"/><text x="228.0" y="228.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="212.0" y="244.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">A (1, 1)</text>
+<circle cx="328.0" cy="122.0" r="4" class="fig-punto"/><text x="318.0" y="116.0" class="fig-texto fig-halo" text-anchor="end">P (2, 2)</text></svg>

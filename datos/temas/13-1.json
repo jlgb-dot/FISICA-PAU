@@ -1,0 +1,561 @@
+{
+ "id": "13-1",
+ "tema": "13",
+ "bloque": "D",
+ "titulo": "El núcleo y la radiactividad",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato13fiscanuclear, págs. [176]-[196] (radiación, núcleo, radiactividad natural y ley de desintegración)",
+ "duracion_min": 70,
+ "prerrequisitos": [],
+ "alcance": {
+  "se_exige": [
+   "Composición del núcleo, nucleidos e isótopos; órdenes de magnitud atómico y nuclear",
+   "Tipos de radiación (α, β, γ) y justificación de las **leyes de desplazamiento**",
+   "Ley de desintegración: actividad, constante y periodo de semidesintegración (con problemas)",
+   "Aplicaciones: radioterapia y diagnóstico, datación en arqueología"
+  ],
+  "no_se_exige": [
+   "Modelos nucleares",
+   "Unidades de dosis (gray, sievert) y radioprotección",
+   "Memorizar series radiactivas",
+   "La teoría de la desintegración beta (interacción débil con detalle)"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Algunos núcleos son inestables y **se transforman solos** emitiendo radiación: no se sabe cuándo le tocará a cada uno, pero de un grupo grande **siempre desaparece la mitad en el mismo tiempo**."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Tienes 600 dados y en cada tirada retiras todos los que sacan un 6. No sabes qué dado caerá, pero en cada tirada se va más o menos la sexta parte **de los que quedan**: muchos al principio, pocos al final. Cada 3 o 4 tiradas te quedas con la mitad."
+    }
+   ],
+   "donde_falla": "Los dados se tiran a golpes y los núcleos se desintegran en cualquier instante. Además puedes cambiar de dados o de forma de tirar; la probabilidad de un núcleo no se puede alterar con temperatura, presión ni química.",
+   "figura": "F-13-1-ley"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Características de las emisiones radiactivas y justificación de las leyes de desplazamiento; problemas de desintegración (actividad, constante y periodo); diferencias entre el mundo atómico y el nuclear. La energía de enlace, la fisión y la fusión van en la lección 13-2."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Radiación no es radiactividad.** **Radiación** es energía que se propaga (ondas o partículas): luz, microondas, rayos X… **Radiactividad** es la emisión de radiación por **núcleos** inestables. Una radiación es **ionizante** si puede arrancar electrones a los átomos (rayos X, γ, α, β); puede dañar el ADN."
+   },
+   {
+    "t": "p",
+    "texto": "**2. El núcleo.** Contiene protones y neutrones (**nucleones**). Un nucleido se escribe $^A_ZX$:"
+   },
+   {
+    "t": "formula",
+    "latex": "A=Z+N",
+    "simbolos": [
+     {
+      "s": "Z",
+      "que": "número atómico: protones (fija el elemento)",
+      "unidad": ""
+     },
+     {
+      "s": "N",
+      "que": "neutrones",
+      "unidad": ""
+     },
+     {
+      "s": "A",
+      "que": "número másico: nucleones",
+      "unidad": ""
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**Isótopos**: mismo $Z$, distinto $A$ (carbono-12 y carbono-14). Se comportan igual en química y distinto en el núcleo."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Rasgo",
+     "Átomo",
+     "Núcleo"
+    ],
+    "filas": [
+     [
+      "Tamaño",
+      "$\\sim10^{-10}$ m",
+      "$\\sim10^{-14}$ m"
+     ],
+     [
+      "Energías típicas",
+      "eV",
+      "MeV (un millón de veces más)"
+     ],
+     [
+      "Interacción dominante",
+      "electromagnética",
+      "nuclear fuerte"
+     ],
+     [
+      "Qué se estudia",
+      "química, luz",
+      "radiactividad, fisión, fusión"
+     ]
+    ],
+    "titulo": "Dos mundos que hay que distinguir (lo piden las Directrices)"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-escalas"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Las emisiones radiactivas.**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Emisión",
+     "Qué es",
+     "Carga",
+     "Poder de penetración",
+     "Ionización"
+    ],
+    "filas": [
+     [
+      "α",
+      "núcleo $^4_2$He",
+      "$+2e$",
+      "muy bajo (papel, piel)",
+      "muy alta"
+     ],
+     [
+      "β⁻",
+      "electrón del núcleo",
+      "$-e$",
+      "medio (lámina de aluminio)",
+      "media"
+     ],
+     [
+      "β⁺",
+      "positrón",
+      "$+e$",
+      "medio (se aniquila con un electrón)",
+      "media"
+     ],
+     [
+      "γ",
+      "fotón muy energético",
+      "0",
+      "muy alto (plomo, hormigón)",
+      "baja"
+     ]
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-penetracion"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-campo"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Leyes de desplazamiento** (Soddy y Fajans). Se justifican con dos conservaciones: la del **número de nucleones** ($A$) y la de la **carga** ($Z$)."
+   },
+   {
+    "t": "formula",
+    "latex": "\\begin{gathered}\\alpha:\\ ^A_ZX\\to{}^{A-4}_{Z-2}Y+{}^4_2\\text{He}\\\\ \\beta^-:\\ ^A_ZX\\to{}^{\\;\\;A}_{Z+1}Y+{}^{\\;\\,0}_{-1}e+\\bar\\nu_e\\\\ \\beta^+:\\ ^A_ZX\\to{}^{\\;\\;A}_{Z-1}Y+{}^{\\;\\,0}_{+1}e+\\nu_e\\\\ \\gamma:\\ ^A_ZX^{*}\\to{}^A_ZX+\\gamma\\end{gathered}"
+   },
+   {
+    "t": "p",
+    "texto": "En la β⁻ un neutrón se convierte en protón ($n\\to p+e^-+\\bar\\nu$); en la β⁺, un protón en neutrón. El **neutrino** casi no tiene masa ni carga: no cambia ni $A$ ni $Z$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-nz"
+   },
+   {
+    "t": "p",
+    "texto": "**5. Ley de desintegración.** Cada núcleo tiene una probabilidad $\\lambda$ de desintegrarse por unidad de tiempo. Por tanto, el número que se pierde es proporcional al que hay:"
+   },
+   {
+    "t": "formula",
+    "latex": "dN=-\\lambda N\\,dt\\ \\Rightarrow\\ \\int_{N_0}^{N}\\frac{dN}{N}=-\\lambda\\int_0^t dt\\ \\Rightarrow\\ N=N_0e^{-\\lambda t}",
+    "simbolos": [
+     {
+      "s": "N_0, N",
+      "que": "núcleos sin desintegrar al principio y en el instante $t$",
+      "unidad": ""
+     },
+     {
+      "s": "\\lambda",
+      "que": "constante de desintegración",
+      "unidad": "s⁻¹"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "La **masa** y los **moles** de isótopo siguen la misma ley ($m=m_0e^{-\\lambda t}$), porque son proporcionales a $N$."
+   },
+   {
+    "t": "p",
+    "texto": "**6. Periodo de semidesintegración y vida media.** $T_{1/2}$ es el tiempo en que $N$ se reduce a la mitad; la vida media $\\tau$ es el tiempo promedio que dura un núcleo."
+   },
+   {
+    "t": "formula",
+    "latex": "T_{1/2}=\\frac{\\ln2}{\\lambda}\\qquad\\qquad\\tau=\\frac1\\lambda=\\frac{T_{1/2}}{\\ln2}"
+   },
+   {
+    "t": "p",
+    "texto": "**7. Actividad.** Desintegraciones por unidad de tiempo:"
+   },
+   {
+    "t": "formula",
+    "latex": "A=\\left|\\frac{dN}{dt}\\right|=\\lambda N=A_0e^{-\\lambda t}",
+    "simbolos": [
+     {
+      "s": "A",
+      "que": "actividad (no confundir con el número másico)",
+      "unidad": "Bq = s⁻¹"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**8. De gramos a núcleos.** Es el paso que más se olvida:"
+   },
+   {
+    "t": "formula",
+    "latex": "N=\\frac{m}{m_{\\text{átomo}}}\\qquad\\text{o}\\qquad N=\\frac{m}{M}N_A"
+   },
+   {
+    "t": "p",
+    "texto": "Usa la que permitan los datos: si dan la masa en u y el valor de la u, la primera; si dan $N_A$, la segunda."
+   },
+   {
+    "t": "caja",
+    "tipo": "ejemplo",
+    "titulo": "Comprueba por mitades",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "En $T$ queda 1/2; en $2T$, 1/4; en $3T$, 1/8. Antes de dar por bueno un resultado, mira si cae entre las dos mitades que le tocan."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**Prueba tú:** cambia el periodo y observa cómo la nube de núcleos reales sigue (con algo de ruido) la curva teórica."
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-simulador"
+   },
+   {
+    "t": "p",
+    "texto": "**9. Aplicaciones.** **Datación** con carbono-14 en restos que estuvieron vivos; **diagnóstico** con trazadores de vida corta (tecnecio-99m); **radioterapia** (haces γ o yodo-131 para el tiroides); **esterilización** y control industrial. Los riesgos: daño celular y residuos de vida larga."
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-1-carbono"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Modelos nucleares, unidades de dosis ni memorizar las series radiactivas."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Desintegración α",
+    "texto": "**«La alfa se lleva 4 y 2»** (4 nucleones, 2 de ellos protones)."
+   },
+   {
+    "para": "Desintegración β⁻",
+    "texto": "**«Menos un electrón, más un protón»**: $Z$ sube en 1.",
+    "por_que_funciona": "La carga total no puede cambiar."
+   },
+   {
+    "para": "Emisión γ",
+    "texto": "**«La gamma no cambia el DNI»**: ni $A$ ni $Z$."
+   },
+   {
+    "para": "Penetración",
+    "texto": "**«Papel, aluminio, plomo»**: α, β, γ, de menos a más."
+   },
+   {
+    "para": "Ley de desintegración",
+    "texto": "**«Mitad de la mitad»**: $N=N_0\\,2^{-t/T_{1/2}}$ es la misma ley escrita sin $\\lambda$."
+   },
+   {
+    "para": "Actividad",
+    "texto": "**«Cuántos hay por la prisa que tienen»**: $A=\\lambda N$."
+   },
+   {
+    "para": "Periodo",
+    "texto": "**«El logaritmo de 2 manda»**: $\\lambda T_{1/2}=\\ln 2\\approx0{,}693$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "λ ↔ T½ ↔ τ",
+    "cabecera": [
+     "Magnitud",
+     "Qué mide",
+     "Relación",
+     "Dónde se confunde"
+    ],
+    "filas": [
+     [
+      "$\\lambda$",
+      "probabilidad de desintegración por segundo",
+      "—",
+      "no es un tiempo"
+     ],
+     [
+      "$T_{1/2}$",
+      "tiempo en que queda la mitad",
+      "$\\ln2/\\lambda$",
+      "con $\\tau$"
+     ],
+     [
+      "$\\tau$",
+      "duración media de un núcleo",
+      "$1/\\lambda$",
+      "es mayor que $T_{1/2}$"
+     ]
+    ],
+    "donde_falla": "En $\\tau$ no queda la mitad, sino $1/e\\approx37\\,\\%$."
+   },
+   {
+    "titulo": "α ↔ β ↔ γ",
+    "cabecera": [
+     "Rasgo",
+     "α",
+     "β",
+     "γ"
+    ],
+    "filas": [
+     [
+      "Naturaleza",
+      "núcleo de He",
+      "electrón o positrón",
+      "fotón"
+     ],
+     [
+      "En un campo $\\vec B$",
+      "se curva poco",
+      "se curva mucho, hacia el otro lado (β⁻)",
+      "no se desvía"
+     ],
+     [
+      "Cambia el elemento",
+      "sí",
+      "sí",
+      "no"
+     ]
+    ],
+    "donde_falla": "«Poco penetrante» no significa «poco peligrosa»: una α dentro del cuerpo es la más dañina."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "λ en año⁻¹ y calcular la actividad en Bq.",
+    "coste": "el resultado",
+    "como_evitarlo": "Bq exige s⁻¹."
+   },
+   {
+    "error": "Usar la masa como si fuera N.",
+    "coste": "el apartado",
+    "como_evitarlo": "Pasa siempre de gramos a núcleos."
+   },
+   {
+    "error": "Poner lo desintegrado en lugar de lo que queda.",
+    "coste": "el resultado",
+    "como_evitarlo": "$N$ es lo que **queda**."
+   },
+   {
+    "error": "Pensar que en dos periodos se acaba la muestra.",
+    "coste": "el apartado",
+    "como_evitarlo": "Queda 1/4."
+   },
+   {
+    "error": "Ajustar reacciones sin decir qué se conserva.",
+    "coste": "0,25 o más",
+    "como_evitarlo": "Escribe: nucleones y carga."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-13-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-13-1-02",
+    "nivel": 2,
+    "nota": "El del modelo oficial 2026-27 (yodo-131)."
+   },
+   {
+    "ref": "2025-TitB-D-b2",
+    "nivel": 2,
+    "nota": "Plutonio-239: actividad."
+   },
+   {
+    "ref": "2025-Sup2A-D-b1",
+    "nivel": 2,
+    "nota": "Cobalto-60: fracciones."
+   },
+   {
+    "ref": "2025-Sup1A-D-b2",
+    "nivel": 2,
+    "nota": "Datación por carbono-14."
+   },
+   {
+    "ref": "P-13-1-03",
+    "nivel": 3
+   },
+   {
+    "ref": "P-13-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-13-1-01"
+   },
+   {
+    "ref": "2025-Sup1B-D-a"
+   },
+   {
+    "ref": "2024-SupB-D1-a"
+   },
+   {
+    "ref": "2025-Sup2B-D-a"
+   },
+   {
+    "ref": "Q-13-1-02"
+   }
+  ],
+  "porque": [
+   "W-13-01",
+   "W-13-02",
+   "W-13-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-13-1-01",
+    "enunciado": "El carbono-14 ($Z=6$) tiene…",
+    "opciones": [
+     "6 protones y 8 neutrones",
+     "14 protones y 6 neutrones",
+     "8 protones y 6 neutrones",
+     "6 protones y 14 neutrones"
+    ],
+    "correcta": 0,
+    "explicacion": "$N=A-Z=14-6=8$."
+   },
+   {
+    "id": "T-13-1-02",
+    "enunciado": "Tras una desintegración β⁻, el número atómico…",
+    "opciones": [
+     "baja en 2",
+     "no cambia",
+     "sube en 1",
+     "baja en 1"
+    ],
+    "correcta": 2,
+    "explicacion": "Un neutrón se convierte en protón."
+   },
+   {
+    "id": "T-13-1-03",
+    "enunciado": "Una muestra tiene un periodo de 3 días. A los 9 días queda…",
+    "opciones": [
+     "un tercio",
+     "un octavo",
+     "un noveno",
+     "nada"
+    ],
+    "correcta": 1,
+    "explicacion": "Tres periodos: $1/2^3$."
+   },
+   {
+    "id": "T-13-1-04",
+    "enunciado": "¿Qué emisión no se desvía en un campo magnético?",
+    "opciones": [
+     "α",
+     "β⁻",
+     "β⁺",
+     "γ"
+    ],
+    "correcta": 3,
+    "explicacion": "No tiene carga."
+   },
+   {
+    "id": "T-13-1-05",
+    "enunciado": "Dos muestras con el mismo número de núcleos; la de menor periodo tiene…",
+    "opciones": [
+     "menor actividad",
+     "mayor actividad",
+     "la misma actividad",
+     "actividad nula"
+    ],
+    "correcta": 1,
+    "explicacion": "$A=\\ln2\\,N/T_{1/2}$."
+   },
+   {
+    "id": "T-13-1-06",
+    "enunciado": "Si se calienta una muestra radiactiva, su periodo…",
+    "opciones": [
+     "disminuye",
+     "aumenta",
+     "no cambia",
+     "se hace cero"
+    ],
+    "correcta": 2,
+    "explicacion": "Es un proceso nuclear, ajeno a la temperatura."
+   },
+   {
+    "id": "T-13-1-07",
+    "enunciado": "El tamaño de un núcleo es del orden de…",
+    "opciones": [
+     "$10^{-10}$ m",
+     "$10^{-14}$ m",
+     "$10^{-6}$ m",
+     "$10^{-20}$ m"
+    ],
+    "correcta": 1,
+    "explicacion": "Unas diez mil veces menor que el átomo."
+   },
+   {
+    "id": "T-13-1-08",
+    "enunciado": "1 Bq es…",
+    "opciones": [
+     "una desintegración por segundo",
+     "un núcleo",
+     "un julio por kilogramo",
+     "una desintegración por minuto"
+    ],
+    "correcta": 0,
+    "explicacion": "Definición de la unidad."
+   }
+  ]
+ }
+}

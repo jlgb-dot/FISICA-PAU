@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 405" role="img" aria-labelledby="F-05-1-hilo-espira-t F-05-1-hilo-espira-d" class="fig">
+<title id="F-05-1-hilo-espira-t">Espira junto a un hilo con corriente</title><desc id="F-05-1-hilo-espira-d">Hilo vertical con corriente hacia arriba y, a su derecha, una espira cuadrada en el mismo plano a una distancia d. El campo del hilo entra en el papel a su derecha y se debilita al alejarse. Si la espira se mueve paralela al hilo, el flujo no cambia y no hay corriente. Si se aleja, el flujo entrante disminuye y la corriente inducida circula en sentido horario para reforzarlo.</desc><defs><marker id="F-05-1-hilo-espira-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-hilo-espira-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-hilo-espira-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-hilo-espira-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-hilo-espira-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-hilo-espira-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<line x1="80" y1="340" x2="80" y2="50" class="vec vec-I" style="stroke-width:4" marker-end="url(#F-05-1-hilo-espira-I)"/>
+<g class="fig-etq-I"><text x="54.0" y="70.0" class="fig-texto fig-etq-I">I</text></g>
+<circle cx="130.0" cy="70.0" r="7" class="fig-Bmarca"/><path d="M125.7,65.7 L134.3,74.3 M134.3,65.7 L125.7,74.3" class="fig-Bmarca"/>
+<circle cx="130.0" cy="115.0" r="7" class="fig-Bmarca"/><path d="M125.7,110.7 L134.3,119.3 M134.3,110.7 L125.7,119.3" class="fig-Bmarca"/>
+<circle cx="130.0" cy="160.0" r="7" class="fig-Bmarca"/><path d="M125.7,155.7 L134.3,164.3 M134.3,155.7 L125.7,164.3" class="fig-Bmarca"/>
+<circle cx="130.0" cy="205.0" r="7" class="fig-Bmarca"/><path d="M125.7,200.7 L134.3,209.3 M134.3,200.7 L125.7,209.3" class="fig-Bmarca"/>
+<circle cx="130.0" cy="250.0" r="7" class="fig-Bmarca"/><path d="M125.7,245.7 L134.3,254.3 M134.3,245.7 L125.7,254.3" class="fig-Bmarca"/>
+<circle cx="130.0" cy="295.0" r="7" class="fig-Bmarca"/><path d="M125.7,290.7 L134.3,299.3 M134.3,290.7 L125.7,299.3" class="fig-Bmarca"/>
+<circle cx="190.0" cy="80.0" r="7" class="fig-Bmarca"/><path d="M185.7,75.7 L194.3,84.3 M194.3,75.7 L185.7,84.3" class="fig-Bmarca"/>
+<circle cx="190.0" cy="135.0" r="7" class="fig-Bmarca"/><path d="M185.7,130.7 L194.3,139.3 M194.3,130.7 L185.7,139.3" class="fig-Bmarca"/>
+<circle cx="190.0" cy="190.0" r="7" class="fig-Bmarca"/><path d="M185.7,185.7 L194.3,194.3 M194.3,185.7 L185.7,194.3" class="fig-Bmarca"/>
+<circle cx="190.0" cy="245.0" r="7" class="fig-Bmarca"/><path d="M185.7,240.7 L194.3,249.3 M194.3,240.7 L185.7,249.3" class="fig-Bmarca"/>
+<circle cx="190.0" cy="300.0" r="7" class="fig-Bmarca"/><path d="M185.7,295.7 L194.3,304.3 M194.3,295.7 L185.7,304.3" class="fig-Bmarca"/>
+<circle cx="270.0" cy="180.0" r="7" class="fig-Bmarca"/><path d="M265.7,175.7 L274.3,184.3 M274.3,175.7 L265.7,184.3" class="fig-Bmarca"/>
+<circle cx="270.0" cy="240.0" r="7" class="fig-Bmarca"/><path d="M265.7,235.7 L274.3,244.3 M274.3,235.7 L265.7,244.3" class="fig-Bmarca"/>
+<circle cx="330.0" cy="180.0" r="7" class="fig-Bmarca"/><path d="M325.7,175.7 L334.3,184.3 M334.3,175.7 L325.7,184.3" class="fig-Bmarca"/>
+<circle cx="330.0" cy="240.0" r="7" class="fig-Bmarca"/><path d="M325.7,235.7 L334.3,244.3 M334.3,235.7 L325.7,244.3" class="fig-Bmarca"/>
+<circle cx="450.0" cy="90.0" r="7" class="fig-Bmarca"/><path d="M445.7,85.7 L454.3,94.3 M454.3,85.7 L445.7,94.3" class="fig-Bmarca"/>
+<circle cx="450.0" cy="170.0" r="7" class="fig-Bmarca"/><path d="M445.7,165.7 L454.3,174.3 M454.3,165.7 L445.7,174.3" class="fig-Bmarca"/>
+<circle cx="450.0" cy="250.0" r="7" class="fig-Bmarca"/><path d="M445.7,245.7 L454.3,254.3 M454.3,245.7 L445.7,254.3" class="fig-Bmarca"/>
+<circle cx="450.0" cy="320.0" r="7" class="fig-Bmarca"/><path d="M445.7,315.7 L454.3,324.3 M454.3,315.7 L445.7,324.3" class="fig-Bmarca"/>
+<circle cx="520.0" cy="120.0" r="7" class="fig-Bmarca"/><path d="M515.7,115.7 L524.3,124.3 M524.3,115.7 L515.7,124.3" class="fig-Bmarca"/>
+<circle cx="520.0" cy="260.0" r="7" class="fig-Bmarca"/><path d="M515.7,255.7 L524.3,264.3 M524.3,255.7 L515.7,264.3" class="fig-Bmarca"/>
+<rect x="240" y="150" width="120" height="120" class="fig-espira"/>
+<line x1="80.0" y1="306.0" x2="240.0" y2="306.0" class="fig-cota" marker-start="url(#F-05-1-hilo-espira-cota)" marker-end="url(#F-05-1-hilo-espira-cota)"/>
+<text x="160.0" y="326.0" class="fig-texto" text-anchor="middle">d</text>
+<line x1="385.0" y1="250.0" x2="385.0" y2="180.0" class="vec vec-vel " marker-end="url(#F-05-1-hilo-espira-vel)" />
+<text x="392.0" y="180.0" class="fig-etq-vel" text-anchor="start">i)</text>
+<line x1="260.0" y1="124.0" x2="340.0" y2="124.0" class="vec vec-vel " marker-end="url(#F-05-1-hilo-espira-vel)" />
+<text x="346.0" y="128.0" class="fig-etq-vel" text-anchor="start">ii)</text>
+<path d="M277.5,197.0 L278.7,195.1 L280.1,193.3 L281.6,191.6 L283.3,190.1 L285.1,188.7 L287.0,187.5 L289.0,186.4 L291.1,185.6 L293.3,184.9 L295.5,184.4 L297.7,184.1 L300.0,184.0 L302.3,184.1 L304.5,184.4 L306.7,184.9 L308.9,185.6 L311.0,186.4 L313.0,187.5 L314.9,188.7 L316.7,190.1 L318.4,191.6 L319.9,193.3 L321.3,195.1 L322.5,197.0" class="vec vec-I" marker-end="url(#F-05-1-hilo-espira-I)"/>
+<text x="300.0" y="218.0" class="fig-etq-I" text-anchor="middle">I ind (ii)</text>
+<text x="20.0" y="30.0" class="fig-nota" text-anchor="start">Campo del hilo: entra en el papel a su derecha y se debilita con la distancia (marcas más espaciadas).</text>
+<text x="20.0" y="375.0" class="fig-nota" text-anchor="start">i) Se mueve paralela al hilo: el flujo no cambia → no hay corriente inducida.</text>
+<text x="20.0" y="393.0" class="fig-nota" text-anchor="start">ii) Se aleja: el flujo entrante disminuye → corriente horaria (refuerza el ⊗ dentro).</text></svg>

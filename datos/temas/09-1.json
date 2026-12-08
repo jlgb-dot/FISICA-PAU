@@ -1,0 +1,507 @@
+{
+ "id": "09-1",
+ "tema": "09",
+ "bloque": "C",
+ "titulo": "La luz: refracción, ángulo límite y espectro",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato09opticafisica, págs. [74]-[105] (ondas electromagnéticas y espectro, reflexión, refracción, ángulo límite, fibra óptica, dispersión, interferencia, difracción y polarización)",
+ "duracion_min": 65,
+ "prerrequisitos": [
+  "07-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Ondas electromagnéticas: naturaleza y propiedades; espectro y aplicaciones del no visible",
+   "$n=c/v$ y cambio de medio (la frecuencia no cambia)",
+   "Leyes de la reflexión (nítida y difusa) y de la refracción; láminas y varios medios",
+   "**Ángulo límite (se deduce siempre)**, reflexión total y fibra óptica",
+   "Dispersión (prisma, arco iris); interferencia, difracción y polarización, cualitativos",
+   "Imagen virtual en ejemplos cotidianos (bastón «roto», pecera)"
+  ],
+  "no_se_exige": [
+   "Interferencia y difracción cuantitativas (experimento de Young)",
+   "Ángulo de Brewster y ley de Malus",
+   "Ecuaciones de Maxwell",
+   "Índice de refracción en función de la frecuencia con fórmulas"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "La luz es una **onda electromagnética**: al cambiar de medio mantiene su frecuencia, cambia de velocidad y por eso se desvía. Si intenta salir a un medio más rápido muy inclinada, no puede y **se refleja entera**."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Un carrito de la compra que pasa del asfalto a la arena en diagonal: la rueda que llega primero se frena y el carrito **gira**. La luz hace lo mismo al entrar en un medio donde va más despacio: se acerca a la normal. Al salir de la arena al asfalto, gira al revés."
+    }
+   ],
+   "donde_falla": "La luz no tiene ruedas ni rozamiento: lo que gira es el frente de onda, porque cada uno de sus puntos (principio de Huygens) llega al medio nuevo en un instante distinto. Y no pierde frecuencia al «frenarse».",
+   "figura": "F-09-1-snell"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Fenomenología y leyes de la reflexión y la refracción (reflexión nítida y difusa, ángulo límite y reflexión total), problemas que las apliquen, ondas electromagnéticas y espectro, dispersión con ejemplos conocidos e imagen virtual en situaciones cotidianas. El **ángulo límite se deduce siempre** (§4.2)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Qué es la luz.** Una **onda electromagnética**: campos $\\vec E$ y $\\vec B$ que oscilan en fase, perpendiculares entre sí y a la dirección de avance. Es **transversal**, la producen cargas aceleradas y **no necesita medio**. En el vacío todas viajan a $c=3\\cdot10^8$ m/s."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-oem"
+   },
+   {
+    "t": "p",
+    "texto": "Una onda electromagnética armónica se escribe y se lee **igual que las del tema 07** (la magnitud que oscila es el campo): $T=2\\pi/\\omega$, $\\lambda=2\\pi/k$ y $v=\\omega/k=c/n$."
+   },
+   {
+    "t": "formula",
+    "latex": "E(x,t)=E_0\\operatorname{sen}(\\omega t-kx)"
+   },
+   {
+    "t": "p",
+    "texto": "**2. Espectro electromagnético.** Todas son la misma cosa con distinta frecuencia:"
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-espectro"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Zona",
+     "Aplicación o efecto"
+    ],
+    "filas": [
+     [
+      "Radio y microondas",
+      "radio, TV, móvil, wifi, radar, horno"
+     ],
+     [
+      "Infrarrojo",
+      "mandos a distancia, cámaras térmicas, fibra óptica"
+     ],
+     [
+      "Ultravioleta",
+      "desinfección, vitamina D, quemaduras"
+     ],
+     [
+      "Rayos X",
+      "radiografías, escáner de equipajes"
+     ],
+     [
+      "Rayos gamma",
+      "radioterapia, esterilización; origen nuclear"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**3. Índice de refracción y cambio de medio.** La frecuencia la impone la fuente y **no cambia**:"
+   },
+   {
+    "t": "formula",
+    "latex": "n=\\frac cv\\ge1\\qquad v=\\lambda f\\qquad\\frac{v_1}{v_2}=\\frac{\\lambda_1}{\\lambda_2}=\\frac{n_2}{n_1}",
+    "simbolos": [
+     {
+      "s": "n",
+      "que": "índice de refracción",
+      "unidad": "sin unidades"
+     },
+     {
+      "s": "v",
+      "que": "velocidad en el medio",
+      "unidad": "m/s"
+     },
+     {
+      "s": "\\lambda",
+      "que": "longitud de onda en el medio",
+      "unidad": "m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**4. Reflexión y refracción.** Rayo incidente, normal, reflejado y refractado están en el mismo plano; los ángulos se miden **desde la normal**."
+   },
+   {
+    "t": "formula",
+    "latex": "\\theta_{reflejado}=\\theta_1\\qquad\\qquad n_1\\operatorname{sen}\\theta_1=n_2\\operatorname{sen}\\theta_2"
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-snell"
+   },
+   {
+    "t": "p",
+    "texto": "**Reflexión nítida** (especular): superficie lisa, rayos paralelos salen paralelos (espejo). **Difusa**: superficie rugosa, salen en todas direcciones; gracias a ella vemos los objetos que no emiten luz. Por el **principio de Huygens**, la refracción se debe a que el frente de onda cambia de velocidad por un lado antes que por el otro."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Ángulo límite y reflexión total** (deducción obligatoria). Si $n_1>n_2$, el rayo refractado se aleja de la normal y llega a salir rasante:"
+   },
+   {
+    "t": "formula",
+    "latex": "n_1\\operatorname{sen}\\theta_L=n_2\\operatorname{sen}90^\\circ\\ \\Rightarrow\\ \\operatorname{sen}\\theta_L=\\frac{n_2}{n_1}"
+   },
+   {
+    "t": "p",
+    "texto": "Condiciones de la **reflexión total**: (1) de mayor a menor índice, $n_1>n_2$; (2) $\\theta_1>\\theta_L$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-limite"
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-refraccion"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Fibra óptica.** Un núcleo de índice mayor que su revestimiento: la luz avanza a base de reflexiones totales, casi sin pérdidas. Se usa en comunicaciones y en endoscopios."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-fibra"
+   },
+   {
+    "t": "p",
+    "texto": "**7. Imagen virtual cotidiana.** Mirando dentro del agua, el cerebro prolonga los rayos en línea recta: los objetos parecen menos profundos (bastón «roto», pecera, piscina)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-baston"
+   },
+   {
+    "t": "p",
+    "texto": "**8. Dispersión.** El índice depende de la frecuencia: en un vidrio o en el agua, $n_{violeta}>n_{rojo}$. Un **prisma** separa los colores y las gotas de lluvia forman el **arco iris**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-prisma"
+   },
+   {
+    "t": "p",
+    "texto": "**9. Interferencia, difracción y polarización** (cualitativos). La luz **interfiere** (colores de una pompa de jabón) y **se difracta** (rendijas de micras, los colores de un CD): pruebas de que es una onda. La **polarización** (hacer que $\\vec E$ vibre en una sola dirección) solo es posible en ondas transversales: gafas polarizadas, pantallas LCD."
+   },
+   {
+    "t": "figura",
+    "ref": "F-09-1-polarizacion"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "El experimento de Young con cálculos, el ángulo de Brewster, la ley de Malus ni las ecuaciones de Maxwell."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Hacia dónde se desvía",
+    "texto": "**«Más índice, más pegado a la normal»**.",
+    "por_que_funciona": "$n\\operatorname{sen}\\theta$ se conserva: si $n$ sube, $\\operatorname{sen}\\theta$ baja."
+   },
+   {
+    "para": "Cambio de medio",
+    "texto": "**«La frecuencia no se muda»**; velocidad y longitud de onda bajan cuando $n$ sube."
+   },
+   {
+    "para": "Ángulo límite",
+    "texto": "**«El pequeño entre el grande»**: $\\operatorname{sen}\\theta_L=n_{menor}/n_{mayor}$."
+   },
+   {
+    "para": "Reflexión total",
+    "texto": "**«De denso a ligero y muy tumbado».**"
+   },
+   {
+    "para": "Dispersión",
+    "texto": "**«El violeta es el que más se tuerce».**"
+   },
+   {
+    "para": "Espectro (de menos a más frecuencia)",
+    "texto": "**«Ramón Mira IVan, Una Rata Gris»** → Radio, Microondas, Infrarrojo, Visible, Ultravioleta, Rayos X, Gamma."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Reflexión ↔ refracción",
+    "cabecera": [
+     "Rasgo",
+     "Reflexión",
+     "Refracción",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Medio del rayo saliente",
+      "el mismo",
+      "el otro",
+      "—"
+     ],
+     [
+      "Ángulo",
+      "igual al incidente",
+      "$n_1\\operatorname{sen}\\theta_1=n_2\\operatorname{sen}\\theta_2$",
+      "—"
+     ],
+     [
+      "$v$ y $\\lambda$",
+      "no cambian",
+      "cambian",
+      "—"
+     ],
+     [
+      "$f$",
+      "no cambia",
+      "no cambia",
+      "—"
+     ]
+    ],
+    "donde_falla": "Suelen ocurrir **a la vez**: en un cristal ves tu reflejo y también lo que hay detrás. Solo en la reflexión total desaparece el refractado."
+   },
+   {
+    "titulo": "Luz ↔ sonido",
+    "cabecera": [
+     "Rasgo",
+     "Luz",
+     "Sonido",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Tipo",
+      "electromagnética, transversal",
+      "mecánica, longitudinal",
+      "—"
+     ],
+     [
+      "Vacío",
+      "se propaga",
+      "no",
+      "—"
+     ],
+     [
+      "Al entrar en el agua",
+      "va más despacio",
+      "va más deprisa",
+      "Por eso se desvían en sentidos opuestos"
+     ],
+     [
+      "Polarización",
+      "sí",
+      "no (en fluidos)",
+      "—"
+     ],
+     [
+      "Difracción",
+      "con rendijas de micras",
+      "con puertas y esquinas",
+      "—"
+     ]
+    ],
+    "donde_falla": "«Más denso = más lento» no es una ley general: el sonido va más rápido en el agua que en el aire."
+   }
+  ],
+  "deducciones": [
+   "limite"
+  ],
+  "errores": [
+   {
+    "error": "Ángulos medidos desde la superficie.",
+    "coste": "el apartado",
+    "como_evitarlo": "Dibuja siempre la normal."
+   },
+   {
+    "error": "Usar el ángulo límite sin deducirlo.",
+    "coste": "0,25 o más",
+    "como_evitarlo": "Snell con 90°."
+   },
+   {
+    "error": "Buscar reflexión total al pasar a un índice mayor.",
+    "coste": "el apartado",
+    "como_evitarlo": "Solo de mayor a menor."
+   },
+   {
+    "error": "Cambiar la frecuencia con el medio.",
+    "coste": "el apartado",
+    "como_evitarlo": "Cambian $v$ y $\\lambda$."
+   },
+   {
+    "error": "Calculadora en radianes.",
+    "coste": "el resultado",
+    "como_evitarlo": "Aquí, grados (al revés que en MAS y ondas)."
+   },
+   {
+    "error": "Usar el espesor como camino en una lámina inclinada.",
+    "coste": "0,25",
+    "como_evitarlo": "$d=e/\\cos\\theta_2$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-09-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2025-TitB-C-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2018-SupSep-OB-P3-b",
+    "nivel": 2,
+    "nota": "Leer la ecuación de una onda electromagnética."
+   },
+   {
+    "ref": "2025-Sup1A-C-b2",
+    "nivel": 2,
+    "nota": "Fibra de cuarzo y ángulo límite."
+   },
+   {
+    "ref": "2025-TitA-C-b2",
+    "nivel": 2,
+    "nota": "Aire, aceite y agua."
+   },
+   {
+    "ref": "2025-Sup2A-C-b2",
+    "nivel": 3,
+    "nota": "Lámina de caras paralelas."
+   },
+   {
+    "ref": "P-09-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-09-1-01"
+   },
+   {
+    "ref": "2025-Sup1B-C-a"
+   },
+   {
+    "ref": "2025-Sup2B-C-a"
+   },
+   {
+    "ref": "Q-09-1-02"
+   }
+  ],
+  "porque": [
+   "W-09-01",
+   "W-09-02",
+   "W-09-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-09-1-01",
+    "enunciado": "Al pasar la luz del aire al vidrio, ¿qué magnitud no cambia?",
+    "opciones": [
+     "la velocidad",
+     "la longitud de onda",
+     "la frecuencia",
+     "la dirección, siempre"
+    ],
+    "correcta": 2,
+    "explicacion": "La impone la fuente."
+   },
+   {
+    "id": "T-09-1-02",
+    "enunciado": "Puede haber reflexión total al pasar…",
+    "opciones": [
+     "del aire al agua",
+     "del agua al aire",
+     "del aire al vidrio",
+     "del agua al vidrio (n = 1,5)"
+    ],
+    "correcta": 1,
+    "explicacion": "Solo de mayor a menor índice."
+   },
+   {
+    "id": "T-09-1-03",
+    "enunciado": "Si $n_1=2$ y $n_2=1$, el ángulo límite es…",
+    "opciones": [
+     "30°",
+     "60°",
+     "45°",
+     "no existe"
+    ],
+    "correcta": 0,
+    "explicacion": "$\\operatorname{sen}\\theta_L=1/2$."
+   },
+   {
+    "id": "T-09-1-04",
+    "enunciado": "En un medio de índice 1,5, la luz viaja a…",
+    "opciones": [
+     "4,5·10⁸ m/s",
+     "3·10⁸ m/s",
+     "2·10⁸ m/s",
+     "1,5·10⁸ m/s"
+    ],
+    "correcta": 2,
+    "explicacion": "$v=c/n$."
+   },
+   {
+    "id": "T-09-1-05",
+    "enunciado": "En un prisma, el color que más se desvía es el…",
+    "opciones": [
+     "rojo",
+     "amarillo",
+     "verde",
+     "violeta"
+    ],
+    "correcta": 3,
+    "explicacion": "Su índice es el mayor."
+   },
+   {
+    "id": "T-09-1-06",
+    "enunciado": "¿Cuál de estas radiaciones tiene mayor longitud de onda?",
+    "opciones": [
+     "rayos X",
+     "microondas",
+     "ultravioleta",
+     "visible"
+    ],
+    "correcta": 1,
+    "explicacion": "Menor frecuencia, mayor $\\lambda$."
+   },
+   {
+    "id": "T-09-1-07",
+    "enunciado": "La polarización demuestra que la luz es…",
+    "opciones": [
+     "longitudinal",
+     "transversal",
+     "mecánica",
+     "un chorro de partículas"
+    ],
+    "correcta": 1,
+    "explicacion": "Solo las ondas transversales se polarizan."
+   },
+   {
+    "id": "T-09-1-08",
+    "enunciado": "Un pez visto desde fuera del agua parece estar…",
+    "opciones": [
+     "más profundo",
+     "menos profundo",
+     "donde está",
+     "detrás de ti"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una imagen virtual levantada por la refracción."
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 370" role="img" aria-labelledby="F-05-1-lenz-t F-05-1-lenz-d" class="fig">
+<title id="F-05-1-lenz-t">Ley de Lenz: imán que se acerca a una espira</title><desc id="F-05-1-lenz-d">Un imán con el polo norte hacia una espira se acerca con velocidad v. Sus líneas de campo atraviesan la espira hacia la derecha y el flujo aumenta. La corriente inducida crea un campo inducido hacia la izquierda, en contra del aumento: la cara de la espira que mira al imán actúa como un polo norte y lo repele. Al alejar el imán, todo se invierte.</desc><defs><marker id="F-05-1-lenz-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-lenz-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-lenz-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-lenz-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-lenz-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-lenz-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<rect x="60" y="165" width="70" height="50" class="fig-iman-S"/>
+<rect x="130" y="165" width="70" height="50" class="fig-iman-N"/>
+<text x="95.0" y="197.0" class="fig-iman-texto" text-anchor="middle">S</text>
+<text x="165.0" y="197.0" class="fig-iman-texto" text-anchor="middle">N</text>
+<line x1="110.0" y1="245.0" x2="190.0" y2="245.0" class="vec vec-vel " marker-end="url(#F-05-1-lenz-vel)" />
+<g class="fig-etq-vel"><text x="195.0" y="252.0" class="fig-texto fig-etq-vel">v</text><path d="M195.0,237.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="150.0" y="275.0" class="fig-pequena" text-anchor="middle">el imán se acerca</text>
+<path d="M200,178.6 C260,159.6 320,148.2 440,144.4" class="fig-Blinea" marker-end="url(#F-05-1-lenz-B)"/>
+<path d="M200,190.0 C260,190.0 320,190.0 440,190.0" class="fig-Blinea" marker-end="url(#F-05-1-lenz-B)"/>
+<path d="M200,201.4 C260,220.4 320,231.8 440,235.6" class="fig-Blinea" marker-end="url(#F-05-1-lenz-B)"/>
+<g class="fig-etq-B"><text x="282.0" y="150.0" class="fig-texto fig-etq-B">B<tspan baseline-shift="sub" font-size="70%">imán</tspan></text><path d="M282.0,135.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<path d="M380,94 A36,96 0 0,0 380,286" class="fig-espira"/>
+<path d="M380,94 A36,96 0 0,1 380,286" class="fig-espira fig-discontinua" style="stroke-width:2"/>
+<path d="M363.6,291.5 L361.6,289.8 L359.7,287.9 L357.8,285.8 L356.0,283.5 L354.2,281.1 L352.5,278.5 L350.8,275.7 L349.1,272.7 L347.6,269.6 L346.1,266.4 L344.6,263.0 L343.2,259.4 L341.9,255.7 L340.7,251.9 L339.5,248.0 L338.4,244.0 L337.4,239.9 L336.5,235.6 L335.7,231.3 L334.9,226.9 L334.2,222.5 L333.6,218.0 L333.1,213.4 L332.7,208.8" class="vec vec-I" marker-end="url(#F-05-1-lenz-I)"/>
+<path d="M396.4,88.5 L398.4,90.2 L400.3,92.1 L402.2,94.2 L404.0,96.5 L405.8,98.9 L407.5,101.5 L409.2,104.3 L410.9,107.3 L412.4,110.4 L413.9,113.6 L415.4,117.0 L416.8,120.6 L418.1,124.3 L419.3,128.1 L420.5,132.0 L421.6,136.0 L422.6,140.1 L423.5,144.4 L424.3,148.7 L425.1,153.1 L425.8,157.5 L426.4,162.0 L426.9,166.6 L427.3,171.2" class="vec vec-I" marker-end="url(#F-05-1-lenz-I)"/>
+<text x="328.0" y="98.0" class="fig-pequena" text-anchor="end">cara N</text>
+<text x="422.0" y="108.0" class="fig-nota" text-anchor="start">detrás (discontinua)</text>
+<g class="fig-etq-I"><text x="300.0" y="230.0" class="fig-texto fig-etq-I">I<tspan baseline-shift="sub" font-size="70%">ind</tspan></text></g>
+<line x1="450.0" y1="252.0" x2="370.0" y2="252.0" class="vec vec-B fig-discontinua" marker-end="url(#F-05-1-lenz-B)" />
+<g class="fig-etq-B"><text x="456.0" y="262.0" class="fig-texto fig-etq-B">B<tspan baseline-shift="sub" font-size="70%">ind</tspan></text><path d="M456.0,247.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="270.0" y="340.0" class="fig-nota" text-anchor="middle">Φ hacia la derecha aumenta → B inducido hacia la izquierda → la cara de la espira</text>
+<text x="270.0" y="356.0" class="fig-nota" text-anchor="middle">que mira al imán se comporta como un polo N y lo repele (se opone al acercamiento)</text>
+<text x="380.0" y="32.0" class="fig-pequena" text-anchor="middle">espira (vista de canto)</text></svg>

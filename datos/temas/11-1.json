@@ -1,0 +1,379 @@
+{
+ "id": "11-1",
+ "tema": "11",
+ "bloque": "D",
+ "titulo": "Relatividad: masa y energía",
+ "estado": "extra",
+ "version": 1,
+ "fuente_fipato": "fipato11relatividadespecial, págs. [142]-[155]",
+ "duracion_min": 35,
+ "prerrequisitos": [
+  "13-2"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Equivalencia entre masa y energía, $E=\\Delta m\\,c^2$, y sus consecuencias en la energía nuclear"
+  ],
+  "no_se_exige": [
+   "Transformaciones de Galileo y de Lorentz, éter y Michelson-Morley",
+   "Postulados de la relatividad especial",
+   "Dilatación del tiempo y contracción de longitudes",
+   "Energía y cinética relativistas con el factor γ"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "La masa es una forma de energía, $E=mc^2$: cuando un sistema libera energía, **pierde masa**."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Masa y energía son como dos monedas con un cambio fijo y brutal: 1 kg = 90 000 billones de julios. Cambiar un poquito de la moneda «masa» da una montaña de la moneda «energía»."
+    }
+   ],
+   "donde_falla": "No siempre se puede ir a la ventanilla: para convertir masa hace falta un proceso físico que lo permita (fisión, fusión, aniquilación), y además deben conservarse la carga y el número de nucleones.",
+   "figura": "F-11-1-balanza"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Léelo así",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "De este tema **solo se exige la equivalencia masa-energía** (ya trabajada en la lección 13-2). El apartado 3 es lectura extra para entender por qué el bloque D se llama «relativista»."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Energía en reposo.** Una masa $m$ en reposo tiene una energía:"
+   },
+   {
+    "t": "formula",
+    "latex": "E_0=mc^2",
+    "simbolos": [
+     {
+      "s": "m",
+      "que": "masa",
+      "unidad": "kg"
+     },
+     {
+      "s": "c",
+      "que": "velocidad de la luz en el vacío, $3\\cdot10^8$",
+      "unidad": "m s⁻¹"
+     },
+     {
+      "s": "E_0",
+      "que": "energía en reposo",
+      "unidad": "J"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**2. Lo que sí se exige.** Si en un proceso la masa total disminuye en $\\Delta m$, se libera:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\Delta E=\\Delta m\\,c^2"
+   },
+   {
+    "t": "figura",
+    "ref": "F-11-1-balanza"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Proceso",
+     "Fracción de masa convertida",
+     "¿Se nota?"
+    ],
+    "filas": [
+     [
+      "Combustión",
+      "$\\sim10^{-10}$",
+      "no"
+     ],
+     [
+      "Fisión",
+      "$\\sim10^{-3}$",
+      "sí"
+     ],
+     [
+      "Fusión",
+      "$\\sim4\\cdot10^{-3}$",
+      "sí"
+     ],
+     [
+      "Aniquilación",
+      "1 (toda)",
+      "sí"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "La **aniquilación** de una partícula con su antipartícula convierte toda su masa en fotones; el proceso inverso, la creación de pares, convierte energía en masa."
+   },
+   {
+    "t": "figura",
+    "ref": "F-11-1-aniquilacion"
+   },
+   {
+    "t": "p",
+    "texto": "En unidades atómicas, con los datos de los exámenes ($1\\ u=1{,}66\\cdot10^{-27}$ kg): $1\\ u\\cdot c^2\\approx934$ MeV."
+   },
+   {
+    "t": "p",
+    "texto": "**3. El resto del tema, en una página (no se exige).**"
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "De dónde sale la relatividad especial",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La física de Newton suma velocidades sin límite, pero el electromagnetismo predice que la luz va a $c$. El experimento de Michelson y Morley no encontró el «éter» respecto al que se medía. Einstein (1905) partió de dos postulados:"
+     },
+     {
+      "t": "lista",
+      "items": [
+       "Las leyes de la física son las mismas en todos los sistemas inerciales.",
+       "La velocidad de la luz en el vacío es la misma para todos los observadores."
+      ],
+      "ordenada": true
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Tiempo y longitudes",
+    "bloques": [
+     {
+      "t": "formula",
+      "latex": "\\gamma=\\frac{1}{\\sqrt{1-v^2/c^2}}\\qquad \\Delta t=\\gamma\\,\\Delta t_0\\qquad L=\\frac{L_0}{\\gamma}"
+     },
+     {
+      "t": "p",
+      "texto": "$\\Delta t_0$ y $L_0$ son las medidas **propias** (en el sistema en reposo respecto a lo medido). Una nave de 45 m a $0{,}6c$ mide, vista desde fuera, 36 m ($\\gamma=1,25$). Un viaje de 20 años luz a $0{,}8c$ dura 25 años en la Tierra y 15 para quien viaja."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Energía relativista",
+    "bloques": [
+     {
+      "t": "formula",
+      "latex": "E=\\gamma mc^2=mc^2+E_c\\qquad E_c=(\\gamma-1)\\,mc^2"
+     },
+     {
+      "t": "p",
+      "texto": "Para $v\\ll c$ se recupera $E_c\\approx\\tfrac12mv^2$. Muchos libros hablan de «masa relativista» $\\gamma m$: hoy se prefiere decir que la masa es invariante y lo que crece es la energía."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Nada del apartado 3: ni postulados, ni γ, ni dilatación o contracción."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "E = mc²",
+    "texto": "**«c dos veces, y la masa en kilos».**"
+   },
+   {
+    "para": "Signo",
+    "texto": "**«Si sale energía, falta masa».**"
+   },
+   {
+    "para": "Pares",
+    "texto": "**«Pareja: dos masas»** ($2mc^2$)."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Química ↔ nuclear ↔ aniquilación",
+    "cabecera": [
+     "Rasgo",
+     "Química",
+     "Nuclear",
+     "Aniquilación"
+    ],
+    "filas": [
+     [
+      "Cambia",
+      "electrones y enlaces",
+      "núcleos",
+      "las propias partículas"
+     ],
+     [
+      "Energía típica",
+      "eV",
+      "MeV",
+      "toda la masa"
+     ],
+     [
+      "Δm medible",
+      "no",
+      "sí",
+      "sí"
+     ]
+    ],
+    "donde_falla": "La ecuación $\\Delta E=\\Delta m\\,c^2$ es la misma en las tres: solo cambia el tamaño de $\\Delta m$."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Poner la masa en gramos o en u dentro de $mc^2$.",
+    "coste": "el resultado",
+    "como_evitarlo": "A kg antes de multiplicar."
+   },
+   {
+    "error": "Decir que se conserva la masa en una reacción nuclear.",
+    "coste": "el apartado",
+    "como_evitarlo": "Se conserva el número de nucleones, no la masa."
+   },
+   {
+    "error": "«Se crea energía de la nada».",
+    "coste": "0,25",
+    "como_evitarlo": "Se transforma la energía en reposo."
+   },
+   {
+    "error": "Usar $\\tfrac12mv^2$ cerca de $c$.",
+    "coste": "el resultado",
+    "como_evitarlo": "Solo si $v\\ll c$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-11-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-11-1-02",
+    "nivel": 2,
+    "nota": "Aniquilación."
+   },
+   {
+    "ref": "2026-ExtTit-D-b1",
+    "nivel": 2,
+    "nota": "El enunciado real de equivalencia masa-energía (también en 13-2)."
+   },
+   {
+    "ref": "P-11-1-03",
+    "nivel": 3,
+    "nota": "Creación de pares."
+   },
+   {
+    "ref": "P-11-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-11-1-01"
+   },
+   {
+    "ref": "Q-11-1-02"
+   },
+   {
+    "ref": "Q-11-1-03"
+   }
+  ],
+  "porque": [
+   "W-11-01",
+   "W-11-02",
+   "W-11-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-11-1-01",
+    "enunciado": "La energía en reposo de 1 kg de materia es del orden de…",
+    "opciones": [
+     "$10^8$ J",
+     "$10^{17}$ J",
+     "$10^{3}$ J",
+     "$10^{34}$ J"
+    ],
+    "correcta": 1,
+    "explicacion": "$1\\cdot9\\cdot10^{16}$ J."
+   },
+   {
+    "id": "T-11-1-02",
+    "enunciado": "En una reacción que libera energía, la masa total…",
+    "opciones": [
+     "aumenta",
+     "disminuye",
+     "se conserva exactamente",
+     "se duplica"
+    ],
+    "correcta": 1,
+    "explicacion": "$Q=\\Delta m\\,c^2$."
+   },
+   {
+    "id": "T-11-1-03",
+    "enunciado": "En una combustión, la variación de masa…",
+    "opciones": [
+     "no existe",
+     "existe, pero es indetectable",
+     "es de un 10 %",
+     "es positiva"
+    ],
+    "correcta": 1,
+    "explicacion": "Del orden de $10^{-10}$."
+   },
+   {
+    "id": "T-11-1-04",
+    "enunciado": "La aniquilación e⁻-e⁺ en reposo produce…",
+    "opciones": [
+     "un fotón",
+     "dos fotones en sentidos opuestos",
+     "un neutrón",
+     "nada"
+    ],
+    "correcta": 1,
+    "explicacion": "Momento lineal nulo."
+   },
+   {
+    "id": "T-11-1-05",
+    "enunciado": "La energía mínima para crear un par e⁻-e⁺ es…",
+    "opciones": [
+     "$m_ec^2$",
+     "$2m_ec^2$",
+     "$m_ec$",
+     "$\\tfrac12m_ec^2$"
+    ],
+    "correcta": 1,
+    "explicacion": "Dos masas."
+   },
+   {
+    "id": "T-11-1-06",
+    "enunciado": "De la relatividad, en esta PAU se exige…",
+    "opciones": [
+     "la dilatación del tiempo",
+     "los postulados",
+     "la equivalencia masa-energía",
+     "las transformaciones de Lorentz"
+    ],
+    "correcta": 2,
+    "explicacion": "Solo $E=\\Delta m\\,c^2$."
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 466" role="img" aria-labelledby="F-03-1-2021-ExtSup-t F-03-1-2021-ExtSup-d" class="fig">
+<title id="F-03-1-2021-ExtSup-t">Esquema del problema 2021-ExtSup-B1-b</title><desc id="F-03-1-2021-ExtSup-d">Dos cargas positivas iguales en el eje X, en menos 2 y 2 metros. En el punto P (0, 3) cada campo se aleja de su carga; las componentes horizontales se cancelan y la suma apunta hacia arriba. Cada flecha fina es el campo de una carga (sale de las positivas y apunta hacia las negativas); la gruesa es la suma.</desc><defs><marker id="F-03-1-2021-ExtSup-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-2021-ExtSup-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-2021-ExtSup-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-2021-ExtSup-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-2021-ExtSup-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-2021-ExtSup-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-03-1-2021-ExtSup-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-03-1-2021-ExtSup-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-03-1-2021-ExtSup-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="0.0" y1="6" x2="0.0" y2="460" class="fig-rejilla"/>
+<line x1="90.0" y1="6" x2="90.0" y2="460" class="fig-rejilla"/>
+<line x1="180.0" y1="6" x2="180.0" y2="460" class="fig-rejilla"/>
+<line x1="270.0" y1="6" x2="270.0" y2="460" class="fig-rejilla"/>
+<line x1="360.0" y1="6" x2="360.0" y2="460" class="fig-rejilla"/>
+<line x1="450.0" y1="6" x2="450.0" y2="460" class="fig-rejilla"/>
+<line x1="540.0" y1="6" x2="540.0" y2="460" class="fig-rejilla"/>
+<line x1="6" y1="420.0" x2="534" y2="420.0" class="fig-rejilla"/>
+<line x1="6" y1="330.0" x2="534" y2="330.0" class="fig-rejilla"/>
+<line x1="6" y1="240.0" x2="534" y2="240.0" class="fig-rejilla"/>
+<line x1="6" y1="150.0" x2="534" y2="150.0" class="fig-rejilla"/>
+<line x1="6" y1="60.0" x2="534" y2="60.0" class="fig-rejilla"/>
+<line x1="8" y1="420.0" x2="530" y2="420.0" class="fig-eje" marker-end="url(#F-03-1-2021-ExtSup-cota)"/>
+<line x1="270.0" y1="458" x2="270.0" y2="10" class="fig-eje" marker-end="url(#F-03-1-2021-ExtSup-cota)"/>
+<text x="528.0" y="412.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x (m)</text>
+<text x="278.0" y="20.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y (m)</text>
+<line x1="270.0" y1="150.0" x2="300.7" y2="104.0" class="vec vec-campo " marker-end="url(#F-03-1-2021-ExtSup-campo)" />
+<g class="fig-etq-campo"><text x="308.7" y="104.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">1</tspan></text><path d="M308.7,89.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="270.0" y1="150.0" x2="239.3" y2="104.0" class="vec vec-campo " marker-end="url(#F-03-1-2021-ExtSup-campo)" />
+<g class="fig-etq-campo"><text x="215.3" y="104.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">2</tspan></text><path d="M215.3,89.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="270.0" y1="150.0" x2="270.0" y2="58.0" class="vec vec-campo vec-resultante" marker-end="url(#F-03-1-2021-ExtSup-campo)" />
+<g class="fig-etq-campo"><text x="278.0" y="60.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">T</tspan></text><path d="M278.0,45.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="90.0" cy="420.0" r="13" class="fig-carga fig-carga-pos"/><text x="90.0" y="426.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="90.0" y="452.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">q₁ (−2, 0)</text>
+<circle cx="450.0" cy="420.0" r="13" class="fig-carga fig-carga-pos"/><text x="450.0" y="426.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="450.0" y="452.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">q₂ (2, 0)</text>
+<circle cx="270.0" cy="150.0" r="4" class="fig-punto"/><text x="260.0" y="168.0" class="fig-texto fig-halo" text-anchor="end">P (0, 3)</text></svg>

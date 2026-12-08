@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" role="img" aria-labelledby="F-09-1-2021-OrdSup-C1-t F-09-1-2021-OrdSup-C1-d" class="fig">
+<title id="F-09-1-2021-OrdSup-C1-t">Reflexión y refracción del rayo</title><desc id="F-09-1-2021-OrdSup-C1-d">Un rayo llega desde el medio 1 a la superficie de separación con un ángulo de 25 grados respecto a la normal. Parte se refleja con el mismo ángulo y parte se refracta hacia el medio 2 formando 33,5 grados: se aleja de la normal porque el índice disminuye.</desc><defs><marker id="F-09-1-2021-OrdSup-C1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-2021-OrdSup-C1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-2021-OrdSup-C1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-2021-OrdSup-C1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-2021-OrdSup-C1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-2021-OrdSup-C1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-2021-OrdSup-C1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-2021-OrdSup-C1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-2021-OrdSup-C1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="20" y="20" width="520" height="160" class="fig-medio-2" style="opacity:0.08"/>
+<line x1="20" y1="180" x2="540" y2="180" class="fig-eje"/>
+<line x1="270.0" y1="22.0" x2="270.0" y2="325.0" class="fig-cota fig-discontinua"/>
+<text x="28.0" y="38.0" class="fig-texto fig-halo" text-anchor="start">medio 1, n₁ = 1,7</text>
+<text x="28.0" y="322.0" class="fig-texto fig-halo" text-anchor="start">medio 2, n₂ = 1,3</text>
+<text x="276.0" y="32.0" class="fig-nota fig-halo" text-anchor="start">normal</text>
+<line x1="208.7" y1="48.6" x2="270.0" y2="180.0" class="fig-rayo"/>
+<path d="M242.4,120.9 L235.1,115.7 L243.2,111.9 z" class="punta-rayo"/>
+<path d="M250.6,138.3 A46,46 0 0,1 270.0,134.0" class="fig-cota"/>
+<text x="249.7" y="124.3" class="fig-texto fig-pequena fig-halo" text-anchor="middle">25°</text>
+<line x1="270.0" y1="180.0" x2="331.3" y2="48.6" class="fig-rayo"/>
+<path d="M303.7,107.7 L304.5,116.7 L296.3,112.9 z" class="punta-rayo"/>
+<path d="M270.0,144.0 A36,36 0 0,1 285.2,147.4" class="fig-cota"/>
+<text x="288.0" y="134.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">25°</text>
+<line x1="270.0" y1="180.0" x2="350.1" y2="300.8" class="fig-rayo"/>
+<path d="M314.1,246.5 L306.0,242.5 L313.5,237.5 z" class="punta-rayo"/>
+<path d="M294.3,216.7 A44,44 0 0,1 270.0,224.0" class="fig-cota"/>
+<text x="296.8" y="243.1" class="fig-texto fig-pequena fig-halo" text-anchor="start">33,5°</text>
+<line x1="159.1" y1="86.6" x2="270.0" y2="180.0" class="fig-rayo-virtual"/>
+<line x1="270.0" y1="180.0" x2="470.0" y2="180.0" class="fig-rayo-virtual"/>
+<path d="M202.7,123.3 A88,88 0 0,1 270.0,92.0" class="fig-cota"/>
+<text x="204.7" y="104.1" class="fig-texto fig-pequena fig-halo" text-anchor="end">θ<tspan dy="4" font-size="75%">L</tspan><tspan dy="-4">&#8203;</tspan> = 49,9°</text>
+<text x="475.0" y="198.0" class="fig-nota fig-halo" text-anchor="end">rasante (90°)</text>
+<text x="280.0" y="354.0" class="fig-nota fig-halo" text-anchor="middle">Ángulos medidos desde la normal. Reflejado: mismo ángulo que el incidente.</text></svg>

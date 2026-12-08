@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 246" role="img" aria-labelledby="F-13-2-2021-OrdTit-D1-t F-13-2-2021-OrdTit-D1-d" class="fig">
+<title id="F-13-2-2021-OrdTit-D1-t">Del polonio-218 al polonio-214</title><desc id="F-13-2-2021-OrdTit-D1-d">La emisión alfa baja cuatro el número másico y dos el atómico; las dos betas recuperan las dos unidades de número atómico. Se vuelve a polonio, cuatro unidades más ligero.</desc><defs><marker id="F-13-2-2021-OrdTit-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-2021-OrdTit-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-2021-OrdTit-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-2021-OrdTit-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-2021-OrdTit-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-2021-OrdTit-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-2021-OrdTit-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-2021-OrdTit-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-2021-OrdTit-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="24.0" class="fig-texto fig-halo" text-anchor="start">A</text>
+<line x1="54.0" y1="54.0" x2="54.0" y2="190.0" class="fig-eje" />
+<line x1="54.0" y1="190.0" x2="540.0" y2="190.0" class="fig-eje" />
+<text x="540.0" y="228.0" class="fig-texto fig-halo" text-anchor="end">Z</text>
+<text x="46.0" y="85.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">218</text>
+<text x="46.0" y="155.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">214</text>
+<line x1="160.0" y1="186.0" x2="160.0" y2="194.0" class="fig-eje" />
+<text x="160.0" y="210.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">82</text>
+<line x1="300.0" y1="186.0" x2="300.0" y2="194.0" class="fig-eje" />
+<text x="300.0" y="210.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">83</text>
+<line x1="440.0" y1="186.0" x2="440.0" y2="194.0" class="fig-eje" />
+<text x="440.0" y="210.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">84</text>
+<line x1="412.8" y1="85.3" x2="189.1" y2="144.2" class="vec vec-fuerza " marker-end="url(#F-13-2-2021-OrdTit-D1-fuerza)" />
+<text x="308.0" y="111.0" class="fig-texto fig-etq-fuerza fig-halo" text-anchor="start">α</text>
+<line x1="188.0" y1="150.0" x2="270.0" y2="150.0" class="vec vec-campo " marker-end="url(#F-13-2-2021-OrdTit-D1-campo)" />
+<text x="230.0" y="143.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<line x1="328.0" y1="150.0" x2="410.0" y2="150.0" class="vec vec-campo " marker-end="url(#F-13-2-2021-OrdTit-D1-campo)" />
+<text x="370.0" y="143.0" class="fig-texto fig-etq-campo fig-halo" text-anchor="middle">β⁻</text>
+<rect x="415.0" y="65.0" width="50.0" height="30.0" rx="6" class="fig-celda-activa"/>
+<text x="440.0" y="85.0" class="fig-texto fig-halo" text-anchor="middle">Po</text>
+<rect x="135.0" y="135.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="160.0" y="155.0" class="fig-texto fig-halo" text-anchor="middle">Pb</text>
+<rect x="275.0" y="135.0" width="50.0" height="30.0" rx="6" class="fig-bloque"/>
+<text x="300.0" y="155.0" class="fig-texto fig-halo" text-anchor="middle">Bi</text>
+<rect x="415.0" y="135.0" width="50.0" height="30.0" rx="6" class="fig-celda-activa"/>
+<text x="440.0" y="155.0" class="fig-texto fig-halo" text-anchor="middle">Po</text>
+<text x="300.0" y="238.0" class="fig-nota fig-halo" text-anchor="middle">Una α y dos β⁻: mismo elemento, 4 nucleones menos.</text></svg>

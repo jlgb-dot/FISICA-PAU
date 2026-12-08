@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 404" role="img" aria-labelledby="F-03-1-2024-TitA-t F-03-1-2024-TitA-d" class="fig">
+<title id="F-03-1-2024-TitA-t">Esquema del problema 2024-TitA-B2-b</title><desc id="F-03-1-2024-TitA-d">Dos cargas negativas iguales en A (0, 8) y B (6, 0). La tercera, también negativa, está en P (3, 4), justo en el punto medio del segmento AB. Las dos repulsiones sobre ella tienen el mismo módulo y sentidos opuestos: la fuerza total es nula.</desc><defs><marker id="F-03-1-2024-TitA-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-2024-TitA-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-2024-TitA-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-2024-TitA-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-2024-TitA-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-2024-TitA-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-03-1-2024-TitA-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-03-1-2024-TitA-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-03-1-2024-TitA-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="33.8" y1="6" x2="33.8" y2="398" class="fig-rejilla"/>
+<line x1="101.2" y1="6" x2="101.2" y2="398" class="fig-rejilla"/>
+<line x1="168.8" y1="6" x2="168.8" y2="398" class="fig-rejilla"/>
+<line x1="236.2" y1="6" x2="236.2" y2="398" class="fig-rejilla"/>
+<line x1="303.8" y1="6" x2="303.8" y2="398" class="fig-rejilla"/>
+<line x1="371.2" y1="6" x2="371.2" y2="398" class="fig-rejilla"/>
+<line x1="438.8" y1="6" x2="438.8" y2="398" class="fig-rejilla"/>
+<line x1="506.2" y1="6" x2="506.2" y2="398" class="fig-rejilla"/>
+<line x1="6" y1="394.5" x2="534" y2="394.5" class="fig-rejilla"/>
+<line x1="6" y1="327.0" x2="534" y2="327.0" class="fig-rejilla"/>
+<line x1="6" y1="259.5" x2="534" y2="259.5" class="fig-rejilla"/>
+<line x1="6" y1="192.0" x2="534" y2="192.0" class="fig-rejilla"/>
+<line x1="6" y1="124.5" x2="534" y2="124.5" class="fig-rejilla"/>
+<line x1="6" y1="57.0" x2="534" y2="57.0" class="fig-rejilla"/>
+<line x1="8" y1="327.0" x2="530" y2="327.0" class="fig-eje" marker-end="url(#F-03-1-2024-TitA-cota)"/>
+<line x1="168.8" y1="396" x2="168.8" y2="10" class="fig-eje" marker-end="url(#F-03-1-2024-TitA-cota)"/>
+<text x="528.0" y="319.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x (m)</text>
+<text x="176.8" y="20.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y (m)</text>
+<line x1="270.0" y1="192.0" x2="325.2" y2="265.6" class="vec vec-fuerza " marker-end="url(#F-03-1-2024-TitA-fuerza)" />
+<g class="fig-etq-fuerza"><text x="331.2" y="277.6" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">1</tspan></text><path d="M331.2,262.6 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="270.0" y1="192.0" x2="214.8" y2="118.4" class="vec vec-fuerza " marker-end="url(#F-03-1-2024-TitA-fuerza)" />
+<g class="fig-etq-fuerza"><text x="188.8" y="116.4" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">2</tspan></text><path d="M188.8,101.4 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="168.8" cy="57.0" r="13" class="fig-carga fig-carga-neg"/><text x="168.8" y="63.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="186.8" y="57.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">A (0, 8)</text>
+<circle cx="371.2" cy="327.0" r="13" class="fig-carga fig-carga-neg"/><text x="371.2" y="333.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="371.2" y="359.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">B (6, 0)</text>
+<circle cx="270.0" cy="192.0" r="13" class="fig-carga fig-carga-neg"/><text x="270.0" y="198.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="288.0" y="186.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">P (3, 4)</text></svg>

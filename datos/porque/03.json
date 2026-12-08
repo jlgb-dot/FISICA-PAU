@@ -1,0 +1,114 @@
+[
+ {
+  "id": "W-03-01",
+  "tema": "03",
+  "leccion": "03-1",
+  "pregunta": "¿Por qué un globo frotado en el pelo hace que se te ponga de punta?",
+  "etiquetas": [
+   "electrización",
+   "fenómeno cotidiano",
+   "Coulomb",
+   "repulsión"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Al frotar, el globo le «roba» electrones a tu pelo. El globo queda con carga negativa y cada pelo con carga positiva. Los pelos, todos con la misma carga, se empujan entre sí y se separan; y el globo, de carga contraria, los atrae hacia arriba."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El rozamiento transfiere electrones entre materiales distintos: la carga total se conserva, solo se reparte. Cargas del mismo signo se repelen y de signo contrario se atraen (ley de Coulomb). La fuerza entre pelos es pequeña, pero los pelos pesan muy poco, así que basta para separarlos."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "El globo también atrae trocitos de papel **neutros**: su campo separa ligeramente las cargas del papel (polarización) y la parte de signo contrario queda más cerca, donde el campo es más intenso. La atracción gana a la repulsión porque la fuerza disminuye con la distancia."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-03-1-01"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-03-02",
+  "tema": "03",
+  "leccion": "03-1",
+  "pregunta": "¿Por qué notamos la gravedad todo el rato y casi nunca la fuerza eléctrica, si es muchísimo más fuerte?",
+  "etiquetas": [
+   "Coulomb",
+   "gravitación",
+   "comparación",
+   "neutralidad"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La materia tiene cargas positivas y negativas en igual número, muy bien mezcladas. Los empujones y los tirones se compensan y desde fuera no se nota nada. La gravedad, en cambio, siempre atrae: se va sumando y, con un planeta entero, se nota mucho."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Entre un protón y un electrón, la fuerza eléctrica es unas $2{,}3\\cdot10^{39}$ veces la gravitatoria (las dos van como $1/r^2$, así que el cociente no depende de la distancia). Pero los cuerpos son casi exactamente neutros: la fuerza eléctrica neta se cancela y queda la gravedad, que solo tiene un signo."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La fuerza eléctrica sí la notas siempre, aunque no la reconozcas: es la que hace que no atravieses el suelo (la normal), el rozamiento, la tensión de una cuerda o la química. A escala de átomos y moléculas manda el electromagnetismo; a escala de planetas, la gravedad."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-03-1-01"
+  ],
+  "figura": null,
+  "verificacion": "verif/porque_03.py"
+ },
+ {
+  "id": "W-03-03",
+  "tema": "03",
+  "leccion": "03-1",
+  "pregunta": "¿Por qué el campo eléctrico apunta hacia donde baja el potencial?",
+  "etiquetas": [
+   "potencial",
+   "campo",
+   "relación campo-potencial",
+   "energía"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Piensa en el potencial como la altura de un terreno y en una carga positiva como una pelota. La pelota rueda siempre cuesta abajo. El campo eléctrico es la flecha que señala «cuesta abajo»: hacia donde el potencial es más bajo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El campo es la fuerza por unidad de carga positiva y el trabajo del campo es $W=-q\\,\\Delta V$. Si una carga positiva avanza en el sentido del campo, el campo hace trabajo positivo, así que $\\Delta V<0$: el potencial baja. En una dimensión, $E=-dV/dx$; el signo menos dice exactamente eso."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Por eso las líneas de campo son perpendiculares a las equipotenciales (moverse por una equipotencial no cuesta trabajo) y están más juntas donde el potencial cambia más deprisa. Las cargas negativas van al revés: «ruedan cuesta arriba» en potencial, aunque su energía potencial $qV$ también baje."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-TitA-B-b2",
+   "P-03-1-03"
+  ],
+  "figura": "F-03-1-lineas",
+  "verificacion": null
+ }
+]

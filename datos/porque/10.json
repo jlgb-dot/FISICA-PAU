@@ -1,0 +1,125 @@
+[
+ {
+  "id": "W-10-01",
+  "tema": "10",
+  "leccion": "10-1",
+  "pregunta": "¿Por qué el espejo parece cambiar la izquierda por la derecha, pero no la cabeza por los pies?",
+  "etiquetas": [
+   "espejo plano",
+   "imagen virtual",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "El espejo no cambia la izquierda por la derecha: cambia **delante por detrás**. Tu mano derecha se ve en el mismo lado, la cabeza arriba y los pies abajo, pero la imagen te mira de frente. Como para mirarte así tendrías que darte la vuelta, piensas que «se ha cambiado de mano»."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Cada punto se refleja en la perpendicular al espejo y a la misma distancia detrás: $s'=-s$ e $y'=y$. Solo se invierte la coordenada perpendicular al espejo. La imagen es **virtual**: los rayos que llegan al ojo parecen salir de un punto de detrás del espejo, adonde no llega la luz."
+    },
+    {
+     "t": "figura",
+     "ref": "F-10-1-plano"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Una inversión en un solo eje convierte un objeto en su versión especular (una mano derecha en una izquierda), y eso no se puede conseguir con ningún giro. Por eso la palabra AMBULANCIA se escribe al revés en el capó: vista en el retrovisor se lee bien."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-10-1-plano",
+  "verificacion": null
+ },
+ {
+  "id": "W-10-02",
+  "tema": "10",
+  "leccion": "10-1",
+  "pregunta": "¿Por qué algunos retrovisores avisan de que «los objetos están más cerca de lo que parecen»?",
+  "etiquetas": [
+   "espejo convexo",
+   "aumento",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Esos espejos son abombados hacia fuera. Así caben muchas más cosas en el espejo, pero todo se ve más pequeño. Y como el cerebro piensa que lo pequeño está lejos, el coche de atrás parece más lejano de lo que está."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Son espejos **convexos**: imagen virtual, derecha y menor. Con $f=+1$ m y un coche a 10 m, $s'=0{,}91$ m y $A_L=0{,}0909$: el coche se ve unas 11 veces más pequeño. A cambio, el campo de visión es mucho mayor que con un espejo plano."
+    },
+    {
+     "t": "figura",
+     "ref": "F-10-1-convexo"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Estimamos la distancia por el tamaño aparente (el ángulo que ocupa el objeto). Un espejo plano conserva ese ángulo como si el coche estuviera a su distancia real; el convexo lo reduce, y el cerebro lo traduce en más distancia. En España el retrovisor interior es plano y los exteriores suelen ser convexos o asféricos."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-Sup1A-C-b1",
+   "2026-OrdInc-C-b1",
+   "2025-TitB-C-a"
+  ],
+  "figura": "F-10-1-convexo",
+  "verificacion": "verif/porque_10.py"
+ },
+ {
+  "id": "W-10-03",
+  "tema": "10",
+  "leccion": "10-1",
+  "pregunta": "¿Por qué una lupa puede quemar un papel al sol y también agrandar las letras?",
+  "etiquetas": [
+   "lente convergente",
+   "imagen real",
+   "imagen virtual",
+   "lupa",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La lupa junta los rayos de luz en un punto. Si los rayos vienen del Sol, toda la luz se concentra en un puntito muy caliente. Si acercas la lupa a un libro, los rayos de cada letra salen abiertos hacia tu ojo y tu ojo «ve» una letra más grande detrás de la lupa."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Es la misma lente en dos casos distintos. El Sol está muy lejos ($s\\to-\\infty$): la imagen es **real** y se forma en el foco $F'$; ahí se concentra la energía. Con $f'=10$ cm, la imagen del Sol mide aproximadamente 0,93 mm. Con el objeto entre $F$ y la lente, la imagen es **virtual**, derecha y mayor."
+    },
+    {
+     "t": "figura",
+     "ref": "F-10-1-lupa"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "El tamaño de la imagen del Sol es $f'\\cdot\\theta$, con $\\theta\\approx\\dfrac{1{,}39\\cdot10^9\\ \\text{m}}{1{,}496\\cdot10^{11}\\ \\text{m}}$ el diámetro angular del Sol (medio grado). Toda la potencia que entra por la lupa se concentra en ese círculo, y la intensidad crece en el cociente de áreas: con una lupa de 5 cm de diámetro, unas 2900 veces."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-TitA-C-a",
+   "P-10-1-01"
+  ],
+  "figura": "F-10-1-lupa",
+  "verificacion": "verif/porque_10.py"
+ }
+]

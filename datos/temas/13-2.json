@@ -1,0 +1,543 @@
+{
+ "id": "13-2",
+ "tema": "13",
+ "bloque": "D",
+ "titulo": "Energía nuclear: enlace, fisión, fusión e interacciones",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato13fiscanuclear, págs. [179]-[183] y [197]-[208] (energía de enlace, reacciones nucleares, fisión, fusión e interacciones)",
+ "duracion_min": 70,
+ "prerrequisitos": [
+  "13-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Equivalencia masa-energía y defecto de masa; energía de enlace y por nucleón",
+   "Curva de estabilidad (cualitativa) y justificación de fusión y fisión",
+   "Ajuste de reacciones (nucleones, carga y masa-energía) y balances de energía",
+   "Ventajas, desventajas y aplicaciones: electricidad, armas",
+   "Las cuatro interacciones fundamentales y dónde intervienen"
+  ],
+  "no_se_exige": [
+   "Modelos nucleares",
+   "Física de partículas con detalle (modelo estándar, bosones)",
+   "Cálculo de la masa crítica o de reactores",
+   "Energía cinética de cada producto de una reacción"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "En el núcleo, **masa y energía son intercambiables**: cuando los productos de una reacción pesan menos que los reactivos, la masa que falta sale en forma de energía, $E=\\Delta m\\,c^2$."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Piensa en un pozo: sacar un nucleón del núcleo es como sacar un cubo de un pozo. Cuanto más hondo (mayor energía de enlace por nucleón), más cuesta y más **estable** es el núcleo. Una reacción que deja a los nucleones en un pozo más hondo libera la diferencia."
+    }
+   ],
+   "donde_falla": "La gravedad actúa a cualquier distancia; la fuerza nuclear solo a distancias de unos $10^{-15}$ m. El «pozo» nuclear tiene paredes casi verticales.",
+   "figura": "F-13-2-curva"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Energía de enlace y defecto de masa, curva de estabilidad, fisión y fusión (con sus leyes de conservación, ajuste y balances), aplicaciones con ventajas y desventajas, y las cuatro interacciones."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Equivalencia masa-energía.** Un sistema con menos energía tiene menos masa:"
+   },
+   {
+    "t": "formula",
+    "latex": "E=\\Delta m\\,c^2",
+    "simbolos": [
+     {
+      "s": "\\Delta m",
+      "que": "variación de masa",
+      "unidad": "kg"
+     },
+     {
+      "s": "c",
+      "que": "velocidad de la luz en el vacío",
+      "unidad": "m/s"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "En el mundo nuclear se mide la masa en **unidades de masa atómica** (1/12 de un átomo de carbono-12) y la energía en MeV:"
+   },
+   {
+    "t": "formula",
+    "latex": "1\\ u=1{,}66\\cdot10^{-27}\\ \\text{kg}\\qquad 1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text J"
+   },
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "931,5 o 933,75",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Muchos libros dicen $1\\,u\\,c^2=931{,}5$ MeV. Con las constantes redondeadas de examen sale 933,75 MeV. **Usa siempre los datos del enunciado** y calcula con ellos."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**2. Defecto de masa y energía de enlace.** Un núcleo pesa menos que sus nucleones sueltos:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\Delta m=Zm_p+(A-Z)m_n-m_{núcleo}\\qquad E_b=\\Delta m\\,c^2"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-2-defecto"
+   },
+   {
+    "t": "p",
+    "texto": "$E_b$ es la energía necesaria para **separar todos los nucleones** (y la que se libera al formarlo). Para comparar núcleos se usa la **energía de enlace por nucleón**, $E_b/A$."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Curva de estabilidad.**"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-2-curva"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Reacciones nucleares.** Se conservan: el **número de nucleones**, la **carga** y la **masa-energía** (la masa sola, no). La energía liberada es:"
+   },
+   {
+    "t": "formula",
+    "latex": "Q=\\Big(\\sum m_{reactivos}-\\sum m_{productos}\\Big)c^2"
+   },
+   {
+    "t": "p",
+    "texto": "$Q>0$: libera energía (exoenergética). $Q<0$: hay que aportarla."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Fisión.** Un núcleo pesado, al absorber un neutrón, se rompe en dos medianos y emite 2 o 3 neutrones, que pueden romper otros: **reacción en cadena**."
+   },
+   {
+    "t": "formula",
+    "latex": "^1_0n+{}^{235}_{92}\\text U\\to{}^{141}_{56}\\text{Ba}+{}^{92}_{36}\\text{Kr}+3\\,{}^1_0n"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-2-fision"
+   },
+   {
+    "t": "p",
+    "texto": "En una **central** la cadena se controla: el **moderador** frena los neutrones (así fisionan mejor) y las **barras de control** absorben los sobrantes. El calor produce vapor que mueve una turbina. En una **bomba** la cadena crece sin control; para ello hace falta superar la **masa crítica**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-2-central"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Fusión.** Dos núcleos ligeros se unen en uno más pesado:"
+   },
+   {
+    "t": "formula",
+    "latex": "^2_1\\text H+{}^3_1\\text H\\to{}^4_2\\text{He}+{}^1_0n\\quad(17{,}6\\ \\text{MeV})"
+   },
+   {
+    "t": "figura",
+    "ref": "F-13-2-fusion"
+   },
+   {
+    "t": "p",
+    "texto": "Es la fuente de energía de las estrellas y de las bombas de hidrógeno. En la Tierra requiere temperaturas de unos $10^8$ K y confinar el plasma."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Rasgo",
+     "Fisión",
+     "Fusión"
+    ],
+    "filas": [
+     [
+      "Combustible",
+      "uranio, plutonio (escaso)",
+      "deuterio (agua) y tritio (se fabrica con litio)"
+     ],
+     [
+      "Energía por nucleón",
+      "≈ 0,9 MeV",
+      "≈ 3,5 MeV"
+     ],
+     [
+      "Ventajas",
+      "tecnología probada, sin CO₂",
+      "abundante, sin reacción en cadena, residuos de vida corta"
+     ],
+     [
+      "Desventajas",
+      "residuos de vida larga, riesgo de accidente, armas",
+      "aún no es rentable; materiales activados por neutrones"
+     ]
+    ],
+    "titulo": "Ventajas, desventajas y limitaciones"
+   },
+   {
+    "t": "p",
+    "texto": "**7. Las cuatro interacciones fundamentales.**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Interacción",
+     "Intensidad relativa",
+     "Alcance",
+     "Actúa sobre",
+     "Procesos"
+    ],
+    "filas": [
+     [
+      "Nuclear fuerte",
+      "1",
+      "$\\sim10^{-15}$ m",
+      "quarks (protones y neutrones)",
+      "estabilidad nuclear, fisión, fusión"
+     ],
+     [
+      "Electromagnética",
+      "$\\sim10^{-2}$",
+      "infinito",
+      "cargas",
+      "átomos, química, luz, emisión γ"
+     ],
+     [
+      "Nuclear débil",
+      "$\\sim10^{-5}$",
+      "$\\sim10^{-18}$ m",
+      "quarks y leptones",
+      "desintegración β, primer paso de la fusión solar"
+     ],
+     [
+      "Gravitatoria",
+      "$\\sim10^{-39}$",
+      "infinito",
+      "masas y energías",
+      "órbitas, estrellas, galaxias"
+     ]
+    ],
+    "titulo": "Órdenes de magnitud aproximados: dependen de la distancia y de las partículas que se comparen"
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Partículas",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Protones y neutrones están formados por **quarks**; electrones y neutrinos son **leptones**, que no sienten la interacción fuerte. El modelo estándar no se exige."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Modelos nucleares, física de partículas con detalle ni cálculos de reactores."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Defecto de masa",
+    "texto": "**«El todo pesa menos que las piezas».**",
+    "por_que_funciona": "Al unirse han soltado energía."
+   },
+   {
+    "para": "Energía de reacción",
+    "texto": "**«Antes menos después»** con masas; con energías de enlace, al revés."
+   },
+   {
+    "para": "Curva de estabilidad",
+    "texto": "**«El hierro es la cima»**: todo lo que se acerca a él libera energía."
+   },
+   {
+    "para": "Fusión y fisión",
+    "texto": "**«Los pequeños se juntan, los gordos se parten».**"
+   },
+   {
+    "para": "Intensidad de las interacciones",
+    "texto": "**«Fu-E-D-G»**: Fuerte, Electromagnética, Débil, Gravitatoria, de más a menos."
+   },
+   {
+    "para": "Reacciones",
+    "texto": "**«Arriba suman y abajo suman»**: la misma suma de $A$ y de $Z$ a los dos lados."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Fisión ↔ fusión",
+    "cabecera": [
+     "Rasgo",
+     "Fisión",
+     "Fusión",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Qué ocurre",
+      "un pesado se rompe",
+      "dos ligeros se unen",
+      "—"
+     ],
+     [
+      "Cómo empieza",
+      "un neutrón (sin repulsión)",
+      "choque a $10^8$ K",
+      "El neutrón no tiene carga: la fisión no necesita temperatura"
+     ],
+     [
+      "$E_b/A$",
+      "aumenta",
+      "aumenta",
+      "—"
+     ],
+     [
+      "Reacción en cadena",
+      "sí, por neutrones",
+      "no del mismo modo",
+      "En una estrella se mantiene por el calor"
+     ]
+    ],
+    "donde_falla": "Las dos liberan energía **solo** si los productos quedan más ligados: fusionar uranio o fisionar helio costaría energía."
+   },
+   {
+    "titulo": "Enlace nuclear ↔ enlace químico",
+    "cabecera": [
+     "Rasgo",
+     "Nuclear",
+     "Químico"
+    ],
+    "filas": [
+     [
+      "Interacción",
+      "fuerte",
+      "electromagnética"
+     ],
+     [
+      "Energía típica",
+      "MeV",
+      "eV"
+     ],
+     [
+      "Cambia el elemento",
+      "sí",
+      "no"
+     ],
+     [
+      "Defecto de masa",
+      "casi un 1 %",
+      "inapreciable"
+     ]
+    ],
+    "donde_falla": "La idea de «energía de enlace» es la misma, pero los órdenes de magnitud difieren en un millón."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Redondear las masas antes de restar.",
+    "coste": "el resultado",
+    "como_evitarlo": "Seis decimales hasta tener Δm."
+   },
+   {
+    "error": "Multiplicar Δm en u por c².",
+    "coste": "el resultado",
+    "como_evitarlo": "Primero a kg."
+   },
+   {
+    "error": "Comparar estabilidades con la energía total.",
+    "coste": "el apartado",
+    "como_evitarlo": "Por nucleón."
+   },
+   {
+    "error": "No indicar las leyes de conservación.",
+    "coste": "0,25",
+    "como_evitarlo": "Escríbelas con palabras."
+   },
+   {
+    "error": "Olvidar neutrones en el balance de masa.",
+    "coste": "el apartado",
+    "como_evitarlo": "Cuenta los de ambos lados."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-13-2-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2025-TitB-D-b1",
+    "nivel": 2,
+    "nota": "Energía de enlace y estabilidad."
+   },
+   {
+    "ref": "2026-ExtTit-D-b1",
+    "nivel": 2,
+    "nota": "La bomba de hidrógeno: fusión."
+   },
+   {
+    "ref": "2025-TitA-D-b1",
+    "nivel": 2,
+    "nota": "Boro y neutrones."
+   },
+   {
+    "ref": "2024-TitA-D1-b",
+    "nivel": 2,
+    "nota": "Fisión del uranio."
+   },
+   {
+    "ref": "P-13-2-03",
+    "nivel": 3
+   },
+   {
+    "ref": "P-13-2-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2024-ResB-D1-a"
+   },
+   {
+    "ref": "2026-ExtTit-D-a1"
+   },
+   {
+    "ref": "2025-Sup1A-D-a"
+   },
+   {
+    "ref": "2021-OrdSup-D2-a"
+   },
+   {
+    "ref": "Q-13-2-01"
+   }
+  ],
+  "porque": [
+   "W-13-04",
+   "W-13-05",
+   "W-13-06"
+  ],
+  "minitest": [
+   {
+    "id": "T-13-2-01",
+    "enunciado": "El núcleo más estable de estos es el…",
+    "opciones": [
+     "hidrógeno-2",
+     "hierro-56",
+     "uranio-238",
+     "helio-3"
+    ],
+    "correcta": 1,
+    "explicacion": "Está junto al máximo de $E_b/A$."
+   },
+   {
+    "id": "T-13-2-02",
+    "enunciado": "En una reacción nuclear NO se conserva necesariamente…",
+    "opciones": [
+     "la carga",
+     "el número de nucleones",
+     "la masa",
+     "la masa-energía"
+    ],
+    "correcta": 2,
+    "explicacion": "Parte de la masa se convierte en energía."
+   },
+   {
+    "id": "T-13-2-03",
+    "enunciado": "La masa de un núcleo es…",
+    "opciones": [
+     "mayor que la de sus nucleones",
+     "igual",
+     "menor",
+     "depende de la temperatura"
+    ],
+    "correcta": 2,
+    "explicacion": "La diferencia es el defecto de masa."
+   },
+   {
+    "id": "T-13-2-04",
+    "enunciado": "La fusión libera energía porque los productos…",
+    "opciones": [
+     "tienen menor $E_b/A$",
+     "tienen mayor $E_b/A$",
+     "pesan más",
+     "tienen más carga"
+    ],
+    "correcta": 1,
+    "explicacion": "Quedan más ligados."
+   },
+   {
+    "id": "T-13-2-05",
+    "enunciado": "Las barras de control de un reactor sirven para…",
+    "opciones": [
+     "frenar protones",
+     "absorber neutrones",
+     "producir uranio",
+     "enfriar el vapor"
+    ],
+    "correcta": 1,
+    "explicacion": "Así se limita la reacción en cadena."
+   },
+   {
+    "id": "T-13-2-06",
+    "enunciado": "La desintegración β se debe a la interacción…",
+    "opciones": [
+     "gravitatoria",
+     "nuclear fuerte",
+     "nuclear débil",
+     "electromagnética"
+    ],
+    "correcta": 2,
+    "explicacion": "Transforma neutrones en protones."
+   },
+   {
+    "id": "T-13-2-07",
+    "enunciado": "¿Qué interacción es de muy corto alcance y la más intensa?",
+    "opciones": [
+     "fuerte",
+     "débil",
+     "electromagnética",
+     "gravitatoria"
+    ],
+    "correcta": 0,
+    "explicacion": "Alcance del tamaño del núcleo."
+   },
+   {
+    "id": "T-13-2-08",
+    "enunciado": "Completa: $^{14}_7$N + $^4_2$He → $^{17}_8$O + …",
+    "opciones": [
+     "un neutrón",
+     "un protón",
+     "dos protones",
+     "un electrón"
+    ],
+    "correcta": 1,
+    "explicacion": "$A$: $18-17=1$; $Z$: $9-8=1$."
+   }
+  ]
+ }
+}

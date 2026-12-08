@@ -1,0 +1,517 @@
+{
+ "id": "10-1",
+ "tema": "10",
+ "bloque": "C",
+ "titulo": "Óptica geométrica: lentes y espejos",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato10opticageometrica, págs. [106]-[143] (criterio DIN, espejos planos y esféricos, lentes delgadas, potencia; instrumentos y defectos visuales como cultura)",
+ "duracion_min": 70,
+ "prerrequisitos": [],
+ "alcance": {
+  "se_exige": [
+   "Criterio de signos (DIN) escrito en **todo** ejercicio",
+   "Trazado de rayos explicado (qué rayos y por qué) en espejos planos y esféricos y en lentes delgadas",
+   "Características de la imagen: real o virtual, derecha o invertida, mayor o menor, aumento lateral",
+   "Ecuación de las lentes delgadas y de los espejos esféricos; aumento lateral; potencia de una lente",
+   "Cálculo de la posición y el tamaño del objeto o de la imagen"
+  ],
+  "no_se_exige": [
+   "Distancia focal a partir de los radios y del índice (ecuación del fabricante de lentes)",
+   "Sistemas de dos lentes",
+   "Instrumentos ópticos y defectos de la visión (cultura)",
+   "Dioptrio esférico (fuera de las lentes delgadas)"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Una lente o un espejo **desvían los rayos** que salen de cada punto del objeto; donde se cortan los rayos hay una imagen **real**, y donde solo se cortan sus prolongaciones, una imagen **virtual**. Dos rayos bien elegidos y un criterio de signos bastan para predecirla."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Piensa en el ojo como un detective que **no sabe** que ha habido un espejo o una lente: ve llegar unos rayos y los prolonga hacia atrás en línea recta. El punto del que parecen venir es donde «ve» el objeto. Si de verdad salen de ahí (se cortaron allí), la imagen es real; si solo lo parece, es virtual."
+    },
+    {
+     "t": "figura",
+     "ref": "F-10-1-plano"
+    }
+   ],
+   "donde_falla": "El ojo no prolonga rayos de forma consciente; el cerebro interpreta direcciones. Además, una imagen real también se puede ver sin pantalla si el ojo está detrás de ella, donde los rayos ya se separan de nuevo.",
+   "figura": "F-10-1-plano"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "En **todo** ejercicio de óptica geométrica hay que **escribir el criterio de signos** y **explicar cómo se hace el trazado de rayos** (§4.2): no basta con el dibujo. Se pide la construcción gráfica, las características de la imagen (real o virtual, tamaño, derecha o invertida, aumento lateral) y el cálculo analítico de posiciones y tamaños. La focal **no** se calcula a partir de radios e índices."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Conceptos.** La óptica geométrica trata la luz como **rayos** rectos (vale si los obstáculos son mucho mayores que la longitud de onda). Los rayos son **independientes** (se cruzan sin afectarse) y **reversibles** (si la luz va de A a B, también puede ir de B a A)."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Criterio de signos DIN** (escríbelo siempre al principio):"
+   },
+   {
+    "t": "lista",
+    "items": [
+     "La luz va de **izquierda a derecha**.",
+     "El origen está en el centro óptico O (lente) o en el vértice (espejo).",
+     "Distancias a la **derecha** de O positivas; a la izquierda, negativas. Un objeto real está a la izquierda: $s<0$.",
+     "Alturas **hacia arriba** positivas: una imagen invertida tiene $y'<0$.",
+     "Focal: $f'>0$ en lentes convergentes y $f'<0$ en divergentes. En espejos, $f=R/2$: $f<0$ en cóncavos (foco delante) y $f>0$ en convexos (foco detrás)."
+    ],
+    "ordenada": false
+   },
+   {
+    "t": "figura",
+    "ref": "F-10-1-signos"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Espejo plano.** La imagen es **virtual, derecha, igual** y simétrica: $s'=-s$, $y'=y$."
+   },
+   {
+    "t": "p",
+    "texto": "**4. Espejos esféricos.** Cóncavo (la cara reflectante «hacia dentro», como una cuchara) o convexo (abombado hacia fuera). Elementos: vértice O, centro de curvatura C, foco F en el punto medio ($f=R/2$)."
+   },
+   {
+    "t": "formula",
+    "latex": "\\begin{gathered}\\frac1{s'}+\\frac1s=\\frac1f=\\frac2R\\\\[4pt] A_L=\\frac{y'}{y}=-\\frac{s'}{s}\\end{gathered}",
+    "simbolos": [
+     {
+      "s": "s,\\ s'",
+      "que": "posiciones del objeto y de la imagen",
+      "unidad": "m o cm"
+     },
+     {
+      "s": "f,\\ R",
+      "que": "distancia focal y radio",
+      "unidad": "m o cm"
+     },
+     {
+      "s": "A_L",
+      "que": "aumento lateral",
+      "unidad": "—"
+     }
+    ],
+    "lectura": "Ecuación de los espejos: uno entre s prima más uno entre s igual a uno entre f. En un espejo, la imagen es real si queda delante (s prima negativa)."
+   },
+   {
+    "t": "p",
+    "texto": "**Rayos en un espejo:** el paralelo al eje se refleja pasando por F (o como si viniera de F, en el convexo); el que pasa por C vuelve por sí mismo; el que pasa por F sale paralelo; el que llega al vértice se refleja simétrico."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Lentes delgadas.** Convergentes (más gruesas en el centro; se dibujan con puntas hacia fuera) y divergentes (más delgadas en el centro; puntas hacia dentro). Foco objeto F y foco imagen F′, simétricos: $f=-f'$."
+   },
+   {
+    "t": "formula",
+    "latex": "\\begin{gathered}\\frac1{s'}-\\frac1s=\\frac1{f'}\\\\[4pt] A_L=\\frac{y'}{y}=\\frac{s'}{s}\\qquad P=\\frac1{f'}\\end{gathered}",
+    "simbolos": [
+     {
+      "s": "f'",
+      "que": "distancia focal imagen",
+      "unidad": "m o cm"
+     },
+     {
+      "s": "P",
+      "que": "potencia, con $f'$ en metros",
+      "unidad": "D (dioptrías) = m⁻¹"
+     }
+    ],
+    "lectura": "Ecuación de las lentes: uno entre s prima menos uno entre s igual a uno entre f prima. En una lente, la imagen es real si queda detrás (s prima positiva)."
+   },
+   {
+    "t": "p",
+    "texto": "**Rayos en una lente:** el paralelo al eje se refracta pasando por F′ (o como si viniera de F′, en la divergente); el que pasa por O no se desvía; el que pasa por F (o va hacia F) sale paralelo. **Basta con dos.**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Objeto (lente convergente / espejo cóncavo)",
+     "Imagen",
+     "Ejemplo"
+    ],
+    "filas": [
+     [
+      "Más allá de 2F (de C)",
+      "real, invertida, menor, entre F′ y 2F′",
+      "cámara de fotos, ojo"
+     ],
+     [
+      "En 2F (en C)",
+      "real, invertida, igual",
+      "—"
+     ],
+     [
+      "Entre F y 2F (entre C y F)",
+      "real, invertida, mayor",
+      "proyector"
+     ],
+     [
+      "En F",
+      "no hay imagen (rayos paralelos)",
+      "faro, linterna"
+     ],
+     [
+      "Entre F y la lente (el espejo)",
+      "virtual, derecha, mayor",
+      "lupa, espejo de maquillaje"
+     ]
+    ],
+    "titulo": "Casos de la lente convergente y del espejo cóncavo"
+   },
+   {
+    "t": "p",
+    "texto": "**Lente divergente y espejo convexo:** con un objeto real, la imagen es **siempre virtual, derecha y menor**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-10-1-banco"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Cómo se resuelve siempre:** (1) criterio DIN escrito; (2) datos con su signo; (3) trazado con dos rayos explicados; (4) ecuación y aumento; (5) características, **comprobando que el cálculo y el dibujo coinciden**."
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La ecuación del fabricante de lentes (focal a partir de radios e índice), los sistemas de dos lentes y el dioptrio esférico. Instrumentos (lupa, microscopio, telescopio, cámara) y defectos de la visión, solo como cultura."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "El ojo y las gafas",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "El ojo es una lente convergente que forma una imagen real e invertida en la retina. El **miope** ve mal de lejos (la imagen se forma antes de la retina) y se corrige con lentes **divergentes** ($P<0$); el **hipermétrope**, con **convergentes** ($P>0$)."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Rayos principales",
+    "texto": "**«Paralelo-foco, centro-recto, foco-paralelo».**",
+    "por_que_funciona": "Son los tres rayos cuya trayectoria se conoce sin calcular nada; con dos ya tienes la imagen."
+   },
+   {
+    "para": "Real o virtual",
+    "texto": "**«Real donde llega la luz»**: a la derecha de la lente ($s'>0$), a la izquierda del espejo ($s'<0$).",
+    "por_que_funciona": "La luz atraviesa la lente y sigue; en el espejo rebota y vuelve."
+   },
+   {
+    "para": "Ecuaciones",
+    "texto": "**«La lente resta, el espejo suma»**: $\\frac1{s'}-\\frac1s$ frente a $\\frac1{s'}+\\frac1s$. Y el aumento: **«lente directo, espejo con menos»**."
+   },
+   {
+    "para": "Divergente y convexo",
+    "texto": "**«Los que abren los rayos, siempre VDM»**: virtual, derecha y menor."
+   },
+   {
+    "para": "Potencia",
+    "texto": "**«Dioptrías con metros»**: $P=1/f'$ con $f'$ en m. 20 cm → 5 D."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Lentes ↔ espejos",
+    "cabecera": [
+     "Rasgo",
+     "Lente delgada",
+     "Espejo esférico",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Ecuación",
+      "$\\frac1{s'}-\\frac1s=\\frac1{f'}$",
+      "$\\frac1{s'}+\\frac1s=\\frac1f$",
+      "El signo cambia porque en el espejo la luz vuelve"
+     ],
+     [
+      "Aumento",
+      "$A_L=s'/s$",
+      "$A_L=-s'/s$",
+      "—"
+     ],
+     [
+      "Imagen real",
+      "detrás ($s'>0$)",
+      "delante ($s'<0$)",
+      "—"
+     ],
+     [
+      "Las que concentran",
+      "convergente ($f'>0$)",
+      "cóncavo ($f<0$)",
+      "El signo de la focal es opuesto"
+     ],
+     [
+      "Las que abren",
+      "divergente ($f'<0$)",
+      "convexo ($f>0$)",
+      "—"
+     ],
+     [
+      "Focos",
+      "dos (F y F′), simétricos",
+      "uno (F), en el punto medio de OC",
+      "—"
+     ]
+    ],
+    "donde_falla": "Convergente y cóncavo se comportan igual (mismos seis casos), pero sus focales tienen signos opuestos con el criterio DIN. Por eso conviene pensar en «concentra / abre» y no en el signo."
+   },
+   {
+    "titulo": "Imagen real ↔ imagen virtual",
+    "cabecera": [
+     "Rasgo",
+     "Real",
+     "Virtual",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Qué se corta",
+      "los rayos",
+      "sus prolongaciones",
+      "—"
+     ],
+     [
+      "Pantalla",
+      "se recoge",
+      "no se recoge",
+      "—"
+     ],
+     [
+      "En el dibujo",
+      "trazo continuo",
+      "trazo discontinuo",
+      "—"
+     ],
+     [
+      "Orientación (un elemento)",
+      "invertida",
+      "derecha",
+      "Con dos lentes esto ya no se cumple"
+     ]
+    ],
+    "donde_falla": "La regla «real = invertida» solo vale para un único espejo o lente con un objeto real."
+   }
+  ],
+  "deducciones": [
+   "optica"
+  ],
+  "errores": [
+   {
+    "error": "No escribir el criterio de signos.",
+    "coste": "puntos del planteamiento",
+    "como_evitarlo": "Primera línea de cada ejercicio: «Criterio DIN: luz de izquierda a derecha, origen en O, + a la derecha y arriba»."
+   },
+   {
+    "error": "Dibujar el trazado sin explicarlo.",
+    "coste": "puntos del trazado",
+    "como_evitarlo": "Una frase por rayo: «el paralelo se refracta por F′…»."
+   },
+   {
+    "error": "Poner $s$ positiva para un objeto real.",
+    "coste": "el resultado",
+    "como_evitarlo": "Objeto a la izquierda → $s<0$."
+   },
+   {
+    "error": "Usar la ecuación de las lentes en un espejo.",
+    "coste": "el resultado",
+    "como_evitarlo": "«La lente resta, el espejo suma»."
+   },
+   {
+    "error": "Signo de la focal de un espejo convexo.",
+    "coste": "el resultado",
+    "como_evitarlo": "Foco detrás → $f>0$; comprueba que la imagen sale virtual y menor."
+   },
+   {
+    "error": "Potencia con $f'$ en cm.",
+    "coste": "−0,1 y factor 100",
+    "como_evitarlo": "Pasa $f'$ a metros."
+   },
+   {
+    "error": "No comprobar que dibujo y cálculo coinciden.",
+    "coste": "la justificación",
+    "como_evitarlo": "Real/virtual, derecha/invertida y tamaño deben salir igual por los dos caminos."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-10-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2025-Sup2B-C-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "P-10-1-02",
+    "nivel": 2,
+    "nota": "Es el problema del **modelo oficial 26-27**, con sus criterios de corrección."
+   },
+   {
+    "ref": "2025-Sup1A-C-b1",
+    "nivel": 2,
+    "nota": "Espejo convexo."
+   },
+   {
+    "ref": "2025-Sup2A-C-b1",
+    "nivel": 3,
+    "nota": "Espejo cóncavo: el signo de s′ se razona."
+   },
+   {
+    "ref": "2025-Sup1B-C-b1",
+    "nivel": 3
+   },
+   {
+    "ref": "2026-OrdInc-C-b1",
+    "nivel": 3,
+    "nota": "Espejo convexo a partir del aumento."
+   },
+   {
+    "ref": "2026-OrdTit-C-b1",
+    "nivel": 3,
+    "nota": "Proyección en una pantalla."
+   },
+   {
+    "ref": "P-10-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-OrdInc-C-a1"
+   },
+   {
+    "ref": "2025-TitB-C-a"
+   },
+   {
+    "ref": "2025-TitA-C-a"
+   }
+  ],
+  "porque": [
+   "W-10-01",
+   "W-10-02",
+   "W-10-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-10-1-01",
+    "enunciado": "Con el criterio DIN, un objeto real situado 20 cm delante de una lente tiene…",
+    "opciones": [
+     "$s=+20$ cm",
+     "$s=-20$ cm",
+     "$s'=-20$ cm",
+     "depende de la lente"
+    ],
+    "correcta": 1,
+    "explicacion": "La luz va de izquierda a derecha y el objeto está a la izquierda de O: $s<0$."
+   },
+   {
+    "id": "T-10-1-02",
+    "enunciado": "Una lente divergente con un objeto real da una imagen…",
+    "opciones": [
+     "real e invertida",
+     "virtual, derecha y mayor",
+     "virtual, derecha y menor",
+     "depende de la posición"
+    ],
+    "correcta": 2,
+    "explicacion": "Siempre virtual, derecha y menor, como el espejo convexo."
+   },
+   {
+    "id": "T-10-1-03",
+    "enunciado": "En una lente, la imagen es real si…",
+    "opciones": [
+     "$s'>0$",
+     "$s'<0$",
+     "$A_L>0$",
+     "$|A_L|>1$"
+    ],
+    "correcta": 0,
+    "explicacion": "Real donde llega la luz: a la derecha de la lente."
+   },
+   {
+    "id": "T-10-1-04",
+    "enunciado": "En un espejo, la imagen es real si…",
+    "opciones": [
+     "$s'>0$",
+     "$s'<0$",
+     "$A_L>1$",
+     "nunca"
+    ],
+    "correcta": 1,
+    "explicacion": "En el espejo la luz vuelve hacia la izquierda: las imágenes reales están delante, $s'<0$."
+   },
+   {
+    "id": "T-10-1-05",
+    "enunciado": "Una lente de focal $f'=+25$ cm tiene una potencia de…",
+    "opciones": [
+     "+25 D",
+     "+0,25 D",
+     "+4 D",
+     "−4 D"
+    ],
+    "correcta": 2,
+    "explicacion": "$P=1/0{,}25\\ \\text{m}=4$ D."
+   },
+   {
+    "id": "T-10-1-06",
+    "enunciado": "Para usar una lente convergente como lupa, el objeto debe estar…",
+    "opciones": [
+     "más allá de 2F",
+     "en 2F",
+     "en F",
+     "entre F y la lente"
+    ],
+    "correcta": 3,
+    "explicacion": "Solo así la imagen es virtual, derecha y mayor."
+   },
+   {
+    "id": "T-10-1-07",
+    "enunciado": "La imagen de un espejo plano es…",
+    "opciones": [
+     "real e igual",
+     "virtual, derecha e igual",
+     "virtual e invertida",
+     "real y menor"
+    ],
+    "correcta": 1,
+    "explicacion": "$s'=-s$ e $y'=y$: detrás del espejo, adonde no llega la luz."
+   },
+   {
+    "id": "T-10-1-08",
+    "enunciado": "El rayo que pasa por el centro óptico de una lente delgada…",
+    "opciones": [
+     "sale paralelo al eje",
+     "pasa por F′",
+     "no se desvía",
+     "vuelve hacia atrás"
+    ],
+    "correcta": 2,
+    "explicacion": "En el centro las caras son casi paralelas: atraviesa sin desviarse."
+   }
+  ]
+ }
+}

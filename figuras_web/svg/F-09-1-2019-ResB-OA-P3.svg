@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 348" role="img" aria-labelledby="F-09-1-2019-ResB-OA-P3-t F-09-1-2019-ResB-OA-P3-d" class="fig">
+<title id="F-09-1-2019-ResB-OA-P3-t">Rayo dentro del prisma</title><desc id="F-09-1-2019-ResB-OA-P3-d">Prisma de vidrio de sección triangular ABC con ángulo recto en B. El rayo entra perpendicular a la cara AB sin desviarse, avanza paralelo a BC y llega a la cara AC con un ángulo de incidencia igual a 90 grados menos alfa, el ángulo del vértice C. En el caso límite saldría rasante por AC; para un alfa menor se refleja totalmente.</desc><defs><marker id="F-09-1-2019-ResB-OA-P3-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-2019-ResB-OA-P3-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-2019-ResB-OA-P3-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-2019-ResB-OA-P3-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-2019-ResB-OA-P3-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-2019-ResB-OA-P3-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-2019-ResB-OA-P3-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-2019-ResB-OA-P3-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-2019-ResB-OA-P3-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<polygon points="110.0,50.0 110,280 315.7,280" class="fig-medio-2" style="opacity:.14"/>
+<polygon points="110.0,50.0 110,280 315.7,280" fill="none" class="fig-eje"/>
+<text x="102.0" y="46.0" class="fig-texto fig-halo" text-anchor="end">A</text>
+<text x="102.0" y="298.0" class="fig-texto fig-halo" text-anchor="end">B</text>
+<text x="323.7" y="298.0" class="fig-texto fig-halo" text-anchor="start">C</text>
+<path d="M110,266 h14 v14" class="fig-cota" fill="none"/>
+<line x1="20.0" y1="183.4" x2="110.0" y2="183.4" class="fig-rayo"/>
+<path d="M69.5,183.4 L61.7,187.9 L61.7,178.9 z" class="punta-rayo"/>
+<line x1="110.0" y1="183.4" x2="229.3" y2="183.4" class="fig-rayo"/>
+<path d="M175.6,183.4 L167.8,187.9 L167.8,178.9 z" class="punta-rayo"/>
+<line x1="177.1" y1="230.1" x2="281.5" y2="136.7" class="fig-cota fig-discontinua"/>
+<line x1="229.3" y1="183.4" x2="217.1" y2="292.7" class="fig-rayo"/>
+<path d="M222.6,243.5 L219.0,235.3 L227.9,236.3 z" class="punta-rayo"/>
+<line x1="234.5" y1="178.7" x2="301.2" y2="253.3" class="fig-rayo-virtual"/>
+<path d="M269.7,280.0 A46,46 0 0,1 285.1,245.7" class="fig-cota"/>
+<text x="259.1" y="259.7" class="fig-texto fig-pequena fig-halo" text-anchor="end">α</text>
+<text x="24.0" y="173.4" class="fig-texto fig-pequena fig-halo" text-anchor="start">aire</text>
+<text x="124.0" y="258.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">vidrio, n = 1,5</text>
+<text x="284.3" y="220.1" class="fig-nota fig-halo" text-anchor="start">rasante (límite)</text>
+<text x="280.0" y="320.0" class="fig-nota fig-halo" text-anchor="middle">En la cara AC el ángulo de incidencia es 90° − α. Caso límite: α = 48,2°.</text>
+<text x="280.0" y="338.0" class="fig-nota fig-halo" text-anchor="middle">Ángulo recto en B: se supone (la figura original no está disponible).</text></svg>

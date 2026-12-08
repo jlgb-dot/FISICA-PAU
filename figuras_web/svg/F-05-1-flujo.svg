@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" role="img" aria-labelledby="F-05-1-flujo-t F-05-1-flujo-d" class="fig">
+<title id="F-05-1-flujo-t">Flujo magnético a través de una espira plana</title><desc id="F-05-1-flujo-d">Espira plana vista en perspectiva, con su vector superficie S perpendicular al plano. Las líneas del campo magnético B la atraviesan formando un ángulo alfa con la normal. El flujo es B por S por coseno de alfa: máximo si B es perpendicular a la espira y nulo si B es paralelo a su plano.</desc><defs><marker id="F-05-1-flujo-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-flujo-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-flujo-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-flujo-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-flujo-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-flujo-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<ellipse cx="250" cy="220" rx="130" ry="46" class="fig-espira-relleno"/>
+<ellipse cx="250" cy="220" rx="130" ry="46" class="fig-espira"/>
+<line x1="38.0" y1="342.9" x2="192.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="80.0" y1="342.9" x2="234.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="122.0" y1="342.9" x2="276.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="164.0" y1="342.9" x2="318.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="1"/>
+<line x1="206.0" y1="342.9" x2="360.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="248.0" y1="342.9" x2="402.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="290.0" y1="342.9" x2="444.8" y2="121.7" class="vec vec-B" marker-end="url(#F-05-1-flujo-B)" opacity="0.45"/>
+<line x1="250.0" y1="220.0" x2="250.0" y2="70.0" class="vec vec-pos vec-resultante" marker-end="url(#F-05-1-flujo-cota)" />
+<g class="fig-etq-pos"><text x="220.0" y="88.0" class="fig-texto fig-etq-pos">S</text><path d="M220.0,73.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="220.0" y="108.0" class="fig-pequena" text-anchor="end">normal</text>
+<path d="M250,150 A70,70 0 0,1 290.2,162.7" class="fig-cota"/>
+<text x="266.0" y="142.0" class="fig-texto" text-anchor="start">α</text>
+<g class="fig-etq-B"><text x="328.8" y="127.7" class="fig-texto fig-etq-B">B</text><path d="M328.8,112.7 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="392.0" y="228.0" class="fig-pequena" text-anchor="start">espira (superficie S)</text>
+<text x="20.0" y="30.0" class="fig-texto" text-anchor="start">Φ = B·S·cos α</text>
+<text x="20.0" y="52.0" class="fig-pequena" text-anchor="start">α: entre B y la NORMAL (no con el plano)</text>
+<text x="20.0" y="395.0" class="fig-nota" text-anchor="start">α = 0: flujo máximo · α = 90° (B paralelo al plano): flujo nulo</text></svg>

@@ -1,0 +1,463 @@
+{
+ "id": "05-1",
+ "tema": "05",
+ "bloque": "B",
+ "titulo": "Inducción: flujo, Faraday y Lenz",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato05induccionelectrmagnet, págs. [248]-[276] (experiencias de Faraday y Henry, flujo, ley de Faraday-Lenz, los cuatro ejercicios clásicos; aplicaciones como cultura). Faltan las págs. [272]-[273] en el escaneo.",
+ "duracion_min": 60,
+ "prerrequisitos": [
+  "04-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Experiencias de Faraday, Henry y Lenz",
+   "Flujo magnético en superficies planas: escalar, depende de $\\vec B$, de $S$ y de la orientación",
+   "Ley de Faraday-Lenz: valor, sentido y polaridad de la fem inducida",
+   "Problemas con $B(t)$, espira que gira y lado móvil ($\\varepsilon=BLv$, deducida)"
+  ],
+  "no_se_exige": [
+   "Flujo en superficies no planas",
+   "Autoinducción e inducción mutua",
+   "Transformadores y alternadores (solo como cultura)",
+   "Valores eficaces de la corriente alterna"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Si el número de líneas de campo magnético que atraviesan un circuito **cambia**, aparece en él una corriente que **se opone a ese cambio**: $\\varepsilon=-\\dfrac{d\\Phi}{dt}$."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Piensa en el flujo como la **lluvia que entra por una ventana**: depende de lo fuerte que llueva ($B$), del tamaño de la ventana ($S$) y de cómo esté inclinada respecto a la lluvia ($\\alpha$). La fem no mide cuánta lluvia entra, sino **lo deprisa que cambia** esa cantidad: puedes cambiarla porque arrecia la lluvia, porque abres más la ventana o porque la giras."
+    },
+    {
+     "t": "p",
+     "texto": "Y el circuito es «conservador»: como un pasajero que se echa hacia atrás cuando el autobús arranca, la corriente inducida siempre empuja en contra del cambio."
+    }
+   ],
+   "donde_falla": "La lluvia transporta agua y el flujo magnético no transporta nada: es solo una forma de contar líneas. Y la «resistencia al cambio» no es pereza de la espira: es la conservación de la energía."
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Flujo solo en **superficies planas**; cuestiones sobre las características de la fem inducida (en concreto, su **polaridad**) y su origen, con experiencias de espiras e imanes; problemas de aplicación directa de Faraday-Lenz. En la lista del §4.2 no hay ninguna expresión de este tema, pero $\\varepsilon=BLv$ conviene deducirla siempre: es la forma de justificar «razonadamente»."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Las experiencias.** Faraday: al **mover** un imán cerca de una bobina aparece corriente; con el imán quieto, no. Cuanto más rápido, más corriente, y al alejarlo, la corriente cambia de sentido. Henry: un conductor que se mueve **cortando** las líneas de un campo también genera corriente. Lo común a las dos: cambia el número de líneas que atraviesan el circuito."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Flujo magnético.** Para una superficie plana en un campo uniforme, con $N$ espiras:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\Phi=N\\,\\vec B\\cdot\\vec S=N\\,B\\,S\\cos\\alpha",
+    "simbolos": [
+     {
+      "s": "\\Phi",
+      "que": "flujo magnético (escalar)",
+      "unidad": "Wb = T m²"
+     },
+     {
+      "s": "\\vec S",
+      "que": "vector superficie: módulo $S$, perpendicular a la espira",
+      "unidad": "m²"
+     },
+     {
+      "s": "\\alpha",
+      "que": "ángulo entre $\\vec B$ y $\\vec S$ (la normal)",
+      "unidad": "rad o °"
+     }
+    ],
+    "lectura": "El ángulo se mide con la NORMAL, no con el plano de la espira."
+   },
+   {
+    "t": "figura",
+    "ref": "F-05-1-flujo"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Ley de Faraday-Lenz.** La fem inducida es la rapidez con la que cambia el flujo, con signo menos:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\varepsilon=-\\frac{d\\Phi}{dt}\\qquad \\varepsilon_m=-\\frac{\\Delta\\Phi}{\\Delta t}\\qquad I=\\frac{\\varepsilon}{R}",
+    "simbolos": [
+     {
+      "s": "\\varepsilon",
+      "que": "fuerza electromotriz inducida",
+      "unidad": "V"
+     },
+     {
+      "s": "R",
+      "que": "resistencia del circuito",
+      "unidad": "Ω"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**Ley de Lenz** (el signo menos): la corriente inducida tiene el sentido que crea un campo que **se opone a la variación** del flujo. Receta en tres pasos: 1) ¿qué flujo cambia y si sube o baja?; 2) el campo inducido va en contra de la subida o a favor si baja; 3) mano derecha (pulgar = campo inducido, dedos = corriente)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-05-1-lenz"
+   },
+   {
+    "t": "p",
+    "texto": "**Polaridad.** El circuito inducido se comporta como una pila: dentro de la parte donde se genera la fem (la varilla móvil, la bobina), la corriente va del polo $-$ al $+$; el extremo por el que **sale** la corriente es el positivo."
+   },
+   {
+    "t": "p",
+    "texto": "**4. Tres formas de cambiar el flujo** (los tres tipos de problema):"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Cambia",
+     "Flujo",
+     "Fem",
+     "Ejemplo PAU"
+    ],
+    "filas": [
+     [
+      "$B(t)$",
+      "$\\Phi=NB(t)S\\cos\\alpha$",
+      "$-NS\\cos\\alpha\\,\\dfrac{dB}{dt}$",
+      "placa de inducción, sensor ABS"
+     ],
+     [
+      "$S$ (lado móvil)",
+      "$\\Phi=BLx$",
+      "$BLv$ (deducida)",
+      "espira que entra en un campo"
+     ],
+     [
+      "$\\alpha=\\omega t$ (gira)",
+      "$\\Phi=NBS\\cos(\\omega t+\\alpha_0)$",
+      "$NBS\\omega\\operatorname{sen}(\\omega t+\\alpha_0)$",
+      "aerogenerador, alternador"
+     ]
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "ejemplo",
+    "titulo": "Deducción de ε = BLv (hazla siempre)",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Varilla de longitud $L$ que se mueve con $v$ perpendicular a $\\vec B$ cerrando un circuito. Si $x$ es la longitud del circuito, $S=Lx$ y"
+     },
+     {
+      "t": "formula",
+      "latex": "\\Phi=BLx\\ \\Rightarrow\\ |\\varepsilon|=\\frac{d\\Phi}{dt}=BL\\frac{dx}{dt}=BLv"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-05-1-varilla"
+   },
+   {
+    "t": "p",
+    "texto": "**5. Espira que gira.** Con $\\omega$ constante, el ángulo es $\\alpha=\\omega t+\\alpha_0$ y la fem es **alterna**: $\\varepsilon_{max}=NBS\\omega$. Es máxima cuando el flujo es nulo (espira paralela al campo) y nula cuando el flujo es máximo."
+   },
+   {
+    "t": "figura",
+    "ref": "F-05-1-gira"
+   },
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Calculadora",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "En $\\operatorname{sen}(\\omega t)$ el ángulo está en **radianes**: pon la calculadora en RAD. Para los ángulos geométricos del flujo (30°, 60°), en DEG."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "Cultura: no se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "**Transformador** ($V_1/V_2=N_1/N_2$): solo funciona con alterna. **Corrientes de Foucault**: corrientes inducidas en piezas metálicas; calientan (placa de inducción) o frenan (frenos magnéticos). Autoinducción e inducción mutua: no se tratan."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Ángulo del flujo",
+    "texto": "**«¡Ojo con el ángulo!»**: siempre entre $\\vec B$ y la **normal**. Si te dan el ángulo con el plano, réstalo de 90°."
+   },
+   {
+    "para": "Faraday-Lenz",
+    "texto": "**«No te comas el signo menos»**: es la ley de Lenz, la oposición al cambio.",
+    "por_que_funciona": "El signo menos garantiza que no se cree energía de la nada."
+   },
+   {
+    "para": "Sentido de la corriente",
+    "texto": "**«Qué cambia, en contra, mano derecha»**: qué flujo cambia → campo inducido en contra del cambio → mano derecha."
+   },
+   {
+    "para": "Fem de la espira que gira",
+    "texto": "**«NBS-omega»**: $\\varepsilon_{max}=NBS\\omega$, como «NBA» con una S y una omega."
+   },
+   {
+    "para": "Barra móvil",
+    "texto": "**«Bolsa de Lavar Verduras»**: $\\varepsilon=BLv$ (y se deduce con $S=Lx$)."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Espira que gira ↔ movimiento armónico simple",
+    "cabecera": [
+     "Espira que gira",
+     "MAS",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Flujo $\\Phi=\\Phi_0\\cos\\omega t$",
+      "Posición $x=A\\cos\\omega t$",
+      "—"
+     ],
+     [
+      "Fem $\\varepsilon=-d\\Phi/dt$",
+      "Velocidad $v=dx/dt$",
+      "Signo: la fem lleva un menos (Lenz)"
+     ],
+     [
+      "$\\varepsilon_{max}=\\omega\\Phi_0$",
+      "$v_{max}=\\omega A$",
+      "—"
+     ],
+     [
+      "Fem máxima con flujo nulo",
+      "Velocidad máxima en el centro ($x=0$)",
+      "—"
+     ],
+     [
+      "$\\omega$ la fija quien hace girar la espira",
+      "$\\omega=\\sqrt{k/m}$, propia del oscilador",
+      "En el MAS la frecuencia no se elige"
+     ]
+    ],
+    "donde_falla": "Matemáticamente son la misma pareja «función y su derivada desfasadas un cuarto de periodo». Físicamente nada oscila en la espira: el que cambia es un ángulo."
+   },
+   {
+    "titulo": "Ley de Lenz ↔ otras resistencias al cambio",
+    "cabecera": [
+     "Ley de Lenz",
+     "Inercia",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Se opone a la **variación** de flujo",
+      "Se opone a la **variación** de velocidad",
+      "—"
+     ],
+     [
+      "Sin cambio de flujo, nada",
+      "Sin aceleración, ninguna fuerza",
+      "—"
+     ],
+     [
+      "Origen: conservación de la energía",
+      "Origen: masa",
+      "Son leyes distintas; la analogía es solo cualitativa"
+     ]
+    ],
+    "donde_falla": "Útil para recordar el sentido, no para calcular: no hay ninguna «masa magnética»."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Usar el ángulo con el plano de la espira en el coseno.",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe «α entre B y la normal» y dibuja $\\vec S$."
+   },
+   {
+    "error": "Olvidar el número de espiras $N$.",
+    "coste": "el resultado",
+    "como_evitarlo": "Mira si el flujo del enunciado es «por espira» o de la bobina."
+   },
+   {
+    "error": "Decir que hay corriente porque hay flujo (o porque la espira se mueve).",
+    "coste": "puntos del criterio",
+    "como_evitarlo": "Pregúntate: ¿cambia el flujo?"
+   },
+   {
+    "error": "Calculadora en grados con $\\omega t$.",
+    "coste": "el resultado",
+    "como_evitarlo": "RAD para $\\omega t$, DEG para ángulos geométricos."
+   },
+   {
+    "error": "Dar el sentido de la corriente sin esquema ni razonamiento.",
+    "coste": "0,25",
+    "como_evitarlo": "Esquema con $\\vec B$, el campo inducido y la corriente, y la frase de Lenz."
+   },
+   {
+    "error": "Unidades: cm² o rpm sin convertir; el flujo en T.",
+    "coste": "−0,1 cada una",
+    "como_evitarlo": "Convierte en la línea de datos: m², rad/s, Wb."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-05-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2025-Sup1B-B-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-OrdInc-B-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-OrdTit-B-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-ExtTit-B-b1",
+    "nivel": 3,
+    "nota": "Ejercicio con contexto tecnológico (placa de inducción), del estilo del obligatorio."
+   },
+   {
+    "ref": "2024-SupA-B1-b",
+    "nivel": 3
+   },
+   {
+    "ref": "2025-Sup1A-B-b1",
+    "nivel": 3
+   },
+   {
+    "ref": "P-05-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-ExtTit-B-a1"
+   },
+   {
+    "ref": "2026-OrdInc-B-a1"
+   },
+   {
+    "ref": "2026-OrdTit-B-a1"
+   }
+  ],
+  "porque": [
+   "W-05-01",
+   "W-05-02",
+   "W-05-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-05-1-01",
+    "enunciado": "Una espira está en un campo uniforme paralelo a su plano. El flujo que la atraviesa es…",
+    "opciones": [
+     "máximo",
+     "nulo",
+     "$BS/2$",
+     "negativo"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\vec B$ paralelo al plano es perpendicular a la normal: $\\cos90^\\circ=0$."
+   },
+   {
+    "id": "T-05-1-02",
+    "enunciado": "Un imán quieto dentro de una bobina produce…",
+    "opciones": [
+     "corriente constante",
+     "corriente alterna",
+     "ninguna corriente",
+     "corriente que crece"
+    ],
+    "correcta": 2,
+    "explicacion": "Hay flujo, pero no cambia: $\\varepsilon=-d\\Phi/dt=0$."
+   },
+   {
+    "id": "T-05-1-03",
+    "enunciado": "Si el flujo a través de una espira aumenta, la corriente inducida crea un campo…",
+    "opciones": [
+     "en el mismo sentido que el campo exterior",
+     "opuesto al aumento del flujo",
+     "nulo",
+     "paralelo al plano de la espira"
+    ],
+    "correcta": 1,
+    "explicacion": "Ley de Lenz: se opone a la variación que la produce."
+   },
+   {
+    "id": "T-05-1-04",
+    "enunciado": "En una espira que gira con $\\omega$ constante en un campo uniforme, la fem es máxima cuando…",
+    "opciones": [
+     "el flujo es máximo",
+     "el flujo es nulo",
+     "la espira está perpendicular al campo",
+     "nunca"
+    ],
+    "correcta": 1,
+    "explicacion": "La fem es la derivada del flujo: máxima cuando el flujo pasa por cero (cambia más deprisa)."
+   },
+   {
+    "id": "T-05-1-05",
+    "enunciado": "Si una espira gira el doble de rápido, su fem máxima…",
+    "opciones": [
+     "no cambia",
+     "se duplica",
+     "se cuadruplica",
+     "se reduce a la mitad"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\varepsilon_{max}=NBS\\omega$, proporcional a $\\omega$."
+   },
+   {
+    "id": "T-05-1-06",
+    "enunciado": "Una espira cuadrada se mueve a velocidad constante completamente dentro de un campo uniforme. La corriente inducida es…",
+    "opciones": [
+     "máxima",
+     "nula",
+     "alterna",
+     "proporcional a $v$"
+    ],
+    "correcta": 1,
+    "explicacion": "El flujo no cambia: no hay fem."
+   },
+   {
+    "id": "T-05-1-07",
+    "enunciado": "La unidad del flujo magnético es…",
+    "opciones": [
+     "el tesla",
+     "el weber (T m²)",
+     "el voltio",
+     "el henrio"
+    ],
+    "correcta": 1,
+    "explicacion": "1 Wb = 1 T m²; y 1 V = 1 Wb/s."
+   }
+  ]
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "id": "12-1",
+ "tema": "12",
+ "bloque": "D",
+ "titulo": "Cuerpo negro y efecto fotoeléctrico",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato12fisicacuantica, págs. [156]-[166] (cuerpo negro, hipótesis de Planck y efecto fotoeléctrico)",
+ "duracion_min": 65,
+ "prerrequisitos": [],
+ "alcance": {
+  "se_exige": [
+   "Insuficiencia de la física clásica: cuerpo negro (cualitativo) y efecto fotoeléctrico",
+   "Hipótesis de Planck: energía de un fotón a partir de $f$ o $\\lambda$",
+   "Efecto fotoeléctrico: fenomenología, explicación de Einstein y balance de energía",
+   "**Potencial de frenado (se deduce siempre)**"
+  ],
+  "no_se_exige": [
+   "Fórmula de Planck del cuerpo negro",
+   "Leyes de Wien y de Stefan-Boltzmann",
+   "Efecto Compton",
+   "Modelos y espectros atómicos"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "La luz entrega su energía en **paquetes (fotones) de valor $hf$**, y cada electrón de un metal absorbe uno solo: sale únicamente si ese paquete basta para arrancarlo."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Una máquina expendedora que **solo acepta una moneda**. Si el refresco cuesta 2 € (trabajo de extracción), con monedas de 1 € no sale nada, metas las que metas. Con una de 5 € sale el refresco y te devuelve 3 € (energía cinética). Más monedas buenas por minuto = más refrescos."
+    }
+   ],
+   "donde_falla": "La máquina devuelve siempre el cambio exacto; los electrones salen con **como mucho** $hf-W_0$: los que estaban más adentro pierden parte por el camino.",
+   "figura": "F-12-1-celula"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Fenomenología del efecto fotoeléctrico, por qué la teoría clásica no lo explica y cómo lo explican los fotones; problemas directos de energía del fotón y balance energético."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. El primer problema: el cuerpo negro.** Todo cuerpo emite radiación por estar caliente. Un **cuerpo negro** es el ideal que absorbe toda la radiación que le llega, y su emisión solo depende de la temperatura."
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-1-cuerpo-negro"
+   },
+   {
+    "t": "p",
+    "texto": "Al subir $T$ emite más y el máximo se desplaza a longitudes de onda menores. La física clásica predecía una emisión **infinita** a longitudes de onda cortas (catástrofe ultravioleta)."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Hipótesis de Planck (1900).** La energía se emite y absorbe en cantidades discretas, **cuantos**. Einstein (1905) añadió que la propia luz viaja en cuantos: **fotones**."
+   },
+   {
+    "t": "formula",
+    "latex": "E=hf=\\frac{hc}{\\lambda}",
+    "simbolos": [
+     {
+      "s": "h",
+      "que": "constante de Planck, $6{,}63\\cdot10^{-34}$",
+      "unidad": "J s"
+     },
+     {
+      "s": "f",
+      "que": "frecuencia",
+      "unidad": "Hz"
+     },
+     {
+      "s": "\\lambda",
+      "que": "longitud de onda",
+      "unidad": "m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**3. El efecto fotoeléctrico.** Al iluminar un metal, puede emitir electrones."
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-1-celula"
+   },
+   {
+    "t": "p",
+    "texto": "Los hechos experimentales:"
+   },
+   {
+    "t": "lista",
+    "items": [
+     "Hay una **frecuencia umbral** $f_0$: por debajo no sale ningún electrón, sea cual sea la intensidad.",
+     "La **energía cinética máxima** crece linealmente con $f$ y **no depende de la intensidad**.",
+     "El **número** de electrones por segundo (la corriente) es proporcional a la intensidad.",
+     "La emisión es prácticamente **instantánea**."
+    ],
+    "ordenada": false
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Hecho",
+     "La física clásica esperaba…",
+     "La explicación con fotones"
+    ],
+    "filas": [
+     [
+      "Umbral",
+      "cualquier $f$ con suficiente intensidad",
+      "un fotón debe aportar al menos $W_0$"
+     ],
+     [
+      "$E_c$ máxima",
+      "que creciera con la intensidad",
+      "depende de $hf$ de cada fotón"
+     ],
+     [
+      "Instantáneo",
+      "un retraso mientras se acumula energía",
+      "la energía llega concentrada"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**4. Ecuación de Einstein.** Conservación de la energía para un electrón y un fotón:"
+   },
+   {
+    "t": "formula",
+    "latex": "hf=W_0+E_{c,máx}\\qquad W_0=hf_0=\\frac{hc}{\\lambda_0}\\qquad E_{c,máx}=\\tfrac12m_ev_{máx}^2",
+    "simbolos": [
+     {
+      "s": "W_0",
+      "que": "trabajo de extracción (depende del metal)",
+      "unidad": "J o eV"
+     },
+     {
+      "s": "f_0,\\lambda_0",
+      "que": "frecuencia y longitud de onda umbral",
+      "unidad": "Hz, m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Hay emisión si $f>f_0$, es decir, si $\\lambda<\\lambda_0$ o si $hf>W_0$."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Potencial de frenado** (deducción obligatoria). Es la diferencia de potencial opuesta que anula la corriente: frena hasta a los electrones más rápidos."
+   },
+   {
+    "t": "formula",
+    "latex": "e\\,V_0=E_{c,máx}\\ \\Rightarrow\\ V_0=\\frac he f-\\frac{W_0}{e}"
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-1-recta"
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-1-corriente"
+   },
+   {
+    "t": "p",
+    "texto": "**6. El electronvoltio.** Energía que gana un electrón al atravesar 1 V: $1\\ \\text{eV}=1{,}6\\cdot10^{-19}$ J. Un electrón detenido por 1,88 V tenía 1,88 eV."
+   },
+   {
+    "t": "p",
+    "texto": "**Prueba tú:** elige un metal y cambia la frecuencia, la intensidad y la tensión."
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-1-simulador"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La fórmula de Planck del cuerpo negro, las leyes de Wien y Stefan-Boltzmann ni el efecto Compton."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Efecto fotoeléctrico",
+    "texto": "**«Frecuencia, energía; intensidad, cantidad».**",
+    "por_que_funciona": "La frecuencia fija la energía de cada fotón; la intensidad, cuántos llegan."
+   },
+   {
+    "para": "Ecuación de Einstein",
+    "texto": "**«Lo que llega = peaje + velocidad»**: $hf=W_0+E_c$."
+   },
+   {
+    "para": "Potencial de frenado",
+    "texto": "**«Los voltios de frenado son los eV que llevaba»**."
+   },
+   {
+    "para": "Umbral",
+    "texto": "**«Frecuencia por encima, longitud de onda por debajo».**"
+   },
+   {
+    "para": "Cuerpo negro",
+    "texto": "**«Más caliente, más brillante y más azul».**"
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Frecuencia ↔ intensidad",
+    "cabecera": [
+     "Si aumentas…",
+     "Energía de cada fotón",
+     "Fotones por segundo",
+     "$E_{c,máx}$",
+     "Corriente"
+    ],
+    "filas": [
+     [
+      "la frecuencia (con $f>f_0$)",
+      "aumenta",
+      "—",
+      "aumenta",
+      "casi igual"
+     ],
+     [
+      "la intensidad",
+      "igual",
+      "aumentan",
+      "igual",
+      "aumenta"
+     ]
+    ],
+    "donde_falla": "A **potencia** constante, subir $f$ reduce el número de fotones: la corriente bajaría algo."
+   },
+   {
+    "titulo": "Clásica ↔ cuántica",
+    "cabecera": [
+     "Rasgo",
+     "Clásica",
+     "Cuántica"
+    ],
+    "filas": [
+     [
+      "Energía de la luz",
+      "continua, según la intensidad",
+      "en paquetes $hf$"
+     ],
+     [
+      "Umbral",
+      "no debería existir",
+      "$f_0=W_0/h$"
+     ],
+     [
+      "Retraso",
+      "sí",
+      "no"
+     ]
+    ],
+    "donde_falla": "La teoría ondulatoria no está «mal»: sigue explicando interferencias y difracción. La cuántica la incluye como límite cuando hay muchísimos fotones."
+   }
+  ],
+  "deducciones": [
+   "vdv"
+  ],
+  "errores": [
+   {
+    "error": "Mezclar eV y J en la ecuación.",
+    "coste": "el resultado",
+    "como_evitarlo": "Todo a julios."
+   },
+   {
+    "error": "Más intensidad, más velocidad.",
+    "coste": "el apartado",
+    "como_evitarlo": "Más electrones, misma velocidad máxima."
+   },
+   {
+    "error": "Usar el potencial de frenado sin deducir.",
+    "coste": "0,25 o más",
+    "como_evitarlo": "Escribe el balance de energía."
+   },
+   {
+    "error": "Calcular v cuando no hay emisión.",
+    "coste": "el apartado",
+    "como_evitarlo": "Comprueba primero $hf>W_0$."
+   },
+   {
+    "error": "Confundir λ de la luz con λ umbral.",
+    "coste": "el resultado",
+    "como_evitarlo": "El umbral es donde $E_c=0$."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-12-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2026-OrdTit-D-b1",
+    "nivel": 2,
+    "nota": "¿Cuál de las dos luces arranca electrones?"
+   },
+   {
+    "ref": "2025-Sup1B-D-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-OrdInc-D-b",
+    "nivel": 2,
+    "nota": "Potencial de frenado."
+   },
+   {
+    "ref": "2025-Sup1A-D-b1",
+    "nivel": 2,
+    "nota": "Longitud de onda umbral."
+   },
+   {
+    "ref": "2024-TitB-D1-b",
+    "nivel": 3,
+    "nota": "Dos luces: hallar h."
+   },
+   {
+    "ref": "P-12-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-OrdTit-D-a1"
+   },
+   {
+    "ref": "2026-OrdInc-D-a"
+   },
+   {
+    "ref": "2025-Sup2A-D-a"
+   },
+   {
+    "ref": "2025-TitA-D-a"
+   },
+   {
+    "ref": "Q-12-1-01"
+   }
+  ],
+  "porque": [
+   "W-12-01",
+   "W-12-02",
+   "W-12-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-12-1-01",
+    "enunciado": "La energía de un fotón es proporcional a…",
+    "opciones": [
+     "su longitud de onda",
+     "su frecuencia",
+     "la intensidad de la luz",
+     "su velocidad"
+    ],
+    "correcta": 1,
+    "explicacion": "$E=hf$."
+   },
+   {
+    "id": "T-12-1-02",
+    "enunciado": "Si se duplica la intensidad (con $f>f_0$), se duplica…",
+    "opciones": [
+     "la energía cinética máxima",
+     "la velocidad máxima",
+     "el número de electrones por segundo",
+     "la frecuencia umbral"
+    ],
+    "correcta": 2,
+    "explicacion": "Llegan el doble de fotones."
+   },
+   {
+    "id": "T-12-1-03",
+    "enunciado": "Un metal tiene $W_0=2$ eV. Con fotones de 5 eV, la $E_c$ máxima es…",
+    "opciones": [
+     "7 eV",
+     "5 eV",
+     "3 eV",
+     "2 eV"
+    ],
+    "correcta": 2,
+    "explicacion": "$5-2$."
+   },
+   {
+    "id": "T-12-1-04",
+    "enunciado": "En el caso anterior, el potencial de frenado es…",
+    "opciones": [
+     "3 V",
+     "5 V",
+     "2 V",
+     "7 V"
+    ],
+    "correcta": 0,
+    "explicacion": "$eV_0=E_c$."
+   },
+   {
+    "id": "T-12-1-05",
+    "enunciado": "Hay emisión fotoeléctrica si la longitud de onda es…",
+    "opciones": [
+     "mayor que la umbral",
+     "menor que la umbral",
+     "cualquiera, con intensidad suficiente",
+     "igual a cero"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\lambda<\\lambda_0$."
+   },
+   {
+    "id": "T-12-1-06",
+    "enunciado": "La pendiente de la gráfica $V_0$ frente a $f$ es…",
+    "opciones": [
+     "$h$",
+     "$h/e$",
+     "$W_0$",
+     "$e/h$"
+    ],
+    "correcta": 1,
+    "explicacion": "$V_0=(h/e)f-W_0/e$."
+   },
+   {
+    "id": "T-12-1-07",
+    "enunciado": "Al calentar más un cuerpo negro, el máximo de emisión se va hacia…",
+    "opciones": [
+     "longitudes de onda mayores",
+     "longitudes de onda menores",
+     "no se mueve",
+     "el infrarrojo"
+    ],
+    "correcta": 1,
+    "explicacion": "De rojo hacia azul."
+   }
+  ]
+ }
+}

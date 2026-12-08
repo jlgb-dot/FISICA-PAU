@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 404" role="img" aria-labelledby="F-03-1-2025-TitB-t F-03-1-2025-TitB-d" class="fig">
+<title id="F-03-1-2025-TitB-t">Esquema del problema 2025-TitB-B-b2</title><desc id="F-03-1-2025-TitB-d">Carga positiva de 2 nanoculombios en el origen y negativa de 4 en (2, 0). En B (4, 0), el campo de la positiva apunta hacia la derecha y el de la negativa hacia la izquierda, mayor: el total va hacia el eje X negativo. El punto C está en (0, 4).</desc><defs><marker id="F-03-1-2025-TitB-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-2025-TitB-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-2025-TitB-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-2025-TitB-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-2025-TitB-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-2025-TitB-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-03-1-2025-TitB-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-03-1-2025-TitB-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-03-1-2025-TitB-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="25.5" y1="6" x2="25.5" y2="398" class="fig-rejilla"/>
+<line x1="93.0" y1="6" x2="93.0" y2="398" class="fig-rejilla"/>
+<line x1="160.5" y1="6" x2="160.5" y2="398" class="fig-rejilla"/>
+<line x1="228.0" y1="6" x2="228.0" y2="398" class="fig-rejilla"/>
+<line x1="295.5" y1="6" x2="295.5" y2="398" class="fig-rejilla"/>
+<line x1="363.0" y1="6" x2="363.0" y2="398" class="fig-rejilla"/>
+<line x1="430.5" y1="6" x2="430.5" y2="398" class="fig-rejilla"/>
+<line x1="498.0" y1="6" x2="498.0" y2="398" class="fig-rejilla"/>
+<line x1="6" y1="394.5" x2="534" y2="394.5" class="fig-rejilla"/>
+<line x1="6" y1="327.0" x2="534" y2="327.0" class="fig-rejilla"/>
+<line x1="6" y1="259.5" x2="534" y2="259.5" class="fig-rejilla"/>
+<line x1="6" y1="192.0" x2="534" y2="192.0" class="fig-rejilla"/>
+<line x1="6" y1="124.5" x2="534" y2="124.5" class="fig-rejilla"/>
+<line x1="6" y1="57.0" x2="534" y2="57.0" class="fig-rejilla"/>
+<line x1="8" y1="327.0" x2="530" y2="327.0" class="fig-eje" marker-end="url(#F-03-1-2025-TitB-cota)"/>
+<line x1="93.0" y1="396" x2="93.0" y2="10" class="fig-eje" marker-end="url(#F-03-1-2025-TitB-cota)"/>
+<text x="528.0" y="319.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x (m)</text>
+<text x="101.0" y="20.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y (m)</text>
+<line x1="363.0" y1="327.0" x2="391.0" y2="327.0" class="vec vec-campo " marker-end="url(#F-03-1-2025-TitB-campo)" />
+<g class="fig-etq-campo"><text x="387.0" y="315.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">1</tspan></text><path d="M387.0,300.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="363.0" y1="327.0" x2="271.0" y2="327.0" class="vec vec-campo " marker-end="url(#F-03-1-2025-TitB-campo)" />
+<g class="fig-etq-campo"><text x="263.0" y="315.0" class="fig-texto fig-etq-campo">E<tspan baseline-shift="sub" font-size="70%">2</tspan></text><path d="M263.0,300.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="93.0" cy="327.0" r="13" class="fig-carga fig-carga-pos"/><text x="93.0" y="333.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="87.0" y="359.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">q₁ = 2 nC</text>
+<circle cx="228.0" cy="327.0" r="13" class="fig-carga fig-carga-neg"/><text x="228.0" y="333.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="228.0" y="359.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">q₂ = −4 nC</text>
+<circle cx="363.0" cy="327.0" r="4" class="fig-punto"/><text x="371.0" y="351.0" class="fig-texto fig-halo" text-anchor="start">B (4, 0)</text>
+<circle cx="93.0" cy="57.0" r="4" class="fig-punto"/><text x="103.0" y="53.0" class="fig-texto fig-halo" text-anchor="start">C (0, 4)</text></svg>

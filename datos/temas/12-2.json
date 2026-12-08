@@ -1,0 +1,462 @@
+{
+ "id": "12-2",
+ "tema": "12",
+ "bloque": "D",
+ "titulo": "Dualidad onda-corpúsculo e incertidumbre",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato12fisicacuantica, págs. [167]-[177] (De Broglie y principio de indeterminación)",
+ "duracion_min": 60,
+ "prerrequisitos": [
+  "12-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Dualidad onda-corpúsculo: longitud de onda de De Broglie (aplicación directa e interpretación)",
+   "Principio de incertidumbre (aplicación directa e interpretación)",
+   "Carácter probabilístico frente al determinismo clásico",
+   "Dominio de validez de la física clásica y compatibilidad con la cuántica"
+  ],
+  "no_se_exige": [
+   "Ecuación de Schrödinger y función de onda",
+   "Incertidumbre energía-tiempo con cálculos",
+   "Momento lineal relativista",
+   "Modelos atómicos"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "La materia y la luz se comportan **como onda o como partícula según el experimento**; eso impone un límite a lo que se puede saber a la vez, y la teoría solo predice **probabilidades**."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Una moneda en el aire que, según cómo la mires al caer, enseña cara o cruz: «onda» y «partícula» son dos caras que nunca ves a la vez. La luz muestra la cara de onda en una rendija y la de partícula en el efecto fotoeléctrico."
+    }
+   ],
+   "donde_falla": "Un electrón no es a ratos una bolita y a ratos una ola: es una sola cosa distinta de ambas, que las palabras de la vida diaria describen a medias.",
+   "figura": "F-12-2-doble"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La dualidad como gran paradoja cuántica, De Broglie e incertidumbre con aplicación directa de sus ecuaciones e interpretación, determinismo frente a probabilidad y dominio de validez de la física clásica."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. La luz es dual.** Interfiere y se difracta (onda); arranca electrones fotón a fotón (partícula)."
+   },
+   {
+    "t": "p",
+    "texto": "**2. La materia también** (De Broglie, 1924). A toda partícula con momento lineal $p$ le corresponde una longitud de onda:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\lambda=\\frac hp=\\frac{h}{mv}",
+    "simbolos": [
+     {
+      "s": "\\lambda",
+      "que": "longitud de onda asociada",
+      "unidad": "m"
+     },
+     {
+      "s": "p",
+      "que": "momento lineal",
+      "unidad": "kg m s⁻¹"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Lo confirmó la difracción de electrones en cristales (Davisson y Germer, 1927)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-2-doble"
+   },
+   {
+    "t": "p",
+    "texto": "**3. En función de la energía o de la tensión.** Para velocidades mucho menores que $c$:"
+   },
+   {
+    "t": "formula",
+    "latex": "p=\\sqrt{2mE_c}\\ \\Rightarrow\\ \\lambda=\\frac{h}{\\sqrt{2mE_c}}=\\frac{h}{\\sqrt{2m|q|\\Delta V}}"
+   },
+   {
+    "t": "p",
+    "texto": "La última forma exige **deducir** antes $|q|\\Delta V=\\tfrac12mv^2$."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "A igual…",
+     "λ es…",
+     "Por tanto, protón frente a electrón"
+    ],
+    "filas": [
+     [
+      "velocidad",
+      "$\\propto1/m$",
+      "$\\lambda_p$ unas 1800 veces menor"
+     ],
+     [
+      "energía cinética",
+      "$\\propto1/\\sqrt m$",
+      "$\\lambda_p$ unas 43 veces menor"
+     ],
+     [
+      "tensión (misma $|q|$)",
+      "$\\propto1/\\sqrt m$",
+      "igual que con la energía"
+     ]
+    ],
+    "titulo": "Las comparaciones que más caen"
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-2-microscopio"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Principio de incertidumbre** (Heisenberg, 1927):"
+   },
+   {
+    "t": "formula",
+    "latex": "\\Delta x\\,\\Delta p_x\\ge\\frac{h}{4\\pi}",
+    "simbolos": [
+     {
+      "s": "\\Delta x",
+      "que": "indeterminación de la posición",
+      "unidad": "m"
+     },
+     {
+      "s": "\\Delta p_x",
+      "que": "indeterminación del momento en esa dirección",
+      "unidad": "kg m s⁻¹"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-12-2-incertidumbre"
+   },
+   {
+    "t": "p",
+    "texto": "No es un defecto de los aparatos: es una propiedad de la naturaleza."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Consecuencias.** No hay trayectorias definidas: la cuántica calcula **probabilidades**. La física clásica sigue siendo válida para objetos macroscópicos, donde $h$ es despreciable."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Rasgo",
+     "Física clásica",
+     "Física cuántica"
+    ],
+    "filas": [
+     [
+      "Energía",
+      "continua",
+      "puede ser discreta (cuantos)"
+     ],
+     [
+      "Onda y partícula",
+      "cosas distintas",
+      "dos aspectos de lo mismo"
+     ],
+     [
+      "Predicción",
+      "determinista",
+      "probabilista"
+     ],
+     [
+      "Válida para",
+      "cuerpos grandes y energías «grandes» frente a $hf$",
+      "todo; imprescindible en lo microscópico"
+     ]
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La ecuación de Schrödinger, la función de onda ni cálculos relativistas de λ."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "De Broglie",
+    "texto": "**«Más ímpetu, onda más corta»**: $\\lambda=h/p$."
+   },
+   {
+    "para": "Comparar partículas",
+    "texto": "**«Igual v: manda m; igual energía: manda √m».**"
+   },
+   {
+    "para": "Incertidumbre",
+    "texto": "**«Aprietas la posición, se escapa la velocidad».**"
+   },
+   {
+    "para": "Fotón o partícula con masa",
+    "texto": "**«Fotón: $hc/\\lambda$; masa: $h^2/2m\\lambda^2$».**",
+    "por_que_funciona": "Uno va con $1/\\lambda$ y el otro con $1/\\lambda^2$."
+   },
+   {
+    "para": "Validez clásica",
+    "texto": "**«Si h no se nota, Newton vale».**"
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Fotón ↔ electrón",
+    "cabecera": [
+     "Rasgo",
+     "Fotón",
+     "Electrón (lento)",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Momento",
+      "$p=h/\\lambda$",
+      "$p=h/\\lambda$",
+      "—"
+     ],
+     [
+      "Energía",
+      "$E=hc/\\lambda$",
+      "$E_c=h^2/2m\\lambda^2$",
+      "No intercambies las fórmulas"
+     ],
+     [
+      "Masa",
+      "nula",
+      "$9{,}1\\cdot10^{-31}$ kg",
+      "—"
+     ],
+     [
+      "Velocidad",
+      "siempre $c$ (vacío)",
+      "cualquiera menor que $c$",
+      "—"
+     ]
+    ],
+    "donde_falla": "Comparten $\\lambda=h/p$, pero la relación entre energía y momento es distinta."
+   },
+   {
+    "titulo": "Onda ↔ partícula",
+    "cabecera": [
+     "Rasgo",
+     "Partícula clásica",
+     "Onda clásica"
+    ],
+    "filas": [
+     [
+      "Localización",
+      "un punto",
+      "extendida"
+     ],
+     [
+      "Transporta",
+      "materia y energía",
+      "energía, no materia"
+     ],
+     [
+      "Dos a la vez",
+      "chocan",
+      "se superponen e interfieren"
+     ]
+    ],
+    "donde_falla": "Un objeto cuántico llega a la pantalla en puntos (partícula), pero los puntos dibujan franjas (onda)."
+   }
+  ],
+  "deducciones": [
+   "vdv"
+  ],
+  "errores": [
+   {
+    "error": "Usar $E=hc/\\lambda$ para electrones.",
+    "coste": "el apartado",
+    "como_evitarlo": "Solo para fotones."
+   },
+   {
+    "error": "Igualar velocidades cuando lo que es igual es la energía.",
+    "coste": "el apartado",
+    "como_evitarlo": "Lee qué magnitud comparten."
+   },
+   {
+    "error": "Olvidar que la α tiene carga $2e$ y masa $\\approx4m_p$.",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe sus datos."
+   },
+   {
+    "error": "Explicar la incertidumbre como error de medida.",
+    "coste": "0,25",
+    "como_evitarlo": "Es un límite fundamental."
+   },
+   {
+    "error": "No deducir la velocidad por diferencia de potencial.",
+    "coste": "0,25 o más",
+    "como_evitarlo": "Conservación de la energía."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-12-2-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2026-OrdTit-D-b2",
+    "nivel": 2,
+    "nota": "Protón y electrón con la misma tensión."
+   },
+   {
+    "ref": "2025-Sup2A-D-b2",
+    "nivel": 2,
+    "nota": "Microscopio electrónico."
+   },
+   {
+    "ref": "2025-TitA-D-b2",
+    "nivel": 2,
+    "nota": "Misma energía cinética y potencial de frenado."
+   },
+   {
+    "ref": "2026-ExtTit-D-b2",
+    "nivel": 3,
+    "nota": "Al revés: de λ a la tensión."
+   },
+   {
+    "ref": "P-12-2-03",
+    "nivel": 3,
+    "nota": "Incertidumbre."
+   },
+   {
+    "ref": "P-12-2-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2026-ExtTit-D-a2"
+   },
+   {
+    "ref": "2026-OrdTit-D-a2"
+   },
+   {
+    "ref": "2019-SupSep-OB-P4-a"
+   },
+   {
+    "ref": "Q-12-2-01"
+   },
+   {
+    "ref": "Q-12-2-02"
+   }
+  ],
+  "porque": [
+   "W-12-04",
+   "W-12-05",
+   "W-12-06"
+  ],
+  "minitest": [
+   {
+    "id": "T-12-2-01",
+    "enunciado": "A la misma velocidad, tiene mayor longitud de onda asociada…",
+    "opciones": [
+     "el protón",
+     "el electrón",
+     "la partícula α",
+     "todas igual"
+    ],
+    "correcta": 1,
+    "explicacion": "La de menor masa."
+   },
+   {
+    "id": "T-12-2-02",
+    "enunciado": "Si el momento lineal se triplica, λ…",
+    "opciones": [
+     "se triplica",
+     "se divide entre 3",
+     "se divide entre 9",
+     "no cambia"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\lambda=h/p$."
+   },
+   {
+    "id": "T-12-2-03",
+    "enunciado": "Si la energía cinética de un electrón se multiplica por 4, su λ…",
+    "opciones": [
+     "se divide entre 4",
+     "se divide entre 2",
+     "se multiplica por 2",
+     "no cambia"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\lambda\\propto1/\\sqrt{E_c}$."
+   },
+   {
+    "id": "T-12-2-04",
+    "enunciado": "El principio de incertidumbre se debe a…",
+    "opciones": [
+     "malos aparatos",
+     "la naturaleza de las partículas",
+     "el rozamiento",
+     "la temperatura"
+    ],
+    "correcta": 1,
+    "explicacion": "Es un límite fundamental."
+   },
+   {
+    "id": "T-12-2-05",
+    "enunciado": "La física cuántica predice, para un electrón…",
+    "opciones": [
+     "su trayectoria exacta",
+     "probabilidades",
+     "solo su masa",
+     "nada"
+    ],
+    "correcta": 1,
+    "explicacion": "No hay trayectoria definida."
+   },
+   {
+    "id": "T-12-2-06",
+    "enunciado": "La difracción de electrones demuestra su carácter…",
+    "opciones": [
+     "corpuscular",
+     "ondulatorio",
+     "eléctrico",
+     "relativista"
+    ],
+    "correcta": 1,
+    "explicacion": "Difractar es propio de las ondas."
+   },
+   {
+    "id": "T-12-2-07",
+    "enunciado": "La física clásica es válida sobre todo para…",
+    "opciones": [
+     "electrones en átomos",
+     "cuerpos macroscópicos",
+     "fotones",
+     "núcleos"
+    ],
+    "correcta": 1,
+    "explicacion": "Allí $h$ es despreciable."
+   }
+  ]
+ }
+}

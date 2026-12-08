@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 385" role="img" aria-labelledby="F-02-1-elipse-t F-02-1-elipse-d" class="fig">
+<title id="F-02-1-elipse-t">Órbita elíptica: perihelio, afelio y 2.ª ley de Kepler</title><desc id="F-02-1-elipse-d">Elipse con el Sol en un foco. El perihelio P está a la izquierda, cerca del Sol, con una flecha de velocidad larga; el afelio A a la derecha, lejos, con una flecha corta. Dos sectores sombreados de igual área: uno ancho y corto junto al perihelio y otro estrecho y largo junto al afelio.</desc><defs><marker id="F-02-1-elipse-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-02-1-elipse-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<polygon points="117.5,190 90.0,247.1 88.1,244.4 86.2,241.7 84.5,238.9 82.9,236.2 81.3,233.4 79.9,230.6 78.5,227.7 77.3,224.9 76.1,222.1 75.1,219.2 74.1,216.3 73.2,213.4 72.5,210.5 71.8,207.6 71.3,204.7 70.8,201.7 70.5,198.8 70.2,195.9 70.1,192.9 70.0,190.0 70.1,187.1 70.2,184.1 70.5,181.2 70.8,178.3 71.3,175.3 71.8,172.4 72.5,169.5 73.2,166.6 74.1,163.7 75.1,160.8 76.1,157.9 77.3,155.1 78.5,152.3 79.9,149.4 81.3,146.6 82.9,143.8 84.5,141.1 86.2,138.3 88.1,135.6 90.0,132.9" class="fig-sector"/>
+<polygon points="117.5,190 529.7,182.5 529.7,182.8 529.7,183.2 529.8,183.6 529.8,184.0 529.8,184.4 529.8,184.7 529.9,185.1 529.9,185.5 529.9,185.9 529.9,186.2 529.9,186.6 529.9,187.0 530.0,187.4 530.0,187.7 530.0,188.1 530.0,188.5 530.0,188.9 530.0,189.2 530.0,189.6 530.0,190.0 530.0,190.4 530.0,190.8 530.0,191.1 530.0,191.5 530.0,191.9 530.0,192.3 530.0,192.6 529.9,193.0 529.9,193.4 529.9,193.8 529.9,194.1 529.9,194.5 529.9,194.9 529.8,195.3 529.8,195.6 529.8,196.0 529.8,196.4 529.7,196.8 529.7,197.2 529.7,197.5" class="fig-sector"/>
+<ellipse cx="300" cy="190" rx="230" ry="140" class="fig-orbita"/>
+<circle cx="117.5" cy="190" r="16" class="fig-sol"/>
+<text x="117.5" y="228" class="fig-texto" text-anchor="middle">Sol</text>
+<circle cx="70.0" cy="190.0" r="7" class="fig-masa"/>
+<circle cx="530.0" cy="190.0" r="7" class="fig-masa"/>
+<text x="60.0" y="214" class="fig-texto" text-anchor="end">P</text>
+<text x="542.0" y="214" class="fig-texto">A</text>
+<line x1="70.0" y1="190.0" x2="70.0" y2="290.0" class="vec vec-vel" marker-end="url(#F-02-1-elipse-vel)" />
+<line x1="530.0" y1="190.0" x2="530.0" y2="178.5" class="vec vec-vel" marker-end="url(#F-02-1-elipse-vel)" />
+<g class="fig-etq-vel"><text x="40.0" y="290.0" class="fig-texto fig-etq-vel">v<tspan baseline-shift="sub" font-size="70%">P</tspan></text><path d="M40.0,275.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-vel"><text x="540.0" y="182.5" class="fig-texto fig-etq-vel">v<tspan baseline-shift="sub" font-size="70%">A</tspan></text><path d="M540.0,167.5 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="70.0" y1="176" x2="117.5" y2="176" class="fig-cota" marker-start="url(#F-02-1-elipse-cota)" marker-end="url(#F-02-1-elipse-cota)"/>
+<text x="93.8" y="168" class="fig-texto fig-pequena" text-anchor="middle">r<tspan baseline-shift="sub" font-size="70%">P</tspan></text>
+<line x1="117.5" y1="176" x2="530.0" y2="176" class="fig-cota" marker-start="url(#F-02-1-elipse-cota)" marker-end="url(#F-02-1-elipse-cota)"/>
+<text x="323.8" y="168" class="fig-texto fig-pequena" text-anchor="middle">r<tspan baseline-shift="sub" font-size="70%">A</tspan></text>
+<text x="300" y="370" class="fig-texto fig-pequena" text-anchor="middle">Las dos zonas sombreadas tienen la misma área: se barren en el mismo tiempo</text>
+<text x="590" y="20" class="fig-nota" text-anchor="end">Excentricidad exagerada</text></svg>

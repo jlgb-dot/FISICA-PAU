@@ -1,0 +1,247 @@
+{
+ "tramos": [
+  {
+   "id": "repaso",
+   "titulo": "Repaso previo",
+   "bloque": "R",
+   "opcional": true,
+   "temas": [
+    {
+     "id": "00",
+     "titulo": "Vectores y derivadas",
+     "estado": "herramienta",
+     "lecciones": [
+      {
+       "id": "00",
+       "titulo": "Vectores, trigonometría y derivadas",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "01a",
+     "titulo": "Cinemática",
+     "estado": "repaso",
+     "lecciones": [
+      {
+       "id": "01a",
+       "titulo": "Cinemática: lo que usan los bloques A y B",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "01bc",
+     "titulo": "Dinámica, trabajo y energía",
+     "estado": "repaso",
+     "aviso": "Se examina en el bloque A: el plano inclinado con rozamiento es el b) que más se repite",
+     "lecciones": [
+      {
+       "id": "01c-1",
+       "titulo": "Plano inclinado: fuerzas, trabajo y energía",
+       "disponible": true
+      },
+      {
+       "id": "01b-2",
+       "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+       "disponible": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A",
+   "titulo": "A · Campo gravitatorio",
+   "bloque": "A",
+   "temas": [
+    {
+     "id": "02",
+     "titulo": "Campo gravitatorio",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "02-1",
+       "titulo": "Leyes de Kepler y momento angular",
+       "disponible": true
+      },
+      {
+       "id": "02-2",
+       "titulo": "Fuerza, campo y energía",
+       "disponible": true
+      },
+      {
+       "id": "02-3",
+       "titulo": "Satélites y órbitas",
+       "disponible": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "titulo": "B · Campo electromagnético",
+   "bloque": "B",
+   "temas": [
+    {
+     "id": "03",
+     "titulo": "Campo eléctrico",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "03-1",
+       "titulo": "Campo eléctrico: cargas, campo y potencial",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "04",
+     "titulo": "Campo magnético",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "04-1",
+       "titulo": "Campo magnético: Lorentz, cargas e hilos",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "05",
+     "titulo": "Inducción electromagnética",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "05-1",
+       "titulo": "Inducción: flujo, Faraday y Lenz",
+       "disponible": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "titulo": "C · Vibraciones y ondas",
+   "bloque": "C",
+   "temas": [
+    {
+     "id": "06",
+     "titulo": "Movimiento armónico simple",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "06-1",
+       "titulo": "Movimiento armónico simple",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "07",
+     "titulo": "Movimiento ondulatorio",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "07-1",
+       "titulo": "Ondas armónicas: ecuación, velocidades y fase",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "08",
+     "titulo": "Interferencias y ondas estacionarias",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "08-1",
+       "titulo": "Ondas estacionarias",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "09",
+     "titulo": "Óptica física (la luz)",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "09-1",
+       "titulo": "La luz: refracción, ángulo límite y espectro",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "titulo": "Óptica geométrica",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "10-1",
+       "titulo": "Óptica geométrica: lentes y espejos",
+       "disponible": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "titulo": "D · Física cuántica, nuclear y de partículas",
+   "bloque": "D",
+   "temas": [
+    {
+     "id": "12",
+     "titulo": "Física cuántica",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "12-1",
+       "titulo": "Cuerpo negro y efecto fotoeléctrico",
+       "disponible": true
+      },
+      {
+       "id": "12-2",
+       "titulo": "Dualidad onda-corpúsculo e incertidumbre",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "titulo": "Física nuclear y de partículas",
+     "estado": "nucleo",
+     "lecciones": [
+      {
+       "id": "13-1",
+       "titulo": "El núcleo y la radiactividad",
+       "disponible": true
+      },
+      {
+       "id": "13-2",
+       "titulo": "Energía nuclear: enlace, fisión, fusión e interacciones",
+       "disponible": true
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "titulo": "Relatividad (extra)",
+     "estado": "extra",
+     "aviso": "No se exige, salvo E = mc² (tema 13)",
+     "lecciones": [
+      {
+       "id": "11-1",
+       "titulo": "Relatividad: masa y energía",
+       "disponible": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

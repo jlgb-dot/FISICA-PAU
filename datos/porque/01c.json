@@ -1,0 +1,117 @@
+[
+ {
+  "id": "W-01c-01",
+  "tema": "01c",
+  "leccion": "01c-1",
+  "pregunta": "¿Por qué el rozamiento siempre se come energía?",
+  "etiquetas": [
+   "rozamiento",
+   "trabajo negativo",
+   "calor",
+   "energía mecánica"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Frota las manos: se calientan. La energía del movimiento no desaparece, se convierte en calor que ya no puedes recuperar para moverte. El rozamiento es eso: frotar."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El rozamiento dinámico apunta siempre al revés que el desplazamiento respecto a la superficie: $W_{F_r}=-F_r\\,d<0$. Por eso la energía mecánica baja: $\\Delta E_m=W_{F_r}<0$. La energía que falta se convierte en energía interna (calor) de las superficies."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Medido desde el suelo, a veces el rozamiento **sí** hace trabajo positivo: una caja sobre una cinta transportadora acelera gracias al rozamiento. Lo que siempre es negativo es el trabajo total del par de fuerzas de rozamiento (sobre la caja y sobre la cinta), que es lo que se disipa. En la PAU, con superficies fijas, es negativo."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-OrdTit-A-b",
+   "2026-OrdInc-A-b2"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-01c-02",
+  "tema": "01c",
+  "leccion": "01c-1",
+  "pregunta": "¿Por qué la normal no hace trabajo si empuja con tanta fuerza?",
+  "etiquetas": [
+   "normal",
+   "trabajo nulo",
+   "perpendicular"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Empujar una pared con todas tus fuerzas cansa, pero la pared no se mueve: no la has «trabajado». La normal empuja hacia fuera de la superficie, y el cuerpo se mueve a lo largo de ella: empuja de lado al movimiento, no a favor ni en contra."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La normal es perpendicular a la superficie y el desplazamiento va a lo largo de ella: $\\alpha=90°$ y $W=N\\,d\\cos90°=0$. Por eso no aparece en los balances de energía, aunque sí en el rozamiento ($F_r=\\mu N$)."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Es cierto si la superficie está quieta. En un ascensor que sube, la normal del suelo sobre ti sí hace trabajo positivo: tu desplazamiento tiene componente a lo largo de ella."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-ExtTit-A-b1"
+  ],
+  "figura": null,
+  "verificacion": null
+ },
+ {
+  "id": "W-01c-03",
+  "tema": "01c",
+  "leccion": "01c-1",
+  "pregunta": "¿Por qué la masa no importa para la velocidad al final de un tobogán?",
+  "etiquetas": [
+   "masa",
+   "velocidad",
+   "plano inclinado",
+   "simplificar"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Un adulto pesa más y la Tierra tira más de él, pero también cuesta más acelerarlo. Las dos cosas se compensan exactamente, así que llegan igual de rápido (si el rozamiento les afecta igual)."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "En el balance todos los términos llevan $m$: $\\tfrac12mv^2=mgh-\\mu mg\\cos\\alpha\\,d$. Al dividir por $m$: $v=\\sqrt{2gh(1-\\mu/\\tan\\alpha)}$. La masa se va."
+    },
+    {
+     "t": "p",
+     "texto": "Con números del tobogán de 2026: un niño de 15 kg o un adulto de 70 kg llegan a 4,71 m/s."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Se simplifica porque el peso y la normal (y con ella el rozamiento) son proporcionales a $m$. Con resistencia del aire, que no depende de la masa, el más pesado llegaría antes: por eso los ciclistas grandes bajan más rápido los puertos."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-OrdTit-A-b"
+  ],
+  "figura": null,
+  "verificacion": "verif/2026-OrdTit-A-b.py"
+ }
+]

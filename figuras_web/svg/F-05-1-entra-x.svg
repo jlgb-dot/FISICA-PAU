@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="F-05-1-entra-x-t F-05-1-entra-x-d" class="fig">
+<title id="F-05-1-entra-x-t">Espira que entra en un campo magnético entrante</title><desc id="F-05-1-entra-x-d">Una espira cuadrada se mueve hacia la derecha hacia una región con campo magnético entrante. Fuera del campo no hay corriente. Mientras entra, el flujo entrante aumenta y aparece una corriente antihoraria que crea un campo inducido saliente en su interior. Cuando está completamente dentro, la corriente es nula.</desc><defs><marker id="F-05-1-entra-x-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-entra-x-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-entra-x-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-entra-x-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-entra-x-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-entra-x-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-05-1-entra-x-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-05-1-entra-x-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-05-1-entra-x-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="300" y="90" width="240" height="200" class="fig-Bzona"/>
+<g opacity="0.7"><circle cx="317" cy="107" r="5" class="fig-Bmarca"/><path d="M313.9,103.9 L320.1,110.1 M320.1,103.9 L313.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="317" cy="141" r="5" class="fig-Bmarca"/><path d="M313.9,137.9 L320.1,144.1 M320.1,137.9 L313.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="317" cy="175" r="5" class="fig-Bmarca"/><path d="M313.9,171.9 L320.1,178.1 M320.1,171.9 L313.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="317" cy="209" r="5" class="fig-Bmarca"/><path d="M313.9,205.9 L320.1,212.1 M320.1,205.9 L313.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="317" cy="243" r="5" class="fig-Bmarca"/><path d="M313.9,239.9 L320.1,246.1 M320.1,239.9 L313.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="317" cy="277" r="5" class="fig-Bmarca"/><path d="M313.9,273.9 L320.1,280.1 M320.1,273.9 L313.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="107" r="5" class="fig-Bmarca"/><path d="M347.9,103.9 L354.1,110.1 M354.1,103.9 L347.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="141" r="5" class="fig-Bmarca"/><path d="M347.9,137.9 L354.1,144.1 M354.1,137.9 L347.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="175" r="5" class="fig-Bmarca"/><path d="M347.9,171.9 L354.1,178.1 M354.1,171.9 L347.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="209" r="5" class="fig-Bmarca"/><path d="M347.9,205.9 L354.1,212.1 M354.1,205.9 L347.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="243" r="5" class="fig-Bmarca"/><path d="M347.9,239.9 L354.1,246.1 M354.1,239.9 L347.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="351" cy="277" r="5" class="fig-Bmarca"/><path d="M347.9,273.9 L354.1,280.1 M354.1,273.9 L347.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="107" r="5" class="fig-Bmarca"/><path d="M381.9,103.9 L388.1,110.1 M388.1,103.9 L381.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="141" r="5" class="fig-Bmarca"/><path d="M381.9,137.9 L388.1,144.1 M388.1,137.9 L381.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="175" r="5" class="fig-Bmarca"/><path d="M381.9,171.9 L388.1,178.1 M388.1,171.9 L381.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="209" r="5" class="fig-Bmarca"/><path d="M381.9,205.9 L388.1,212.1 M388.1,205.9 L381.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="243" r="5" class="fig-Bmarca"/><path d="M381.9,239.9 L388.1,246.1 M388.1,239.9 L381.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="385" cy="277" r="5" class="fig-Bmarca"/><path d="M381.9,273.9 L388.1,280.1 M388.1,273.9 L381.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="107" r="5" class="fig-Bmarca"/><path d="M415.9,103.9 L422.1,110.1 M422.1,103.9 L415.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="141" r="5" class="fig-Bmarca"/><path d="M415.9,137.9 L422.1,144.1 M422.1,137.9 L415.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="175" r="5" class="fig-Bmarca"/><path d="M415.9,171.9 L422.1,178.1 M422.1,171.9 L415.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="209" r="5" class="fig-Bmarca"/><path d="M415.9,205.9 L422.1,212.1 M422.1,205.9 L415.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="243" r="5" class="fig-Bmarca"/><path d="M415.9,239.9 L422.1,246.1 M422.1,239.9 L415.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="419" cy="277" r="5" class="fig-Bmarca"/><path d="M415.9,273.9 L422.1,280.1 M422.1,273.9 L415.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="107" r="5" class="fig-Bmarca"/><path d="M449.9,103.9 L456.1,110.1 M456.1,103.9 L449.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="141" r="5" class="fig-Bmarca"/><path d="M449.9,137.9 L456.1,144.1 M456.1,137.9 L449.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="175" r="5" class="fig-Bmarca"/><path d="M449.9,171.9 L456.1,178.1 M456.1,171.9 L449.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="209" r="5" class="fig-Bmarca"/><path d="M449.9,205.9 L456.1,212.1 M456.1,205.9 L449.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="243" r="5" class="fig-Bmarca"/><path d="M449.9,239.9 L456.1,246.1 M456.1,239.9 L449.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="453" cy="277" r="5" class="fig-Bmarca"/><path d="M449.9,273.9 L456.1,280.1 M456.1,273.9 L449.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="107" r="5" class="fig-Bmarca"/><path d="M483.9,103.9 L490.1,110.1 M490.1,103.9 L483.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="141" r="5" class="fig-Bmarca"/><path d="M483.9,137.9 L490.1,144.1 M490.1,137.9 L483.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="175" r="5" class="fig-Bmarca"/><path d="M483.9,171.9 L490.1,178.1 M490.1,171.9 L483.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="209" r="5" class="fig-Bmarca"/><path d="M483.9,205.9 L490.1,212.1 M490.1,205.9 L483.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="243" r="5" class="fig-Bmarca"/><path d="M483.9,239.9 L490.1,246.1 M490.1,239.9 L483.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="487" cy="277" r="5" class="fig-Bmarca"/><path d="M483.9,273.9 L490.1,280.1 M490.1,273.9 L483.9,280.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="107" r="5" class="fig-Bmarca"/><path d="M517.9,103.9 L524.1,110.1 M524.1,103.9 L517.9,110.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="141" r="5" class="fig-Bmarca"/><path d="M517.9,137.9 L524.1,144.1 M524.1,137.9 L517.9,144.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="175" r="5" class="fig-Bmarca"/><path d="M517.9,171.9 L524.1,178.1 M524.1,171.9 L517.9,178.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="209" r="5" class="fig-Bmarca"/><path d="M517.9,205.9 L524.1,212.1 M524.1,205.9 L517.9,212.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="243" r="5" class="fig-Bmarca"/><path d="M517.9,239.9 L524.1,246.1 M524.1,239.9 L517.9,246.1" class="fig-Bmarca"/></g>
+<g opacity="0.7"><circle cx="521" cy="277" r="5" class="fig-Bmarca"/><path d="M517.9,273.9 L524.1,280.1 M524.1,273.9 L517.9,280.1" class="fig-Bmarca"/></g>
+<g class="fig-etq-B"><text x="520.0" y="78.0" class="fig-texto fig-etq-B">B</text><path d="M520.0,63.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="514.0" y="78.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">⊗ entrante</text>
+<rect x="50" y="140" width="100" height="100" class="fig-espira"/>
+<text x="100.0" y="322.0" class="fig-texto fig-halo" text-anchor="middle">fuera: I = 0</text>
+<rect x="250" y="140" width="100" height="100" class="fig-espira"/>
+<text x="300.0" y="322.0" class="fig-texto fig-halo" text-anchor="middle">entrando: I ≠ 0</text>
+<line x1="330.0" y1="128.0" x2="270.0" y2="128.0" class="vec vec-I " marker-end="url(#F-05-1-entra-x-I)" />
+<line x1="238.0" y1="160.0" x2="238.0" y2="220.0" class="vec vec-I " marker-end="url(#F-05-1-entra-x-I)" />
+<line x1="270.0" y1="252.0" x2="330.0" y2="252.0" class="vec vec-I " marker-end="url(#F-05-1-entra-x-I)" />
+<line x1="362.0" y1="220.0" x2="362.0" y2="160.0" class="vec vec-I " marker-end="url(#F-05-1-entra-x-I)" />
+<g class="fig-etq-I"><text x="220.0" y="170.0" class="fig-texto fig-etq-I">I</text></g>
+<circle cx="322" cy="190" r="11" class="fig-Bmarca"/><circle cx="322" cy="190" r="3.3" class="fig-Bmarca-punto"/>
+<rect x="420" y="140" width="100" height="100" class="fig-espira"/>
+<text x="470.0" y="322.0" class="fig-texto fig-halo" text-anchor="middle">dentro: I = 0</text>
+<line x1="50.0" y1="360.0" x2="130.0" y2="360.0" class="vec vec-vel " marker-end="url(#F-05-1-entra-x-vel)" />
+<g class="fig-etq-vel"><text x="136.0" y="368.0" class="fig-texto fig-etq-vel">v</text><path d="M136.0,353.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="170.0" y="366.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">(toda la espira se mueve hacia la derecha)</text>
+<text x="20.0" y="30.0" class="fig-nota fig-halo" text-anchor="start">Entrando: el flujo entrante crece → B inducido saliente (⊙, dentro de la espira)</text>
+<text x="20.0" y="48.0" class="fig-nota fig-halo" text-anchor="start">→ corriente en sentido antihorario.</text>
+<text x="20.0" y="405.0" class="fig-nota fig-halo" text-anchor="start">Dentro del todo, el flujo no cambia: no hay corriente aunque la espira se mueva.</text></svg>

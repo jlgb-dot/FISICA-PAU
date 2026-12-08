@@ -1,0 +1,434 @@
+{
+ "id": "03-1",
+ "tema": "03",
+ "bloque": "B",
+ "titulo": "Campo eléctrico: cargas, campo y potencial",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato03campelectrico, págs. [134]-[193] (Coulomb, campo, superposición, energía potencial y potencial, relación campo-potencial, campo uniforme y movimiento de cargas; Gauss y condensadores como ampliación)",
+ "duracion_min": 60,
+ "prerrequisitos": [
+  "02-2"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Ley de Coulomb y principio de superposición (como máximo, dos cargas sobre una tercera)",
+   "Campo y potencial de cargas puntuales; energía potencial y trabajo, con su signo",
+   "Relación campo-potencial en una dimensión (sin gradiente)",
+   "Movimiento de una carga en un campo eléctrico (uniforme o no) y velocidad adquirida por una diferencia de potencial (**se deduce siempre**)"
+  ],
+  "no_se_exige": [
+   "Teorema de Gauss y sus aplicaciones",
+   "Capacidad de un condensador",
+   "Gradiente del potencial",
+   "Distribuciones de más de dos cargas en los problemas"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Una carga modifica el espacio a su alrededor: crea un **campo** (fuerza por unidad de carga, vector) y un **potencial** (energía por unidad de carga, escalar). Con dos cargas, los campos se suman como flechas y los potenciales como números con signo."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Es el campo gravitatorio con dos cambios: hay masas «positivas» y «negativas» (las cargas) y la constante es $10^{20}$ veces mayor. El potencial es como la **altura de un terreno**: una carga positiva suelta «rueda cuesta abajo», hacia potenciales menores, y el campo es la flecha que marca la pendiente."
+    }
+   ],
+   "donde_falla": "La gravedad siempre atrae; la fuerza eléctrica atrae o repele. Y una carga negativa «rueda cuesta arriba» en potencial: la analogía de la altura solo vale tal cual para cargas positivas.",
+   "figura": "F-03-1-lineas"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Problemas con **dos cargas como máximo** actuando sobre una tercera, con especial atención a los **vectores**. Trabajo en el desplazamiento de una carga en presencia de otras. Relación campo-potencial **solo en una dimensión**. Se deduce siempre la **velocidad de una carga acelerada o frenada por una diferencia de potencial** (§4.2)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Ley de Coulomb.** Dos cargas puntuales se atraen (signos opuestos) o se repelen (mismo signo):"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec F=k\\frac{Qq}{r^2}\\,\\vec u_r\\qquad F=k\\frac{|Q|\\,|q|}{r^2}",
+    "simbolos": [
+     {
+      "s": "k",
+      "que": "constante de Coulomb en el vacío, $9\\cdot10^9$",
+      "unidad": "N m² C⁻²"
+     },
+     {
+      "s": "\\vec u_r",
+      "que": "unitario de la carga que ejerce la fuerza hacia la que la sufre",
+      "unidad": "—"
+     },
+     {
+      "s": "r",
+      "que": "distancia entre las cargas",
+      "unidad": "m"
+     }
+    ],
+    "lectura": "Prefijos: μC = 10⁻⁶ C, nC = 10⁻⁹ C, pC = 10⁻¹² C."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Campo eléctrico.** Fuerza por unidad de carga **positiva** (carga testigo): $\\vec E=\\vec F/q$, en N/C = V/m. El de una carga puntual sale de ella si es positiva y entra si es negativa:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec E=k\\frac{Q}{r^2}\\,\\vec u_r\\qquad \\vec F=q\\,\\vec E",
+    "simbolos": [
+     {
+      "s": "\\vec E",
+      "que": "campo eléctrico",
+      "unidad": "N C⁻¹"
+     }
+    ],
+    "lectura": "Si q < 0, la fuerza va en sentido contrario al campo."
+   },
+   {
+    "t": "figura",
+    "ref": "F-03-1-lineas"
+   },
+   {
+    "t": "p",
+    "texto": "**Superposición:** con dos cargas, $\\vec E=\\vec E_1+\\vec E_2$ (suma de vectores: dibuja cada uno, descompón y suma componentes)."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Energía potencial y potencial.** La fuerza eléctrica es central y conservativa: tiene energía potencial (origen en el infinito)."
+   },
+   {
+    "t": "formula",
+    "latex": "E_p=k\\frac{Qq}{r}\\qquad V=k\\frac{Q}{r}\\qquad E_p=qV\\qquad W_{A\\to B}=-\\Delta E_p=-q\\,(V_B-V_A)",
+    "simbolos": [
+     {
+      "s": "E_p",
+      "que": "energía potencial (con signo)",
+      "unidad": "J"
+     },
+     {
+      "s": "V",
+      "que": "potencial (con signo)",
+      "unidad": "V = J/C"
+     },
+     {
+      "s": "W_{A\\to B}",
+      "que": "trabajo del campo",
+      "unidad": "J"
+     }
+    ]
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Rasgo",
+     "Campo $\\vec E$",
+     "Potencial $V$"
+    ],
+    "filas": [
+     [
+      "Tipo",
+      "vector",
+      "escalar"
+     ],
+     [
+      "Con dos cargas",
+      "suma de vectores",
+      "suma de números con signo"
+     ],
+     [
+      "Cargas en la fórmula",
+      "en valor absoluto para el módulo",
+      "con su signo"
+     ],
+     [
+      "Depende de la distancia",
+      "$1/r^2$",
+      "$1/r$"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**4. Relación campo-potencial (1D).** $E=-\\dfrac{dV}{dx}$: el campo apunta **hacia potenciales decrecientes**. Las superficies equipotenciales son perpendiculares a las líneas de campo. En un campo uniforme, $|\\Delta V|=E\\,d$."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Movimiento de cargas.** Una carga positiva libre va hacia potenciales menores; una negativa, hacia potenciales mayores; en los dos casos su energía potencial disminuye y la cinética aumenta. Desde el reposo (deducción obligatoria):"
+   },
+   {
+    "t": "formula",
+    "latex": "W=-q\\,\\Delta V=\\Delta E_c\\ \\Rightarrow\\ |q|\\,|\\Delta V|=\\tfrac12mv^2\\ \\Rightarrow\\ v=\\sqrt{\\frac{2|q|\\,|\\Delta V|}{m}}"
+   },
+   {
+    "t": "p",
+    "texto": "Entre dos placas paralelas el campo es **uniforme** ($E=\\Delta V/d$): la fuerza es constante y la carga hace un MRUA o un tiro horizontal (el peso se desprecia con electrones y protones). 1 eV es la energía que gana un electrón al atravesar 1 V: $1{,}6\\cdot10^{-19}$ J."
+   },
+   {
+    "t": "figura",
+    "ref": "F-03-1-placas"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "El **teorema de Gauss** (útil para saber por qué el campo dentro de un conductor es nulo o por qué entre placas es uniforme) y la **capacidad** de un condensador. Si aparece «condensador», úsalo solo como fuente de campo uniforme."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Sentido del campo",
+    "texto": "**«Carga testigo positiva»**: dibuja $\\vec E$ como la fuerza sobre una carga + puesta en el punto (huye de las +, va hacia las −)."
+   },
+   {
+    "para": "Campo y potencial",
+    "texto": "**«El campo baja la cuesta»**: $\\vec E$ apunta hacia donde $V$ disminuye."
+   },
+   {
+    "para": "Signos",
+    "texto": "**«Módulos en valor absoluto, potenciales con su signo»**."
+   },
+   {
+    "para": "Superposición",
+    "texto": "**«Flechas con flechas, números con números»**: $\\vec E$ se suma como vector; $V$ y $E_p$, como escalares."
+   },
+   {
+    "para": "Velocidad por ΔV",
+    "texto": "**«Carga por voltios, energía cinética»**: $|q\\Delta V|=\\tfrac12mv^2$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Campo gravitatorio ↔ campo eléctrico",
+    "cabecera": [
+     "Rasgo",
+     "Gravitatorio",
+     "Eléctrico",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Fuente",
+      "masa $M$",
+      "carga $Q$",
+      "La carga puede ser negativa"
+     ],
+     [
+      "Fuerza",
+      "$G\\frac{Mm}{r^2}$, siempre atractiva",
+      "$k\\frac{|Q||q|}{r^2}$, atrae o repele",
+      "—"
+     ],
+     [
+      "Constante",
+      "$G=6{,}67\\cdot10^{-11}$",
+      "$k=9\\cdot10^9$ (depende del medio)",
+      "$k$ cambia con el medio; $G$ es universal"
+     ],
+     [
+      "Campo",
+      "$\\vec g=-G\\frac{M}{r^2}\\vec u_r$",
+      "$\\vec E=k\\frac{Q}{r^2}\\vec u_r$",
+      "Signo: $\\vec g$ siempre hacia la masa"
+     ],
+     [
+      "Potencial",
+      "$V=-G\\frac{M}{r}$, siempre negativo",
+      "$V=k\\frac{Q}{r}$, con el signo de $Q$",
+      "—"
+     ],
+     [
+      "Conservativo",
+      "sí",
+      "sí (electrostático)",
+      "—"
+     ],
+     [
+      "Apantallamiento",
+      "imposible",
+      "posible (jaula de Faraday)",
+      "—"
+     ]
+    ],
+    "donde_falla": "Las ecuaciones tienen la misma forma, pero la gravedad solo atrae y no se puede apantallar; por eso domina a gran escala aunque sea muchísimo más débil."
+   }
+  ],
+  "deducciones": [
+   "vdv"
+  ],
+  "errores": [
+   {
+    "error": "Sumar los módulos de dos campos sin mirar su dirección.",
+    "coste": "el resultado",
+    "como_evitarlo": "Dibuja cada vector en el esquema y suma por componentes."
+   },
+   {
+    "error": "Poner las cargas en valor absoluto en el potencial (o con signo en el módulo del campo).",
+    "coste": "el resultado",
+    "como_evitarlo": "«Módulos en valor absoluto, potenciales con su signo»."
+   },
+   {
+    "error": "Olvidar que la fuerza sobre una carga negativa va al revés que el campo.",
+    "coste": "el sentido y los puntos del vector",
+    "como_evitarlo": "$\\vec F=q\\vec E$: escribe el signo de $q$."
+   },
+   {
+    "error": "Invertir el orden en $W_{A\\to B}=-q(V_B-V_A)$.",
+    "coste": "el signo del trabajo",
+    "como_evitarlo": "«Final menos inicial» dentro del paréntesis y signo menos delante."
+   },
+   {
+    "error": "Escribir μC como 10⁻³ C.",
+    "coste": "−0,1 (prefijo) o el resultado",
+    "como_evitarlo": "μ = micro = 10⁻⁶."
+   },
+   {
+    "error": "Poner flecha al potencial o a la energía (o quitársela al campo).",
+    "coste": "−0,1",
+    "como_evitarlo": "Campo y fuerza, vectores; potencial, energía y trabajo, escalares."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-03-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-03-1-02",
+    "nivel": 2,
+    "nota": "Es el problema del **modelo oficial 26-27**, con sus criterios de corrección."
+   },
+   {
+    "ref": "2026-ExtTit-B-b2",
+    "nivel": 2
+   },
+   {
+    "ref": "2025-TitA-B-b2",
+    "nivel": 2
+   },
+   {
+    "ref": "2025-Sup2A-B-b2",
+    "nivel": 3
+   },
+   {
+    "ref": "P-03-1-03",
+    "nivel": 3
+   },
+   {
+    "ref": "P-03-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-03-1-01"
+   },
+   {
+    "ref": "2026-OrdTit-B-a2"
+   }
+  ],
+  "porque": [
+   "W-03-01",
+   "W-03-02",
+   "W-03-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-03-1-01",
+    "enunciado": "Si la distancia entre dos cargas se duplica, la fuerza entre ellas…",
+    "opciones": [
+     "se duplica",
+     "se reduce a la mitad",
+     "se reduce a la cuarta parte",
+     "no cambia"
+    ],
+    "correcta": 2,
+    "explicacion": "Coulomb: $F\\propto1/r^2$."
+   },
+   {
+    "id": "T-03-1-02",
+    "enunciado": "Sobre un electrón, la fuerza eléctrica tiene…",
+    "opciones": [
+     "el sentido del campo",
+     "sentido opuesto al campo",
+     "dirección perpendicular al campo",
+     "siempre sentido hacia el origen"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\vec F=q\\vec E$ con $q<0$."
+   },
+   {
+    "id": "T-03-1-03",
+    "enunciado": "Dos cargas de +2 μC y −2 μC. En el punto medio del segmento que las une…",
+    "opciones": [
+     "E = 0 y V = 0",
+     "E ≠ 0 y V = 0",
+     "E = 0 y V ≠ 0",
+     "E ≠ 0 y V ≠ 0"
+    ],
+    "correcta": 1,
+    "explicacion": "Los campos apuntan los dos hacia la negativa (se suman); los potenciales son opuestos (se cancelan)."
+   },
+   {
+    "id": "T-03-1-04",
+    "enunciado": "Una carga positiva se deja libre en un campo eléctrico. Se moverá hacia…",
+    "opciones": [
+     "potenciales mayores",
+     "potenciales menores",
+     "donde el campo es nulo",
+     "no se mueve"
+    ],
+    "correcta": 1,
+    "explicacion": "El campo apunta hacia potenciales decrecientes y la fuerza sobre una carga + va en su sentido."
+   },
+   {
+    "id": "T-03-1-05",
+    "enunciado": "El trabajo del campo al llevar una carga entre dos puntos de la misma superficie equipotencial es…",
+    "opciones": [
+     "positivo",
+     "negativo",
+     "nulo",
+     "depende del camino"
+    ],
+    "correcta": 2,
+    "explicacion": "$W=-q\\Delta V=0$; y no depende del camino por ser conservativo."
+   },
+   {
+    "id": "T-03-1-06",
+    "enunciado": "Un protón y un electrón se aceleran desde el reposo con la misma diferencia de potencial. Al final…",
+    "opciones": [
+     "tienen la misma velocidad",
+     "tienen la misma energía cinética",
+     "el protón tiene más energía",
+     "el electrón tiene más energía"
+    ],
+    "correcta": 1,
+    "explicacion": "$E_c=|q|\\Delta V$, igual carga en valor absoluto. El electrón, con menos masa, va mucho más rápido."
+   },
+   {
+    "id": "T-03-1-07",
+    "enunciado": "La unidad V/m equivale a…",
+    "opciones": [
+     "J/C",
+     "N/C",
+     "C/N",
+     "N·m"
+    ],
+    "correcta": 1,
+    "explicacion": "1 V/m = 1 (J/C)/m = 1 N/C."
+   }
+  ]
+ }
+}

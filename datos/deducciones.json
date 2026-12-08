@@ -1,0 +1,519 @@
+[
+ {
+  "id": "vorb",
+  "nombre": "Velocidad orbital",
+  "tema": "02",
+  "estado": "lista",
+  "cuando": "Satélite o planeta en órbita circular: velocidad, periodo, energía.",
+  "definicion": "Velocidad con la que un cuerpo describe una órbita circular de radio $r$ alrededor de una masa $M$.",
+  "pasos": [
+   {
+    "texto": "**Fuerza.** La única fuerza sobre el satélite es la gravitatoria, dirigida al centro: hace de **fuerza centrípeta**.",
+    "latex": "F_g=m\\,a_n",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Igualo** la ley de gravitación con $m\\,v^2/r$.",
+    "latex": "G\\frac{Mm}{r^2}=m\\frac{v^2}{r}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo.** La masa del satélite se simplifica; $r$ es la distancia al **centro**: $r=R+h$.",
+    "latex": "v_{orb}=\\sqrt{\\frac{GM}{r}}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "v_{orb}=\\sqrt{\\frac{GM}{r}}",
+  "mnemotecnia": "**«Gravedad = centrípeta».** Y la lectura: **más lejos, más lento** ($v\\propto1/\\sqrt r$); la masa del satélite no importa.",
+  "puntos_tipicos": "0,25 planteamiento ($F_g=ma_n$) · 0,25 despeje · el resto, sustitución y resultado",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Usar la altura $h$ en lugar de $r=R+h$.",
+   "Usar $g=9{,}8$ m/s² a cualquier altura.",
+   "Escribirla sin deducir: se pierden los puntos del planteamiento."
+  ],
+  "comprobacion": "Órbita rasante: $7{,}91$ km/s; geoestacionaria: $3{,}07$ km/s.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "Torb",
+  "nombre": "Periodo orbital",
+  "tema": "02",
+  "estado": "lista",
+  "cuando": "Tiempo de una vuelta; vueltas al día; órbita geoestacionaria.",
+  "definicion": "Tiempo que tarda un cuerpo en dar una vuelta completa a su órbita circular.",
+  "pasos": [
+   {
+    "texto": "**Movimiento circular uniforme:** una vuelta mide $2\\pi r$ y se recorre a velocidad constante.",
+    "latex": "T=\\frac{2\\pi r}{v}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Sustituyo** la velocidad orbital, deducida antes con $F_g=ma_n$.",
+    "latex": "v=\\sqrt{\\frac{GM}{r}}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Simplifico.**",
+    "latex": "T=2\\pi\\sqrt{\\frac{r^3}{GM}}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "T=2\\pi\\sqrt{\\frac{r^3}{GM}}",
+  "mnemotecnia": "**«Una vuelta entre lo que corre»**: $T=\\dfrac{2\\pi r}{v}$. Si te piden vueltas al día: $n=\\dfrac{86\\,400\\ \\text{s}}{T}$.",
+  "puntos_tipicos": "0,25 relación con la velocidad · 0,25 deducción de $v$ · 0,25 expresión final (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Dejar las horas o los días sin pasar a segundos.",
+   "No deducir la velocidad orbital que se usa.",
+   "Confundir periodo con frecuencia."
+  ],
+  "comprobacion": "Estación Espacial ($h=400$ km): $T\\approx92{,}4$ min. Con $T=24$ h sale $r=4{,}23\\cdot10^{7}$ m (geoestacionaria).",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "kepler3",
+  "nombre": "3.ª ley de Kepler",
+  "tema": "02",
+  "estado": "lista",
+  "cuando": "Relacionar periodos y radios de dos satélites del mismo astro; masa de un planeta o una estrella.",
+  "definicion": "Para órbitas alrededor de un mismo astro, el cuadrado del periodo es proporcional al cubo del radio orbital.",
+  "pasos": [
+   {
+    "texto": "**Fuerza centrípeta** con la velocidad escrita como $v=2\\pi r/T$:",
+    "latex": "G\\frac{Mm}{r^2}=m\\frac{v^2}{r}=m\\frac{4\\pi^2 r}{T^2}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo** $T^2$:",
+    "latex": "T^2=\\frac{4\\pi^2}{GM}\\,r^3",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Lectura:** la constante $4\\pi^2/GM$ solo depende del astro central, así que para dos satélites del mismo astro:",
+    "latex": "\\frac{T_1^2}{r_1^3}=\\frac{T_2^2}{r_2^3}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "T^2=\\frac{4\\pi^2}{GM}\\,r^3",
+  "mnemotecnia": "**«Tiempo al cuadrado, radio al cubo».** Si el radio se duplica, el periodo se multiplica por $2\\sqrt2\\approx2{,}83$.",
+  "puntos_tipicos": "0,25 planteamiento · 0,25 expresión · 0,25 aplicación a la comparación (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Comparar satélites de astros distintos con la misma constante.",
+   "Usar $T^2\\propto r^2$ o $T\\propto r^3$.",
+   "Aplicarla sin deducirla."
+  ],
+  "comprobacion": "Con $r=3{,}84\\cdot10^8$ m sale el periodo de la Luna: $27{,}4$ días.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "Emorb",
+  "nombre": "Energía mecánica en órbita circular",
+  "tema": "02",
+  "estado": "lista",
+  "cuando": "Energía de un satélite, energía para ponerlo en órbita o cambiarlo de órbita.",
+  "definicion": "Suma de la energía cinética y la potencial de un satélite en órbita circular de radio $r$.",
+  "pasos": [
+   {
+    "texto": "**Suma** de energías, con el origen de $E_p$ en el infinito:",
+    "latex": "E_m=\\tfrac12 m v^2-G\\frac{Mm}{r}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Sustituyo** $v^2=GM/r$ (de $F_g=ma_n$):",
+    "latex": "E_c=\\tfrac12 m\\frac{GM}{r}=\\frac{GMm}{2r}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Sumo:**",
+    "latex": "E_m=\\frac{GMm}{2r}-\\frac{GMm}{r}=-\\frac{GMm}{2r}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "E_m=-\\frac{GMm}{2r}=\\frac{E_p}{2}=-E_c",
+  "mnemotecnia": "**«Mitad y al revés»**: $E_m=E_p/2=-E_c$. Negativa = **ligado**.",
+  "puntos_tipicos": "0,25 expresión de la energía mecánica deducida · 0,5 sustitución y cálculo (modelo 26-27, A b2)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Perder el signo negativo.",
+   "Usar una velocidad que no es la orbital.",
+   "Calcular la energía para cambiar de órbita como diferencia de $E_p$ en lugar de $E_m$."
+  ],
+  "comprobacion": "Satélite de 1000 kg a $1{,}6\\cdot10^4$ km de altura (2025, titular A): $E_m=-8{,}92\\cdot10^9$ J.",
+  "verificacion": "verif/2025-TitA-A-b2.py"
+ },
+ {
+  "id": "vesc",
+  "nombre": "Velocidad de escape",
+  "tema": "02",
+  "estado": "lista",
+  "cuando": "Escapar de un planeta o desde una órbita; lanzar un cuerpo «hasta el infinito».",
+  "definicion": "Velocidad mínima que hay que comunicar a un cuerpo en la superficie de un planeta para que escape de su atracción, es decir, para que llegue al infinito con velocidad nula.",
+  "pasos": [
+   {
+    "texto": "**Definición.** Velocidad mínima para llegar al infinito con velocidad nula.",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Principio.** Solo actúa la gravedad (conservativa): la energía mecánica se conserva entre la superficie (radio $R$) y el infinito.",
+    "latex": "E_{c,R}+E_{p,R}=E_{c,\\infty}+E_{p,\\infty}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Sustituyo.** En el infinito llega con lo justo: $v=0$ y $E_p=0$.",
+    "latex": "\\tfrac12 m v_e^2-G\\frac{Mm}{R}=0+0",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo.** La masa del cuerpo se simplifica.",
+    "latex": "v_e=\\sqrt{\\frac{2GM}{R}}\\;\\left(=\\sqrt{2g_0R}\\right)",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "v_e=\\sqrt{\\frac{2GM}{R}}",
+  "mnemotecnia": "**«Para escapar, energía cero».** Y si ya sabes la orbital: **escape = órbita × √2** (en el mismo radio, $v_e=\\sqrt2\\,v_{orb}$).",
+  "puntos_tipicos": "0,25 definición · 0,5 aplicación del principio de conservación y resolución · 0,25 expresión final",
+  "puntos_fuente": "oficial",
+  "errores": [
+   "Confundirla con la velocidad orbital (falta el 2).",
+   "Usar el radio del planeta cuando el cuerpo sale desde una órbita (entonces es $r=R+h$).",
+   "Decir que depende de la masa del cohete: se simplifica.",
+   "Escribirla sin deducir: se pierden los puntos del planteamiento."
+  ],
+  "comprobacion": "Tierra con datos de examen: $v_e=1{,}12\\cdot10^{4}$ m/s ≈ 11,2 km/s, y $v_e/v_{orb,rasante}=1{,}414=\\sqrt2$.",
+  "verificacion": "verif/deduccion_vesc.py"
+ },
+ {
+  "id": "vdv",
+  "nombre": "Velocidad de una carga acelerada o frenada por una diferencia de potencial",
+  "tema": "03",
+  "estado": "lista",
+  "cuando": "Partícula acelerada desde el reposo (antes de entrar en un campo magnético), potencial de frenado en el efecto fotoeléctrico, De Broglie.",
+  "definicion": "Velocidad que adquiere una carga $q$ de masa $m$ al atravesar una diferencia de potencial $\\Delta V$ partiendo del reposo.",
+  "pasos": [
+   {
+    "texto": "**Principio.** Solo actúa la fuerza eléctrica, que es conservativa: el trabajo del campo se convierte en energía cinética.",
+    "latex": "W=-\\Delta E_p=-q\\,\\Delta V=\\Delta E_c",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Desde el reposo**, en valor absoluto:",
+    "latex": "|q|\\,|\\Delta V|=\\tfrac12 m v^2",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo:**",
+    "latex": "v=\\sqrt{\\frac{2|q|\\,|\\Delta V|}{m}}"
+   },
+   {
+    "texto": "**Frenado** (fotoeléctrico): la energía cinética máxima se anula con el potencial de frenado.",
+    "latex": "e\\,V_0=E_{c,\\max}"
+   }
+  ],
+  "resultado": "v=\\sqrt{\\frac{2|q|\\,\\Delta V}{m}}",
+  "mnemotecnia": "**«Carga por voltios, energía cinética»**: $q\\Delta V=\\tfrac12 mv^2$. Un electrón que cae por 1 V gana 1 eV.",
+  "puntos_tipicos": "0,5 cálculo de la velocidad (modelo 26-27, B b2): planteamiento energético y resultado",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Usar $e$ para una partícula alfa (su carga es $2e$).",
+   "Dejar los kV sin pasar a V.",
+   "No razonar el signo: las cargas positivas se aceleran hacia potenciales menores y las negativas hacia mayores."
+  ],
+  "comprobacion": "Partícula alfa del modelo 26-27 con 5000 V: $v=6{,}91\\cdot10^{5}$ m/s. Electrón con 100 V: $5{,}93\\cdot10^{6}$ m/s.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "radioB",
+  "nombre": "Radio de giro de una carga en un campo magnético",
+  "tema": "04",
+  "estado": "lista",
+  "cuando": "Carga que entra perpendicular a un campo magnético uniforme: radio, periodo, espectrómetro.",
+  "definicion": "Radio de la circunferencia que describe una carga $q$ con velocidad $\\vec v\\perp\\vec B$.",
+  "pasos": [
+   {
+    "texto": "**Fuerza de Lorentz** perpendicular a $\\vec v$: no cambia el módulo de la velocidad, solo su dirección → movimiento circular uniforme.",
+    "latex": "\\vec F=q\\,\\vec v\\times\\vec B,\\quad F=|q|vB",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Fuerza centrípeta:**",
+    "latex": "|q|\\,v\\,B=m\\frac{v^2}{R}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo:**",
+    "latex": "R=\\frac{m\\,v}{|q|\\,B}\\qquad T=\\frac{2\\pi R}{v}=\\frac{2\\pi m}{|q|B}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "R=\\frac{mv}{|q|B}",
+  "mnemotecnia": "**«m-v arriba, q-B abajo»**. Más masa o más velocidad, círculo más grande; más carga o más campo, más cerrado. El periodo no depende de $v$.",
+  "puntos_tipicos": "0,75 cálculo del radio (modelo 26-27, B b2): planteamiento 0,25 · despeje 0,25 · resultado 0,25 (reparto estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Aplicarla si $\\vec v$ no es perpendicular a $\\vec B$.",
+   "Equivocar el sentido de giro de una carga negativa.",
+   "Decir que la fuerza magnética hace trabajo: es nulo."
+  ],
+  "comprobacion": "Partícula alfa del modelo 26-27 (5000 V y 0,25 T): $R=0{,}0579$ m.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "FL",
+  "nombre": "Fuerza por unidad de longitud entre hilos",
+  "tema": "04",
+  "estado": "lista",
+  "cuando": "Dos conductores rectilíneos y paralelos: módulo, sentido, si se atraen o se repelen.",
+  "definicion": "Fuerza que ejerce un conductor rectilíneo indefinido sobre cada metro de otro paralelo a distancia $d$.",
+  "pasos": [
+   {
+    "texto": "**Campo del hilo 1** en el hilo 2 (se aplica sin deducirla, Directrices):",
+    "latex": "B_1=\\frac{\\mu_0 I_1}{2\\pi d}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Fuerza sobre un tramo** $L$ del hilo 2; $\\vec L\\perp\\vec B_1$:",
+    "latex": "F=I_2\\,L\\,B_1",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Divido por** $L$. Sentido por la regla de la mano derecha: corrientes en el mismo sentido se **atraen**; en sentidos opuestos se **repelen**.",
+    "latex": "\\frac{F}{L}=\\frac{\\mu_0 I_1 I_2}{2\\pi d}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "\\frac{F}{L}=\\frac{\\mu_0 I_1 I_2}{2\\pi d}",
+  "mnemotecnia": "**«Corrientes amigas se atraen»** (al revés que las cargas). Truco: $\\mu_0/2\\pi=2\\cdot10^{-7}$ T m A⁻¹.",
+  "puntos_tipicos": "0,25 campo del primer hilo · 0,25 fuerza sobre el segundo · 0,25 expresión y sentido (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Dejar $d$ en cm.",
+   "Equivocar si se atraen o se repelen.",
+   "Olvidar que la fuerza sobre cada hilo tiene el mismo módulo (acción y reacción)."
+  ],
+  "comprobacion": "Dos hilos con 1 A a 1 m: $F/L=2{,}0\\cdot10^{-7}$ N/m (la antigua definición del amperio).",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "vmax",
+  "nombre": "Velocidad máxima de vibración",
+  "tema": "06",
+  "estado": "lista",
+  "cuando": "MAS (muelle, péndulo) y puntos de una onda: velocidad máxima, dónde se alcanza.",
+  "definicion": "Máximo de la velocidad de una partícula que vibra con un movimiento armónico simple.",
+  "pasos": [
+   {
+    "texto": "**Ecuación del MAS:**",
+    "latex": "x(t)=A\\sin(\\omega t+\\varphi_0)"
+   },
+   {
+    "texto": "**Derivo:**",
+    "latex": "v(t)=\\frac{dx}{dt}=A\\omega\\cos(\\omega t+\\varphi_0)",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Máximo** cuando $|\\cos|=1$, es decir, en el centro ($x=0$):",
+    "latex": "v_{\\max}=A\\,\\omega",
+    "puntos": 0.25
+   },
+   {
+    "texto": "Comprobación energética: $\\tfrac12kA^2=\\tfrac12mv_{\\max}^2\\Rightarrow v_{\\max}=A\\sqrt{k/m}=A\\omega$."
+   }
+  ],
+  "resultado": "v_{\\max}=A\\omega",
+  "mnemotecnia": "**«Cada derivada saca una ω».** Velocidad máxima en el **centro**, aceleración máxima en los **extremos**.",
+  "puntos_tipicos": "0,25 ecuación de la velocidad · 0,5 sustitución y resultado (modelo 26-27, C b1)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Confundirla con la velocidad de propagación de una onda ($v=\\lambda f$).",
+   "Usar $f$ en lugar de $\\omega=2\\pi f$.",
+   "Calculadora en grados con fases en radianes."
+  ],
+  "comprobacion": "$A=5$ cm y $f=2$ Hz: $v_{\\max}=0{,}628$ m/s.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "amax",
+  "nombre": "Aceleración máxima de vibración",
+  "tema": "06",
+  "estado": "lista",
+  "cuando": "MAS y puntos de una onda: aceleración máxima, fuerza máxima.",
+  "definicion": "Máximo de la aceleración de una partícula que vibra con un movimiento armónico simple.",
+  "pasos": [
+   {
+    "texto": "**Derivo la velocidad:**",
+    "latex": "a(t)=\\frac{dv}{dt}=-A\\omega^2\\sin(\\omega t+\\varphi_0)=-\\omega^2x",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Máximo** cuando $|\\sin|=1$, es decir, en los extremos ($x=\\pm A$):",
+    "latex": "a_{\\max}=A\\,\\omega^2",
+    "puntos": 0.25
+   },
+   {
+    "texto": "El signo menos dice que la aceleración apunta siempre hacia el centro: es la marca del MAS."
+   }
+  ],
+  "resultado": "a_{\\max}=A\\omega^2",
+  "mnemotecnia": "**«Dos derivadas, ω al cuadrado».** $a=-\\omega^2x$: cuanto más lejos del centro, más tira hacia él.",
+  "puntos_tipicos": "0,25 ecuación de la aceleración · 0,25 máximo razonado (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Situarla en el centro (allí es nula).",
+   "Olvidar el cuadrado de ω.",
+   "Confundir $a_{\\max}$ con $g$."
+  ],
+  "comprobacion": "$A=5$ cm y $f=2$ Hz: $a_{\\max}=7{,}90$ m/s².",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "fase",
+  "nombre": "Diferencia de fase entre dos puntos de una onda",
+  "tema": "07",
+  "estado": "lista",
+  "cuando": "Dos puntos alcanzados por una onda progresiva: desfase, en fase, en oposición.",
+  "definicion": "Diferencia entre las fases de dos puntos separados $\\Delta x$ en un mismo instante.",
+  "pasos": [
+   {
+    "texto": "**Fase** de un punto en la onda $y=A\\sin(\\omega t-kx)$:",
+    "latex": "\\varphi=\\omega t-kx",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Resto** las fases de dos puntos en el mismo instante:",
+    "latex": "\\Delta\\varphi=k\\,(x_2-x_1)=\\frac{2\\pi}{\\lambda}\\,\\Delta x",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Casos:** en fase si $\\Delta\\varphi=2n\\pi\\Rightarrow\\Delta x=n\\lambda$; en oposición si $\\Delta\\varphi=(2n+1)\\pi\\Rightarrow\\Delta x=(2n+1)\\lambda/2$. Un mismo punto en dos instantes: $\\Delta\\varphi=\\omega\\Delta t$."
+   }
+  ],
+  "resultado": "\\Delta\\varphi=\\frac{2\\pi}{\\lambda}\\,\\Delta x",
+  "mnemotecnia": "**«Una longitud de onda, una vuelta»**: regla de tres $\\dfrac{\\Delta x}{\\lambda}=\\dfrac{\\Delta\\varphi}{2\\pi}$.",
+  "puntos_tipicos": "0,25 expresión de la fase · 0,25 diferencia y resultado (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Dar el desfase en grados cuando se pide en radianes (o al revés).",
+   "Usar $\\omega$ en lugar de $k$ para dos puntos distintos.",
+   "Olvidar que el desfase se repite cada $2\\pi$."
+  ],
+  "comprobacion": "Con $\\lambda=2$ m y $\\Delta x=0{,}5$ m: $\\Delta\\varphi=\\pi/2$ rad (cuadratura).",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "nodos",
+  "nombre": "Nodos y vientres de una onda estacionaria",
+  "tema": "08",
+  "estado": "lista",
+  "cuando": "Ondas estacionarias en una cuerda: posición de nodos y vientres, distancias entre ellos.",
+  "definicion": "Nodos: puntos que no vibran. Vientres: puntos que vibran con amplitud máxima.",
+  "pasos": [
+   {
+    "texto": "**Amplitud de cada punto** en $y=2A\\sin(kx)\\cos(\\omega t)$:",
+    "latex": "A(x)=2A\\,|\\sin kx|",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Nodos:** amplitud nula.",
+    "latex": "\\sin kx=0\\Rightarrow kx=n\\pi\\Rightarrow x=n\\frac{\\lambda}{2}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Vientres:** amplitud máxima.",
+    "latex": "|\\sin kx|=1\\Rightarrow kx=(2n+1)\\frac{\\pi}{2}\\Rightarrow x=(2n+1)\\frac{\\lambda}{4}",
+    "puntos": 0.25
+   },
+   {
+    "texto": "Si la ecuación lleva $\\cos kx$, los papeles se intercambian. Nodo-nodo: $\\lambda/2$; nodo-vientre: $\\lambda/4$."
+   }
+  ],
+  "resultado": "x_{nodo}=n\\frac{\\lambda}{2}\\qquad x_{vientre}=(2n+1)\\frac{\\lambda}{4}",
+  "mnemotecnia": "**«Nodo = nada se mueve».** Nodos cada media onda; los vientres, justo en medio (a un cuarto).",
+  "puntos_tipicos": "0,25 amplitud en función de x · 0,25 nodos · 0,25 vientres (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Aplicar la fórmula del seno a una ecuación con coseno.",
+   "Pensar que la amplitud de cada onda viajera es $2A$ (es $A$).",
+   "Dar posiciones negativas fuera de la cuerda."
+  ],
+  "comprobacion": "Modelo 26-27, C b1: $y=0{,}02\\cos(\\pi x/3)\\sin(2\\pi t)$ → $\\lambda=6$ m y, con coseno, el primer nodo está en $x=1{,}5$ m: el punto del enunciado no vibra.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "limite",
+  "nombre": "Ángulo límite",
+  "tema": "09",
+  "estado": "lista",
+  "cuando": "Luz que pasa a un medio de menor índice: reflexión total, fibra óptica, pecera, diamante.",
+  "definicion": "Ángulo de incidencia para el que el rayo refractado sale rasante (90°). Por encima, reflexión total.",
+  "pasos": [
+   {
+    "texto": "**Ley de Snell:**",
+    "latex": "n_1\\sin\\theta_1=n_2\\sin\\theta_2",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Si $n_1>n_2$**, el rayo se aleja de la normal; el límite es $\\theta_2=90°$:",
+    "latex": "n_1\\sin\\theta_L=n_2\\cdot1",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Despejo.** Solo existe si $n_1>n_2$; para $\\theta>\\theta_L$ hay reflexión total.",
+    "latex": "\\theta_L=\\arcsin\\frac{n_2}{n_1}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "\\sin\\theta_L=\\frac{n_2}{n_1}",
+  "mnemotecnia": "**«Límite = refractado rasante».** Solo **de más a menos** índice (del agua al aire, nunca al revés).",
+  "puntos_tipicos": "0,25 condiciones de la reflexión total · 0,25 Snell con 90° · 0,25 resultado (estimado)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "Calcularlo al pasar a un medio de mayor índice.",
+   "Medir los ángulos desde la superficie y no desde la normal.",
+   "Calculadora en radianes."
+  ],
+  "comprobacion": "Agua-aire ($n=1{,}33$): $\\theta_L=48{,}8°$; vidrio-aire ($n=1{,}5$): $41{,}8°$.",
+  "verificacion": "verif/deducciones.py"
+ },
+ {
+  "id": "optica",
+  "nombre": "Óptica geométrica: trazado de rayos y criterio de signos",
+  "tema": "10",
+  "estado": "lista",
+  "cuando": "Todo ejercicio de lentes y espejos: las Directrices exigen explicar el trazado y escribir el criterio de signos.",
+  "definicion": "No es una fórmula: es lo que hay que escribir siempre antes de calcular.",
+  "pasos": [
+   {
+    "texto": "**Criterio de signos (DIN).** La luz va de izquierda a derecha; origen en el centro óptico (lente) o en el vértice (espejo); distancias positivas a la derecha y hacia arriba.",
+    "puntos": 0.25
+   },
+   {
+    "texto": "**Rayo 1, paralelo al eje:** en una lente convergente se refracta pasando por $F'$; en una divergente, su prolongación pasa por $F'$. En un espejo, se refleja pasando por $F$ (o su prolongación)."
+   },
+   {
+    "texto": "**Rayo 2, por el centro óptico:** atraviesa la lente sin desviarse. En un espejo, el rayo que va hacia el centro de curvatura $C$ vuelve por el mismo camino."
+   },
+   {
+    "texto": "**Rayo 3, por el foco objeto:** sale paralelo al eje."
+   },
+   {
+    "texto": "**Imagen** donde se cortan los rayos (real, trazo continuo) o sus prolongaciones (virtual, discontinuo). Se describe: real o virtual, derecha o invertida, mayor o menor, con $A_L$.",
+    "latex": "\\begin{gathered}\\text{lente: }\\frac1{s'}-\\frac1s=\\frac1{f'},\\ A_L=\\frac{s'}{s}\\\\[4pt]\\text{espejo: }\\frac1{s'}+\\frac1s=\\frac1f,\\ A_L=-\\frac{s'}{s}\\end{gathered}",
+    "puntos": 0.25
+   }
+  ],
+  "resultado": "\\text{criterio escrito + dos rayos explicados + imagen descrita}",
+  "mnemotecnia": "**«Paralelo-foco, centro-recto, foco-paralelo».**",
+  "puntos_tipicos": "0,25 naturaleza de la imagen · 0,25 ecuación · 0,5 sustitución y resultado · 0,25 aumento (modelo 26-27, C b2)",
+  "puntos_fuente": "estimado",
+  "errores": [
+   "No escribir el criterio de signos.",
+   "Dibujar sin explicar qué rayos se usan.",
+   "Usar la ecuación de las lentes en un espejo (los signos cambian).",
+   "Poner $s>0$ para un objeto real a la izquierda."
+  ],
+  "comprobacion": "Modelo 26-27, C b2 (divergente, $s=-80$ cm, $s'=-40$ cm): $f'=-80$ cm, $A_L=0{,}5$ e $y'=1{,}5$ cm (virtual, derecha y menor).",
+  "verificacion": "verif/deducciones.py"
+ }
+]

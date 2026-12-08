@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" role="img" aria-labelledby="F-09-1-gota-t F-09-1-gota-d" class="fig">
+<title id="F-09-1-gota-t">Camino de la luz en una gota de lluvia</title><desc id="F-09-1-gota-d">Un rayo del Sol entra en una gota esférica, se refracta, se refleja en la cara posterior y vuelve a refractarse al salir. A la salida los colores forman ángulos distintos con la luz incidente: unos 42 grados el rojo y 40 el violeta.</desc><defs><marker id="F-09-1-gota-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-gota-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-gota-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-gota-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-gota-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-gota-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-gota-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-gota-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-gota-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<circle cx="280" cy="150" r="95" class="fig-medio-2"/>
+<circle cx="280" cy="150" r="95" class="fig-eje"/>
+<line x1="30.0" y1="91.5" x2="205.1" y2="91.5" class="fig-rayo"/>
+<path d="M128.1,91.5 L120.3,96.0 L120.3,87.0 z" class="punta-rayo"/>
+<text x="30.0" y="81.5" class="fig-texto fig-pequena fig-halo" text-anchor="start">luz del Sol</text>
+<line x1="205.1" y1="91.5" x2="371.8" y2="174.6" class="fig-rayo"/>
+<path d="M298.4,138.0 L289.5,138.6 L293.5,130.5 z" class="punta-rayo"/>
+<line x1="371.8" y1="174.6" x2="221.5" y2="224.9" class="fig-rayo"/>
+<path d="M287.6,202.7 L293.6,196.0 L296.4,204.5 z" class="punta-rayo"/>
+<line x1="221.5" y1="224.9" x2="172" y2="294" class="fig-color-rojo"/>
+<text x="196.0" y="311.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">rojo (≈ 42°)</text>
+<line x1="221.5" y1="224.9" x2="100" y2="294" class="fig-color-violeta"/>
+<text x="80.0" y="311.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">violeta (≈ 40°)</text>
+<text x="199.1" y="79.5" class="fig-texto fig-pequena fig-halo" text-anchor="end">1. entra</text>
+<text x="381.8" y="178.6" class="fig-texto fig-pequena fig-halo" text-anchor="start">2. se refleja</text>
+<text x="209.5" y="218.9" class="fig-texto fig-pequena fig-halo" text-anchor="end">3. sale</text>
+<text x="420.0" y="270.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">gota de agua</text>
+<text x="280.0" y="332.0" class="fig-nota fig-halo" text-anchor="middle">Refracción, reflexión y refracción: cada color sale con un ángulo distinto.</text></svg>

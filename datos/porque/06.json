@@ -1,0 +1,126 @@
+[
+ {
+  "id": "W-06-01",
+  "tema": "06",
+  "leccion": "06-1",
+  "pregunta": "¿Por qué un columpio tarda lo mismo en ir y volver lleve a un niño o a un adulto?",
+  "etiquetas": [
+   "péndulo",
+   "masa",
+   "periodo",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "A la persona grande la Tierra tira con más fuerza, pero también cuesta más moverla. Las dos cosas se compensan justo, y los dos van al mismo ritmo. Lo que sí cambia el ritmo es lo largas que sean las cuerdas."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "En un péndulo, la fuerza que lo devuelve al centro es $mg\\operatorname{sen}\\theta$ y la masa que hay que acelerar es $m$: al aplicar la segunda ley, $m$ se cancela. Para ángulos pequeños, $T=2\\pi\\sqrt{L/g}$. Un columpio de 2,5 m tarda 3,17 s."
+    },
+    {
+     "t": "figura",
+     "ref": "F-06-1-pendulo"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La cancelación exige que la masa **inercial** (la de $F=ma$) y la **gravitatoria** (la del peso) sean proporcionales, algo que se ha comprobado con enorme precisión y que es el punto de partida de la relatividad general. Además, si la persona se pone de pie, sube su centro de masas y el $L$ efectivo disminuye un poco."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-06-1-02",
+   "Q-06-1-01"
+  ],
+  "figura": "F-06-1-pendulo",
+  "verificacion": "verif/porque_06.py"
+ },
+ {
+  "id": "W-06-02",
+  "tema": "06",
+  "leccion": "06-1",
+  "pregunta": "¿Por qué el mismo movimiento se puede escribir con seno o con coseno, y con fases iniciales distintas?",
+  "etiquetas": [
+   "fase inicial",
+   "origen de tiempos",
+   "seno",
+   "coseno"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Es como contar las vueltas de un tiovivo: puedes empezar a contar cuando pasa el caballo rojo o cuando pasa el azul. El tiovivo gira igual; solo cambia por dónde empiezas."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La fase $\\omega t+\\varphi_0$ es el «ángulo» del punto del movimiento circular cuya sombra es el MAS. $\\varphi_0$ es el ángulo cuando $t=0$. Elegir seno o coseno es elegir desde qué diámetro se mide: $\\cos\\alpha=\\operatorname{sen}(\\alpha+\\pi/2)$."
+    },
+    {
+     "t": "figura",
+     "ref": "F-06-1-origen"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La ecuación del MAS, $a=-\\omega^2x$, es de segundo orden: su solución general tiene dos constantes, que pueden ser $(A,\\varphi_0)$ o los coeficientes de $x=C_1\\cos\\omega t+C_2\\operatorname{sen}\\omega t$. Las fijan las dos condiciones iniciales, $x(0)$ y $v(0)$. Por eso una sola condición no basta."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-06-1-04",
+   "Q-06-1-02"
+  ],
+  "figura": "F-06-1-origen",
+  "verificacion": null
+ },
+ {
+  "id": "W-06-03",
+  "tema": "06",
+  "leccion": "06-1",
+  "pregunta": "¿Por qué el muelle va más rápido justo donde no hace ninguna fuerza?",
+  "etiquetas": [
+   "inercia",
+   "energía",
+   "equilibrio"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Mientras va hacia el centro, el muelle lo está empujando todo el rato, así que cada vez va más deprisa. Al llegar al centro deja de empujar, pero el bloque ya lleva carrerilla y sigue. Pasado el centro, el muelle empieza a frenarlo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La fuerza no determina la velocidad, sino su **cambio**. Hasta el centro, $F$ va en el sentido del movimiento: la velocidad crece. En $x=0$, $F=0$ (la velocidad deja de crecer: es máxima). Después $F$ se opone y la frena. En energía: $E_p$ se ha convertido entera en $E_c$."
+    },
+    {
+     "t": "figura",
+     "ref": "F-06-1-muelle"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Matemáticamente, $v$ es extrema donde su derivada $a=dv/dt$ se anula, y $a=-\\omega^2x$ se anula en $x=0$. Con rozamiento viscoso el máximo se adelanta: ocurre antes del centro, donde la fuerza del muelle compensa exactamente el rozamiento."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-06-1-02"
+  ],
+  "figura": "F-06-1-muelle",
+  "verificacion": null
+ }
+]

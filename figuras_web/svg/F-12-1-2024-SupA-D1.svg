@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" role="img" aria-labelledby="F-12-1-2024-SupA-D1-t F-12-1-2024-SupA-D1-d" class="fig">
+<title id="F-12-1-2024-SupA-D1-t">Dos medidas sobre el mismo metal</title><desc id="F-12-1-2024-SupA-D1-d">Diagrama de barras de energía. La altura total de cada barra es la energía de un fotón. La parte de abajo, hasta la línea discontinua, es el trabajo de extracción; lo que sobresale por encima es la energía cinética máxima de los electrones emitidos.</desc><defs><marker id="F-12-1-2024-SupA-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-12-1-2024-SupA-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-12-1-2024-SupA-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-12-1-2024-SupA-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-12-1-2024-SupA-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-12-1-2024-SupA-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-12-1-2024-SupA-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-12-1-2024-SupA-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-12-1-2024-SupA-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="24.0" class="fig-texto fig-halo" text-anchor="start">Balance de cada fotón:  h·f = W₀ + E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan>,máx</text>
+<text x="14.0" y="44.0" class="fig-nota fig-halo" text-anchor="start">alturas a escala, en 10⁻¹⁹ J</text>
+<line x1="56.0" y1="292.0" x2="470.0" y2="292.0" class="fig-eje" />
+<line x1="56.0" y1="292.0" x2="56.0" y2="56.0" class="vec vec-cota " marker-end="url(#F-12-1-2024-SupA-D1-cota)" />
+<line x1="56.0" y1="187.6" x2="466.0" y2="187.6" class="fig-cota fig-discontinua" />
+<text x="472.0" y="191.6" class="fig-texto fig-pequena fig-halo" text-anchor="start">W₀ =</text>
+<text x="472.0" y="207.6" class="fig-texto fig-pequena fig-halo" text-anchor="start">2,12</text>
+<rect x="123.0" y="187.6" width="84.0" height="104.4" rx="0" class="fig-bloque"/>
+<text x="165.0" y="244.8" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="123.0" y="152.1" width="84.0" height="35.5" rx="0" class="fig-barra"/>
+<text x="165.0" y="174.9" class="fig-masa-texto" text-anchor="middle">E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan> = 0,721</text>
+<text x="165.0" y="144.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 2,84</text>
+<text x="165.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">1.ª medida</text>
+<text x="165.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">λ = 7·10⁻⁷ m</text>
+<rect x="313.0" y="187.6" width="84.0" height="104.4" rx="0" class="fig-bloque"/>
+<text x="355.0" y="244.8" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="313.0" y="70.0" width="84.0" height="117.6" rx="0" class="fig-barra"/>
+<text x="355.0" y="133.8" class="fig-masa-texto" text-anchor="middle">E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan> = 2,39</text>
+<text x="355.0" y="62.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 4,51</text>
+<text x="355.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">2.ª medida</text>
+<text x="355.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">f = 6,80·10¹⁴ Hz</text>
+<text x="280.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">umbral: f₀ = 3,20·10¹⁴ Hz</text></svg>

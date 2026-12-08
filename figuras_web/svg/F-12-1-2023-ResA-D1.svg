@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" role="img" aria-labelledby="F-12-1-2023-ResA-D1-t F-12-1-2023-ResA-D1-d" class="fig">
+<title id="F-12-1-2023-ResA-D1-t">Dos radiaciones sobre la misma célula</title><desc id="F-12-1-2023-ResA-D1-d">Diagrama de barras de energía. La altura total de cada barra es la energía de un fotón. La parte de abajo, hasta la línea discontinua, es el trabajo de extracción; lo que sobresale por encima es la energía cinética máxima de los electrones emitidos.</desc><defs><marker id="F-12-1-2023-ResA-D1-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-12-1-2023-ResA-D1-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-12-1-2023-ResA-D1-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-12-1-2023-ResA-D1-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-12-1-2023-ResA-D1-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-12-1-2023-ResA-D1-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-12-1-2023-ResA-D1-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-12-1-2023-ResA-D1-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-12-1-2023-ResA-D1-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="24.0" class="fig-texto fig-halo" text-anchor="start">Balance de cada fotón:  h·f = W₀ + E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan>,máx</text>
+<text x="14.0" y="44.0" class="fig-nota fig-halo" text-anchor="start">alturas a escala, en 10⁻¹⁹ J</text>
+<line x1="56.0" y1="292.0" x2="470.0" y2="292.0" class="fig-eje" />
+<line x1="56.0" y1="292.0" x2="56.0" y2="56.0" class="vec vec-cota " marker-end="url(#F-12-1-2023-ResA-D1-cota)" />
+<line x1="56.0" y1="212.4" x2="466.0" y2="212.4" class="fig-cota fig-discontinua" />
+<text x="472.0" y="216.4" class="fig-texto fig-pequena fig-halo" text-anchor="start">W₀ =</text>
+<text x="472.0" y="232.4" class="fig-texto fig-pequena fig-halo" text-anchor="start">4,76</text>
+<rect x="123.0" y="212.4" width="84.0" height="79.6" rx="0" class="fig-bloque"/>
+<text x="165.0" y="257.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="123.0" y="158.8" width="84.0" height="53.6" rx="0" class="fig-barra"/>
+<text x="165.0" y="190.6" class="fig-masa-texto" text-anchor="middle">E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan> = 3,2</text>
+<text x="165.0" y="150.8" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 7,96</text>
+<text x="165.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">f₁ = 1,2·10¹⁵ Hz</text>
+<text x="165.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">V₀ = 2 V</text>
+<rect x="313.0" y="212.4" width="84.0" height="79.6" rx="0" class="fig-bloque"/>
+<text x="355.0" y="257.2" class="fig-texto fig-pequena fig-halo" text-anchor="middle">W₀</text>
+<rect x="313.0" y="70.0" width="84.0" height="142.4" rx="0" class="fig-barra"/>
+<text x="355.0" y="146.2" class="fig-masa-texto" text-anchor="middle">E<tspan dy="4" font-size="75%">c</tspan><tspan dy="-4">&#8203;</tspan> = 8,5</text>
+<text x="355.0" y="62.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">h·f = 13,3</text>
+<text x="355.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">λ₂ = 1,5·10⁻⁷ m</text>
+<text x="355.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">segunda luz</text>
+<text x="280.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">f₀ = 7,17·10¹⁴ Hz · con λ₂: v máx = 1,37·10⁶ m/s</text></svg>

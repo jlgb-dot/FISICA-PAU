@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="F-04-1-hilo-t F-04-1-hilo-d" class="fig">
+<title id="F-04-1-hilo-t">Campo magnético de un hilo rectilíneo</title><desc id="F-04-1-hilo-d">Hilo perpendicular al papel con la corriente saliendo hacia el lector, en el centro. Las líneas de campo son circunferencias concéntricas recorridas en sentido antihorario, cada vez más débiles al alejarse. En un punto P a distancia d, el campo es tangente a la circunferencia: perpendicular al radio. Regla de la mano derecha: pulgar en el sentido de la corriente y los dedos dan el sentido de B.</desc><defs><marker id="F-04-1-hilo-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-04-1-hilo-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-04-1-hilo-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-04-1-hilo-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-04-1-hilo-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-04-1-hilo-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<circle cx="230" cy="200" r="60" class="fig-Blinea" opacity="1"/>
+<circle cx="230" cy="200" r="110" class="fig-Blinea" opacity="0.75"/>
+<circle cx="230" cy="200" r="160" class="fig-Blinea" opacity="0.5"/>
+<circle cx="230.0" cy="200.0" r="14" class="fig-Imarca"/><circle cx="230.0" cy="200.0" r="4.2" class="fig-Imarca-punto"/>
+<text x="30.0" y="40.0" class="fig-etq-I" text-anchor="start">I saliente (⊙), en el centro</text>
+<path d="M282.0,170.0 L281.4,169.1 L280.8,168.1 L280.2,167.2 L279.6,166.3 L279.0,165.4 L278.4,164.5 L277.7,163.6 L277.1,162.8 L276.4,161.9 L275.7,161.1 L275.0,160.3 L274.2,159.5 L273.5,158.7 L272.7,157.9 L272.0,157.1 L271.2,156.4 L270.4,155.6 L269.6,154.9 L268.7,154.2 L267.9,153.5 L267.0,152.8 L266.2,152.1 L265.3,151.5 L264.4,150.9" class="vec vec-B" marker-end="url(#F-04-1-hilo-B)"/>
+<path d="M325.3,145.0 L324.2,143.3 L323.2,141.6 L322.1,139.9 L321.0,138.2 L319.9,136.6 L318.7,135.0 L317.5,133.4 L316.3,131.8 L315.0,130.2 L313.7,128.7 L312.4,127.2 L311.1,125.7 L309.7,124.2 L308.3,122.8 L306.9,121.4 L305.5,120.0 L304.0,118.6 L302.5,117.3 L301.0,116.0 L299.5,114.7 L297.9,113.5 L296.3,112.2 L294.7,111.1 L293.1,109.9" class="vec vec-B" marker-end="url(#F-04-1-hilo-B)"/>
+<path d="M368.6,120.0 L367.1,117.5 L365.6,115.0 L364.0,112.6 L362.4,110.1 L360.7,107.8 L359.0,105.4 L357.3,103.1 L355.5,100.8 L353.7,98.5 L351.8,96.3 L349.9,94.1 L348.0,91.9 L346.0,89.8 L344.0,87.7 L341.9,85.6 L339.8,83.6 L337.7,81.6 L335.5,79.7 L333.3,77.8 L331.1,76.0 L328.8,74.1 L326.5,72.4 L324.1,70.6 L321.8,68.9" class="vec vec-B" marker-end="url(#F-04-1-hilo-B)"/>
+<circle cx="325.3" cy="255.0" r="4.5" class="fig-punto"/><text x="335.3" y="273.0" class="fig-texto" text-anchor="start">P</text>
+<line x1="325.3" y1="255.0" x2="360.3" y2="194.4" class="vec vec-B " marker-end="url(#F-04-1-hilo-B)" />
+<g class="fig-etq-B"><text x="368.3" y="198.4" class="fig-texto fig-etq-B">B</text><path d="M368.3,183.4 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="230" y1="200" x2="325.3" y2="255.0" class="fig-auxiliar"/>
+<text x="273.6" y="247.5" class="fig-texto" text-anchor="start">d</text>
+<text x="420.0" y="90.0" class="fig-texto" text-anchor="start">B = μ₀I / (2πd)</text>
+<text x="420.0" y="116.0" class="fig-pequena" text-anchor="start">líneas: circunferencias</text>
+<text x="420.0" y="134.0" class="fig-pequena" text-anchor="start">centradas en el hilo</text>
+<text x="420.0" y="170.0" class="fig-texto" text-anchor="start">Mano derecha:</text>
+<text x="420.0" y="190.0" class="fig-pequena" text-anchor="start">pulgar = I,</text>
+<text x="420.0" y="208.0" class="fig-pequena" text-anchor="start">dedos = sentido de B</text>
+<text x="420.0" y="244.0" class="fig-pequena" text-anchor="start">B es tangente</text>
+<text x="420.0" y="262.0" class="fig-pequena" text-anchor="start">(⟂ al radio)</text></svg>

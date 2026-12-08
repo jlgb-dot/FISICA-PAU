@@ -1,0 +1,156 @@
+/* Figuras SVG: todos los colores salen de las variables del tema. */
+.figura { margin: 0 0 var(--e4); }
+.figura-marco { background: var(--fig-relleno); border: 1px solid var(--borde); border-radius: var(--radio); padding: var(--e2); }
+.figura svg[role="img"] { display: block; width: 100%; height: auto; }
+.figura figcaption { font-size: var(--fs-peq); color: var(--texto-2); margin-top: var(--e2); }
+.figura .alternar { margin: var(--e2) 0; }
+.fig-texto { fill: var(--texto); font-family: var(--fuente); font-size: 15px; }
+.fig-pequena { font-size: 13px; fill: var(--texto-2); font-family: var(--fuente); }
+.fig-nota { fill: var(--texto-2); font-size: 12px; font-family: var(--fuente); }
+.fig-texto-claro { fill: var(--fig-tierra-texto); font-weight: 700; }
+.fig-eje { stroke: var(--fig-eje); stroke-width: 1.5; fill: none; }
+.fig-rejilla { stroke: var(--borde); stroke-width: 1; }
+.fig-cota { stroke: var(--fig-linea); stroke-width: 1.4; fill: none; }
+.fig-discontinua { stroke-dasharray: 6 5; }
+.fig-auxiliar { stroke: var(--vec-campo); stroke-width: 1.2; stroke-dasharray: 4 4; opacity: .7; fill: none; }
+.fig-orbita { stroke: var(--fig-linea); stroke-width: 1.5; stroke-dasharray: 7 6; fill: none; }
+.fig-tierra { fill: var(--fig-tierra); stroke: none; }
+.fig-punto { fill: var(--texto); }
+.fig-satelite-cuerpo { fill: var(--superficie); stroke: var(--texto); stroke-width: 1.5; }
+.fig-panel { stroke: var(--texto); stroke-width: 4; }
+.fig-curva { stroke: var(--fig-curva); stroke-width: 3; fill: none; }
+.fig-tangente { stroke: var(--vec-campo); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.fig-bola { fill: var(--fig-masa); }
+.fig-masa { fill: var(--fig-masa); }
+.fig-masa-texto { fill: var(--superficie); font-weight: 700; font-size: 13px; font-family: var(--fuente); }
+.vec { stroke-width: 2.6; fill: none; stroke-linecap: round; }
+.vec-resultante { stroke-width: 4.4; }
+.vec-fuerza { stroke: var(--vec-fuerza); } .vec-campo { stroke: var(--vec-campo); } .vec-vel { stroke: var(--vec-vel); }
+.vec-acel { stroke: var(--vec-acel); } .vec-B { stroke: var(--vec-B); }
+.punta { stroke: none; }
+.punta-fuerza { fill: var(--vec-fuerza); } .punta-campo { fill: var(--vec-campo); } .punta-vel { fill: var(--vec-vel); }
+.punta-cota, .punta-eje { fill: var(--fig-linea); }
+.vec-cota { stroke: var(--fig-linea); stroke-width: 1.6; }
+.fig-etq-fuerza { fill: var(--vec-fuerza); font-weight: 700; } .fig-etq-campo { fill: var(--vec-campo); font-weight: 700; } .fig-etq-vel { fill: var(--vec-vel); font-weight: 700; }
+.fig-etq-curva { fill: var(--fig-curva); font-weight: 700; }
+
+/* Interactivo dos masas */
+.interactivo { display: grid; gap: var(--e3); }
+@media (min-width: 820px) { .interactivo.editable { grid-template-columns: 1fr 260px; } }
+.interactivo svg { user-select: none; -webkit-user-select: none; }
+.interactivo .editable svg, .interactivo.editable svg { cursor: crosshair; }
+.interactivo .punto-p { touch-action: none; }
+.interactivo .punto-p { cursor: grab; }
+.interactivo .punto-p:focus { outline: none; }
+.interactivo .punto-p:focus-visible .anillo { stroke: var(--foco); stroke-width: 3; }
+.interactivo .anillo { fill: var(--superficie); stroke: var(--texto); stroke-width: 2; }
+.panel-valores { font-size: var(--fs-peq); background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio-peq); padding: var(--e3); }
+.panel-valores dl { display: grid; grid-template-columns: auto 1fr; gap: 2px var(--e3); margin: 0 0 var(--e3); }
+.panel-valores dt { color: var(--texto-2); }
+.panel-valores dd { margin: 0; font-weight: 700; }
+.controles-fig { display: grid; gap: var(--e2); }
+.controles-fig .par { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e2); }
+.controles-fig input[type="range"] { width: 100%; min-height: 32px; }
+.controles-fig input[type="number"] { width: 100%; }
+.leyenda-fig { display: flex; flex-wrap: wrap; gap: var(--e3); font-size: var(--fs-peq); color: var(--texto-2); }
+.leyenda-fig span::before { content: ""; display: inline-block; width: 22px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 3px solid var(--vec-campo); }
+.leyenda-fig .l-total::before { border-top-width: 5px; }
+.leyenda-fig .l-comp::before { border-top-style: dashed; border-top-width: 2px; }
+.fig-flechita { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.fig-etq-campo .fig-flechita, g.fig-etq-campo path { stroke: var(--vec-campo); }
+g.fig-etq-fuerza path { stroke: var(--vec-fuerza); } g.fig-etq-vel path { stroke: var(--vec-vel); }
+@media (max-width: 600px) {
+  .interactivo .fig-texto { font-size: 21px; }
+  .interactivo .fig-pequena { font-size: 18px; }
+}
+.fig-sector { fill: var(--vec-vel); opacity: .18; }
+.fig-sol { fill: #E8A400; }
+.fig-monte { fill: var(--fig-linea); }
+.fig-tray { fill: none; stroke: var(--texto-2); stroke-width: 2; stroke-dasharray: 6 5; }
+.vec-pos { stroke: var(--fig-linea); } .punta-pos { fill: var(--fig-linea); } .fig-etq-pos { fill: var(--fig-linea); } g.fig-etq-pos path { stroke: var(--fig-linea); }
+.fig-L { fill: none; stroke: var(--vec-B); stroke-width: 2.5; } .fig-L-punto { fill: var(--vec-B); }
+.fig-etq-L { fill: var(--vec-B); font-weight: 700; } g.fig-etq-L path { stroke: var(--vec-B); }
+
+/* Bloque B: campo magnético (morado), corriente (ámbar), cargas y espiras */
+.punta-B { fill: var(--vec-B); } .fig-etq-B { fill: var(--vec-B); font-weight: 700; } g.fig-etq-B path { stroke: var(--vec-B); }
+.vec-I { stroke: var(--vec-acel); } .punta-I { fill: var(--vec-acel); } .fig-etq-I { fill: var(--vec-acel); font-weight: 700; } g.fig-etq-I path { stroke: var(--vec-acel); }
+.punta-acel { fill: var(--vec-acel); }
+.fig-Bmarca { stroke: var(--vec-B); stroke-width: 1.6; fill: none; } .fig-Bmarca-punto { fill: var(--vec-B); }
+.fig-Blinea { stroke: var(--vec-B); stroke-width: 1.8; fill: none; }
+.fig-Bzona { fill: var(--vec-B); opacity: .07; stroke: var(--vec-B); stroke-width: 1.2; stroke-dasharray: 6 5; }
+.fig-espira { stroke: var(--texto); stroke-width: 3; fill: none; stroke-linejoin: round; }
+.fig-espira-relleno { fill: var(--superficie); opacity: .55; }
+.fig-carga { fill: var(--fig-masa); stroke-width: 3; }
+.fig-carga-pos { stroke: var(--vec-fuerza); } .fig-carga-neg { stroke: var(--vec-campo); }
+.fig-carga-signo { fill: var(--superficie); font-weight: 700; font-size: 20px; font-family: var(--fuente); }
+.fig-placa { fill: var(--fig-linea); }
+.fig-equipot { stroke: var(--vec-campo); stroke-width: 1.2; stroke-dasharray: 3 5; fill: none; opacity: .8; }
+.fig-iman-N { fill: var(--fig-masa); } .fig-iman-S { fill: var(--fig-linea); } .fig-iman-texto { fill: var(--superficie); font-weight: 700; font-size: 18px; font-family: var(--fuente); }
+.fig-Imarca { stroke: var(--vec-acel); stroke-width: 2.4; fill: var(--fig-relleno); } .fig-Imarca-punto { fill: var(--vec-acel); }
+
+/* Bloque C: óptica (rayos en --fig-rayo: reales continuos, prolongaciones discontinuas) y ondas */
+.fig-rayo { stroke: var(--fig-rayo); stroke-width: 2; fill: none; stroke-linecap: round; }
+.fig-rayo-virtual { stroke: var(--fig-rayo); stroke-width: 1.6; stroke-dasharray: 6 5; fill: none; }
+.punta-rayo { fill: var(--fig-rayo); stroke: none; }
+.fig-objeto, .fig-imagen { stroke: var(--texto); stroke-width: 3.2; fill: none; }
+.fig-imagen-virtual { stroke-dasharray: 7 5; stroke-width: 2.6; }
+.punta-obj { fill: var(--texto); }
+.fig-lente, .fig-espejo { stroke: var(--texto); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.fig-espejo-dorso { stroke: var(--texto-2); stroke-width: 1.2; }
+.fig-pantalla { fill: var(--fig-linea); opacity: .55; }
+.fig-onda { stroke: var(--fig-curva); stroke-width: 3; fill: none; }
+.fig-onda-2 { stroke: var(--vec-campo); stroke-width: 2.4; fill: none; stroke-dasharray: 8 5; }
+.fig-particula { fill: var(--fig-masa); }
+.fig-medio-2 { fill: var(--vec-campo); opacity: .08; }
+.fig-frente { stroke: var(--vec-campo); stroke-width: 2; fill: none; }
+.fig-obstaculo { fill: var(--fig-linea); }
+.punta-acel { fill: var(--vec-acel); }
+.fig-num { fill: var(--fig-relleno); stroke: var(--fig-rayo); stroke-width: 1.5; }
+.fig-num-texto { fill: var(--texto); font-size: 12px; font-weight: 700; font-family: var(--fuente); }
+.fig-halo { paint-order: stroke; stroke: var(--fig-relleno); stroke-width: 4px; stroke-linejoin: round; }
+
+/* Colores de la luz (dispersión y espectro): siempre acompañados del nombre del color */
+.fig-color-rojo, .fig-color-naranja, .fig-color-amarillo, .fig-color-verde, .fig-color-azul, .fig-color-violeta { fill: none; stroke-width: 2.6; }
+.fig-color-rojo { stroke: #D62F2F; } .fig-color-naranja { stroke: #E8720C; } .fig-color-amarillo { stroke: #C99A00; }
+.fig-color-verde { stroke: #2E8B45; } .fig-color-azul { stroke: #2F6FD6; } .fig-color-violeta { stroke: #8B45C9; }
+
+/* Bloque D: núcleo, cuántica y masa-energía */
+.fig-proton { fill: var(--vec-fuerza); stroke: var(--fig-relleno); stroke-width: 1; }
+.fig-neutron { fill: var(--fig-linea); stroke: var(--fig-relleno); stroke-width: 1; }
+.fig-electron { fill: var(--vec-campo); }
+.fig-nube { fill: var(--vec-campo); opacity: .12; }
+.fig-lupa { fill: var(--fig-relleno); stroke: var(--fig-linea); stroke-width: 1.5; }
+.fig-bloque { fill: var(--superficie); stroke: var(--texto-2); stroke-width: 1.5; }
+.fig-celda { fill: none; stroke: var(--borde-fuerte); stroke-width: 1; }
+.fig-celda-activa { fill: var(--superficie); stroke: var(--texto); stroke-width: 2.4; }
+.fig-barra { fill: var(--fig-masa); }
+.fig-hueco { fill: none; stroke: var(--texto); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.fig-brazo { stroke: var(--texto); stroke-width: 3; stroke-linecap: round; }
+.fig-tronco { fill: var(--fig-linea); }
+.fig-copa { fill: var(--vec-vel); opacity: .35; stroke: var(--vec-vel); stroke-width: 2; }
+.fig-agua { fill: var(--vec-campo); opacity: .14; }
+.fig-combustible { fill: var(--vec-acel); }
+.fig-tubo-caliente, .fig-tubo-vapor, .fig-tubo-frio, .fig-cable { fill: none; stroke-linejoin: round; }
+.fig-tubo-caliente { stroke: var(--vec-fuerza); stroke-width: 5; }
+.fig-tubo-vapor { stroke: var(--vec-acel); stroke-width: 5; }
+.fig-tubo-frio { stroke: var(--vec-campo); stroke-width: 5; }
+.fig-cable { stroke: var(--texto); stroke-width: 2; }
+.fig-tubo-vacio { fill: none; stroke: var(--fig-linea); stroke-width: 2; }
+.fig-visible { fill: var(--vec-acel); opacity: .12; }
+
+/* Visor de figuras ampliadas */
+.figura-esquema > svg[role="img"], .figura-marco > img, .enunciado .figura img { cursor: zoom-in; }
+.boton-ampliar { margin-left: var(--e2); }
+.visor { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  background: var(--fondo); color: var(--texto); }
+.visor[open] { display: flex; flex-direction: column; }
+.visor-barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: var(--e2);
+  padding: var(--e2) max(var(--e2), env(safe-area-inset-right)) var(--e2) max(var(--e2), env(safe-area-inset-left));
+  background: var(--superficie); border-bottom: 1px solid var(--borde); }
+.visor-barra .btn { min-width: var(--toque); }
+.visor-titulo { flex: 1 1 100%; font-weight: 700; font-size: var(--fs-peq); }
+@media (min-width: 700px) { .visor-titulo { flex: 1 1 0; } }
+.visor-zona { flex: 1; min-height: 0; overflow: auto; display: flex; background: var(--fig-relleno); }
+.visor-lienzo { margin: auto; padding: var(--e2); }
+.visor-lienzo > svg, .visor-lienzo > img { display: block; cursor: default; }
+@media print { .boton-ampliar { display: none; } }

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 318" role="img" aria-labelledby="F-00-componentes-t F-00-componentes-d" class="fig">
+<title id="F-00-componentes-t">Componentes de un vector según desde qué eje se mide el ángulo</title><desc id="F-00-componentes-d">A la izquierda, una fuerza en el primer cuadrante con el ángulo alfa medido desde el eje X: la componente x es F coseno de alfa y la y es F seno de alfa. A la derecha, una fuerza en el segundo cuadrante con el ángulo beta medido desde el eje Y: la componente x es menos F seno de beta y la y es más F coseno de beta.</desc><defs><marker id="F-00-componentes-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-00-componentes-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-00-componentes-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-00-componentes-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-00-componentes-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-00-componentes-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-00-componentes-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-00-componentes-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-00-componentes-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="30.0" y1="165.0" x2="250.0" y2="165.0" class="vec vec-cota " marker-end="url(#F-00-componentes-cota)" />
+<line x1="140.0" y1="280.0" x2="140.0" y2="50.0" class="vec vec-cota " marker-end="url(#F-00-componentes-cota)" />
+<text x="248.0" y="183.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x</text>
+<text x="148.0" y="58.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y</text>
+<line x1="239.6" y1="81.4" x2="239.6" y2="165.0" class="fig-cota fig-discontinua"/>
+<line x1="239.6" y1="81.4" x2="140.0" y2="81.4" class="fig-cota fig-discontinua"/>
+<line x1="140.0" y1="165.0" x2="239.6" y2="81.4" class="vec vec-fuerza " marker-end="url(#F-00-componentes-fuerza)" />
+<g class="fig-etq-fuerza"><text x="245.6" y="79.4" class="fig-texto fig-etq-fuerza">F</text><path d="M245.6,64.4 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<polyline points="174.0,165.0 174.0,164.2 174.0,163.4 173.9,162.6 173.9,161.8 173.8,161.1 173.7,160.3 173.5,159.5 173.4,158.7 173.3,157.9 173.1,157.2 172.9,156.4 172.7,155.6 172.5,154.9 172.2,154.1 171.9,153.4 171.7,152.6 171.4,151.9 171.1,151.2 170.7,150.5 170.4,149.7 170.0,149.0 169.6,148.3 169.2,147.7 168.8,147.0 168.4,146.3 168.0,145.7 167.5,145.0 167.0,144.4 166.5,143.8 166.0,143.1" class="fig-cota" />
+<text x="180.0" y="153.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">α</text>
+<text x="189.8" y="184.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">F cos α</text>
+<text x="134.0" y="123.2" class="fig-texto fig-pequena fig-halo" text-anchor="end">F sen α</text>
+<text x="140.0" y="306.0" class="fig-nota fig-halo" text-anchor="middle">α con el eje X: cos va en x</text>
+<line x1="310.0" y1="165.0" x2="530.0" y2="165.0" class="vec vec-cota " marker-end="url(#F-00-componentes-cota)" />
+<line x1="420.0" y1="280.0" x2="420.0" y2="50.0" class="vec vec-cota " marker-end="url(#F-00-componentes-cota)" />
+<text x="528.0" y="183.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">x</text>
+<text x="428.0" y="58.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">y</text>
+<line x1="345.4" y1="58.5" x2="345.4" y2="165.0" class="fig-cota fig-discontinua"/>
+<line x1="345.4" y1="58.5" x2="420.0" y2="58.5" class="fig-cota fig-discontinua"/>
+<line x1="420.0" y1="165.0" x2="345.4" y2="58.5" class="vec vec-fuerza " marker-end="url(#F-00-componentes-fuerza)" />
+<g class="fig-etq-fuerza"><text x="331.4" y="52.5" class="fig-texto fig-etq-fuerza">F</text><path d="M331.4,37.5 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<polyline points="420.0,129.0 419.3,129.0 418.5,129.0 417.8,129.1 417.1,129.1 416.3,129.2 415.6,129.3 414.9,129.4 414.2,129.5 413.4,129.6 412.7,129.7 412.0,129.9 411.3,130.1 410.6,130.3 409.9,130.5 409.2,130.7 408.5,130.9 407.8,131.1 407.1,131.4 406.4,131.7 405.7,131.9 405.1,132.2 404.4,132.6 403.7,132.9 403.1,133.2 402.5,133.6 401.8,133.9 401.2,134.3 400.6,134.7 400.0,135.1 399.4,135.5" class="fig-cota" />
+<text x="404.0" y="121.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">β</text>
+<text x="382.7" y="184.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">−F sen β</text>
+<text x="426.0" y="111.8" class="fig-texto fig-pequena fig-halo" text-anchor="start">+F cos β</text>
+<text x="420.0" y="306.0" class="fig-nota fig-halo" text-anchor="middle">β con el eje Y: se intercambian</text>
+<text x="280.0" y="26.0" class="fig-texto fig-halo" text-anchor="middle">El signo lo pone el dibujo, no la fórmula</text></svg>

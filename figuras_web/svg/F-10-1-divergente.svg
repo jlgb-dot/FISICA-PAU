@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="F-10-1-divergente-t F-10-1-divergente-d" class="fig">
+<title id="F-10-1-divergente-t">Lente divergente: imagen virtual, derecha y menor</title><desc id="F-10-1-divergente-d">Lente divergente de focal menos 80 centímetros; el objeto, de 3 centímetros, está a 80 centímetros, justo en el foco imagen F prima. El rayo paralelo sale como si viniera de F prima; el central no se desvía; el que va hacia F sale paralelo. Los rayos salen separándose y sus prolongaciones se cortan a 40 centímetros a la izquierda: imagen virtual, derecha y de la mitad de tamaño.</desc><defs><marker id="F-10-1-divergente-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-10-1-divergente-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-10-1-divergente-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-10-1-divergente-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-10-1-divergente-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-10-1-divergente-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-10-1-divergente-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-10-1-divergente-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-10-1-divergente-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="8" y1="190.0" x2="552" y2="190.0" class="fig-eje"/>
+<line x1="330" y1="90" x2="330" y2="290" class="fig-lente"/><path d="M321,81 L330,90 L339,81 M321,299 L330,290 L339,299" class="fig-lente"/>
+<circle cx="538.0" cy="190.0" r="4" class="fig-punto"/><text x="534.0" y="210.0" class="fig-texto fig-halo" text-anchor="middle">F</text>
+<circle cx="122.0" cy="190.0" r="4" class="fig-punto"/><text x="118.0" y="210.0" class="fig-texto fig-halo" text-anchor="middle">F′</text>
+<text x="336.0" y="208.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">O</text>
+<line x1="122.0" y1="124.0" x2="330.0" y2="124.0" class="fig-rayo"/>
+<path d="M226.0,124.0 L218.2,128.5 L218.2,119.5 z" class="punta-rayo"/>
+<line x1="330.0" y1="124.0" x2="552.0" y2="53.6" class="fig-rayo"/>
+<path d="M415.8,96.8 L409.7,103.4 L407.0,94.8 z" class="punta-rayo"/>
+<line x1="330.0" y1="124.0" x2="226.0" y2="157.0" class="fig-rayo-virtual"/>
+<line x1="122.0" y1="124.0" x2="330.0" y2="190.0" class="fig-rayo"/>
+<path d="M226.0,157.0 L217.2,158.9 L219.9,150.4 z" class="punta-rayo"/>
+<line x1="330.0" y1="190.0" x2="552.0" y2="260.4" class="fig-rayo"/>
+<path d="M415.8,217.2 L407.0,219.2 L409.7,210.6 z" class="punta-rayo"/>
+<line x1="330.0" y1="190.0" x2="226.0" y2="157.0" class="fig-rayo-virtual"/>
+<line x1="122.0" y1="124.0" x2="330.0" y2="157.0" class="fig-rayo"/>
+<path d="M226.0,140.5 L217.6,143.7 L219.0,134.8 z" class="punta-rayo"/>
+<line x1="330.0" y1="157.0" x2="552.0" y2="157.0" class="fig-rayo"/>
+<path d="M420.0,157.0 L412.2,161.5 L412.2,152.5 z" class="punta-rayo"/>
+<line x1="330.0" y1="157.0" x2="226.0" y2="157.0" class="fig-rayo-virtual"/>
+<line x1="122.0" y1="190.0" x2="122.0" y2="124.0" class="fig-objeto" marker-end="url(#F-10-1-divergente-obj)"/>
+<line x1="226.0" y1="190.0" x2="226.0" y2="157.0" class="fig-imagen fig-imagen-virtual" marker-end="url(#F-10-1-divergente-obj)"/>
+<text x="122.0" y="228.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">objeto</text>
+<text x="226.0" y="228.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">imagen virtual</text>
+<circle cx="167.8" cy="111.0" r="9" class="fig-num"/><text x="167.8" y="115.5" class="fig-num-texto fig-halo" text-anchor="middle">1</text>
+<circle cx="219.8" cy="142.0" r="9" class="fig-num"/><text x="219.8" y="146.5" class="fig-num-texto fig-halo" text-anchor="middle">2</text>
+<circle cx="271.8" cy="134.8" r="9" class="fig-num"/><text x="271.8" y="139.3" class="fig-num-texto fig-halo" text-anchor="middle">3</text>
+<text x="14.0" y="24.0" class="fig-nota fig-halo" text-anchor="start">Criterio DIN: luz →; origen en O; + a la derecha y hacia arriba</text>
+<text x="14.0" y="308.0" class="fig-nota fig-halo" text-anchor="start">s = −80 cm · s′ = −40 cm → f′ = −80 cm · A = +0,5 · y′ = 1,5 cm</text>
+<text x="14.0" y="40.0" class="fig-nota fig-halo" text-anchor="start">alturas ×8 respecto a las distancias</text></svg>

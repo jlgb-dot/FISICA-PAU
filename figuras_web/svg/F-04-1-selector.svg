@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" role="img" aria-labelledby="F-04-1-selector-t F-04-1-selector-d" class="fig">
+<title id="F-04-1-selector-t">Selector de velocidades: campos eléctrico y magnético cruzados</title><desc id="F-04-1-selector-d">Entre dos placas, la de abajo positiva, hay un campo eléctrico vertical hacia arriba y, en la misma región, un campo magnético saliente. Una carga positiva entra con velocidad horizontal: la fuerza eléctrica apunta hacia arriba y la magnética hacia abajo. Si v es igual a E entre B, se anulan y la carga sigue en línea recta.</desc><defs><marker id="F-04-1-selector-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-04-1-selector-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-04-1-selector-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-04-1-selector-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-04-1-selector-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-04-1-selector-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<rect x="110" y="100" width="320" height="160" class="fig-Bzona"/>
+<g opacity="0.6">
+<circle cx="130.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="130.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="170.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="170.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="210.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="210.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="250.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="250.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="290.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="290.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="330.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="330.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="370.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="370.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="410.0" cy="120.0" r="6" class="fig-Bmarca"/><circle cx="410.0" cy="120.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="130.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="130.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="170.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="170.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="210.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="210.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="250.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="250.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="290.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="290.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="330.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="330.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="370.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="370.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="410.0" cy="160.0" r="6" class="fig-Bmarca"/><circle cx="410.0" cy="160.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="130.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="130.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="170.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="170.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="210.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="210.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="250.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="250.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="290.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="290.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="330.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="330.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="370.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="370.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="410.0" cy="200.0" r="6" class="fig-Bmarca"/><circle cx="410.0" cy="200.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="130.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="130.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="170.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="170.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="210.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="210.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="250.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="250.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="290.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="290.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="330.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="330.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="370.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="370.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+<circle cx="410.0" cy="240.0" r="6" class="fig-Bmarca"/><circle cx="410.0" cy="240.0" r="1.8" class="fig-Bmarca-punto"/>
+</g>
+<rect x="110" y="260" width="320" height="12" class="fig-placa"/>
+<rect x="110" y="88" width="320" height="12" class="fig-placa"/>
+<text x="98.0" y="272.0" class="fig-texto" text-anchor="end">+</text>
+<text x="98.0" y="100.0" class="fig-texto" text-anchor="end">−</text>
+<line x1="390.0" y1="252.0" x2="390.0" y2="108.0" class="vec vec-campo " marker-end="url(#F-04-1-selector-campo)" />
+<g class="fig-etq-campo"><text x="398.0" y="134.0" class="fig-texto fig-etq-campo">E</text><path d="M398.0,119.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<g class="fig-etq-B"><text x="440.0" y="110.0" class="fig-texto fig-etq-B">B</text><path d="M440.0,95.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="440.0" y="130.0" class="fig-pequena" text-anchor="start">(⊙)</text>
+<line x1="40" y1="180.0" x2="510" y2="180.0" class="fig-tray"/>
+<circle cx="200.0" cy="180.0" r="11" class="fig-carga fig-carga-pos"/><text x="200.0" y="186.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<line x1="214.0" y1="182.0" x2="290.0" y2="182.0" class="vec vec-vel " marker-end="url(#F-04-1-selector-vel)" />
+<g class="fig-etq-vel"><text x="272.0" y="208.0" class="fig-texto fig-etq-vel">v</text><path d="M272.0,193.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="200.0" y1="166.0" x2="200.0" y2="110.0" class="vec vec-fuerza " marker-end="url(#F-04-1-selector-fuerza)" />
+<g class="fig-etq-fuerza"><text x="180.0" y="130.0" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">e</tspan></text><path d="M180.0,115.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<line x1="200.0" y1="194.0" x2="200.0" y2="250.0" class="vec vec-fuerza " marker-end="url(#F-04-1-selector-fuerza)" />
+<g class="fig-etq-fuerza"><text x="176.0" y="246.0" class="fig-texto fig-etq-fuerza">F<tspan baseline-shift="sub" font-size="70%">m</tspan></text><path d="M176.0,231.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<text x="270.0" y="300.0" class="fig-nota" text-anchor="middle">qE hacia +y y qvB hacia −y: se anulan solo si v = E/B (no depende de q ni de m).</text>
+<text x="270.0" y="318.0" class="fig-nota" text-anchor="middle">Más rápidas se desvían hacia −y; más lentas, hacia +y (para q > 0).</text></svg>

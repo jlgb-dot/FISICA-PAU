@@ -1,0 +1,234 @@
+[
+ {
+  "id": "W-12-01",
+  "tema": "12",
+  "leccion": "12-1",
+  "pregunta": "¿Por qué una luz roja muy potente no arranca electrones y una luz azul débil sí?",
+  "etiquetas": [
+   "efecto fotoeléctrico",
+   "fotón",
+   "frecuencia umbral"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Imagina que para tirar un bote de una estantería hace falta un buen pelotazo. Puedes lanzarle un millón de pelotas de pimpón, una a una, y no se mueve. Una sola pelota de tenis lo tira. La luz roja son muchas pelotas flojas; la azul, pocas pero fuertes."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Un fotón rojo (700 nm) lleva 1,8 eV; uno azul (450 nm), 2,8 eV. Si el trabajo de extracción es, por ejemplo, 2,3 eV, el azul lo supera y el rojo no. Cada electrón absorbe **un** fotón: da igual que lleguen 3,5·10²⁰ fotones rojos por segundo."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Con láseres muy intensos sí se observa la absorción de varios fotones a la vez (efecto fotoeléctrico multifotónico): es un proceso muy poco probable, que a las intensidades de una lámpara no ocurre en la práctica. La teoría clásica, en cambio, predecía que cualquier frecuencia acabaría arrancando electrones si se esperaba lo suficiente."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-OrdTit-D-a1"
+  ],
+  "figura": "F-12-1-celula",
+  "verificacion": "verif/porque_12-1.py"
+ },
+ {
+  "id": "W-12-02",
+  "tema": "12",
+  "leccion": "12-1",
+  "pregunta": "¿Por qué un hierro al calentarlo se pone primero rojo y luego casi blanco?",
+  "etiquetas": [
+   "cuerpo negro",
+   "radiación térmica",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Todo lo caliente brilla, aunque a veces con una luz que no vemos. Cuanto más caliente está, más brilla y más se acerca su color al azul. El hierro primero enseña el rojo; muy caliente emite todos los colores a la vez y lo vemos blanco."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Un cuerpo emite **radiación térmica** de todas las frecuencias, con un máximo que se desplaza hacia frecuencias mayores (λ menores) al subir la temperatura, y la potencia total crece mucho."
+    },
+    {
+     "t": "figura",
+     "ref": "F-12-1-cuerpo-negro"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La física clásica (Rayleigh-Jeans) predecía que la emisión crecería sin límite a longitudes de onda cortas: la «catástrofe ultravioleta». Planck (1900) la resolvió suponiendo que la energía se intercambia en paquetes $hf$: los de frecuencia alta cuestan tanta energía que casi nunca se producen."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-12-1-cuerpo-negro",
+  "verificacion": null
+ },
+ {
+  "id": "W-12-03",
+  "tema": "12",
+  "leccion": "12-1",
+  "pregunta": "¿Por qué una placa solar produce electricidad solo con luz, sin moverse nada?",
+  "etiquetas": [
+   "efecto fotoeléctrico",
+   "energía solar",
+   "tecnología"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La luz que llega es una lluvia de paquetitos de energía. En la placa, cada paquete puede soltar un electrón de su sitio. Si la placa está hecha para empujar esos electrones en una dirección, ya tienes corriente eléctrica."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "En un semiconductor (silicio), un fotón con energía suficiente libera un electrón **dentro** del material (efecto fotovoltaico, pariente del fotoeléctrico). Una unión entre dos tipos de silicio crea un campo que separa las cargas. Los fotones con $hf$ menor que el mínimo no sirven."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La energía que sobra por encima del mínimo se pierde como calor y los fotones por debajo atraviesan la placa: por eso una célula de silicio de una sola unión no puede superar en torno a un 30 % de rendimiento con luz solar."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-12-1-celula",
+  "verificacion": null
+ },
+ {
+  "id": "W-12-04",
+  "tema": "12",
+  "leccion": "12-2",
+  "pregunta": "¿Por qué no vemos que las cosas se comporten como ondas?",
+  "etiquetas": [
+   "De Broglie",
+   "difracción",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Las ondas de las cosas grandes son tan, tan pequeñitas que ningún agujero del mundo sirve para verlas. Es como querer notar las olitas que hace una pulga en medio del océano."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "$\\lambda=h/(mv)$ y $h$ es diminuta. Para una persona caminando, $\\lambda\\sim7\\cdot10^{-36}$ m. Para un electrón, décimas de nanómetro: comparable a la separación entre átomos, y por eso sí se difracta en un cristal."
+    },
+    {
+     "t": "figura",
+     "ref": "F-12-2-doble"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Se han observado interferencias con moléculas de cientos y miles de átomos. A medida que el objeto crece, además de acortarse λ, interacciona sin parar con el entorno y pierde la coherencia (decoherencia): por eso el mundo grande parece clásico."
+    }
+   ]
+  },
+  "sale_en": [
+   "Q-12-2-02"
+  ],
+  "figura": "F-12-2-doble",
+  "verificacion": "verif/porque_12-2.py"
+ },
+ {
+  "id": "W-12-05",
+  "tema": "12",
+  "leccion": "12-2",
+  "pregunta": "¿Por qué no se puede saber a la vez dónde está un electrón y qué velocidad lleva?",
+  "etiquetas": [
+   "incertidumbre",
+   "Heisenberg",
+   "onda-partícula"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Una ola larga y repetida tiene muy claro cada cuánto sube y baja, pero no está en ningún sitio concreto. Un solo chapoteo está en un sitio muy claro, pero no se puede decir cada cuánto se repite. El electrón es las dos cosas a la vez y no puede tener todo definido."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Una onda de λ única (momento exacto, $p=h/\\lambda$) se extiende por todo el espacio. Para localizarla hay que sumar muchas λ distintas, es decir, muchos momentos posibles:"
+    },
+    {
+     "t": "formula",
+     "latex": "\\Delta x\\,\\Delta p\\ge\\frac{h}{4\\pi}"
+    },
+    {
+     "t": "figura",
+     "ref": "F-12-2-incertidumbre"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Es una propiedad matemática de cualquier onda (anchos de un paquete y de su transformada de Fourier). Explica por qué los electrones no caen al núcleo: confinar un electrón en $10^{-10}$ m le obliga a una dispersión de velocidades del orden de $6\\cdot10^{5}$ m/s."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-12-2-03"
+  ],
+  "figura": "F-12-2-incertidumbre",
+  "verificacion": "verif/porque_12-2.py"
+ },
+ {
+  "id": "W-12-06",
+  "tema": "12",
+  "leccion": "12-2",
+  "pregunta": "¿Por qué los científicos usan electrones, y no luz, para ver un virus?",
+  "etiquetas": [
+   "microscopio electrónico",
+   "resolución",
+   "tecnología"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Para dibujar detalles finos necesitas un lápiz de punta fina. La luz que vemos es un lápiz demasiado gordo para un virus. Los electrones rápidos son un lápiz afiladísimo."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "La resolución está limitada por λ. Con luz, unos 500 nm; un virus mide unos 100 nm. Con electrones de 100 kV, λ es de unos 3,9 pm (cálculo no relativista), cien mil veces menor."
+    },
+    {
+     "t": "figura",
+     "ref": "F-12-2-microscopio"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "A 100 kV el electrón va a más de la mitad de la velocidad de la luz: el cálculo correcto es relativista y da unos 3,7 pm. En la práctica la resolución la limitan las aberraciones de las lentes magnéticas, no λ."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-Sup2A-D-b2"
+  ],
+  "figura": "F-12-2-microscopio",
+  "verificacion": "verif/porque_12-2.py"
+ }
+]

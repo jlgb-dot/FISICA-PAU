@@ -1,0 +1,465 @@
+{
+ "id": "04-1",
+ "tema": "04",
+ "bloque": "B",
+ "titulo": "Campo magnético: Lorentz, cargas e hilos",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato04campmagnetico, págs. [194]-[247] (campo magnético, ley de Lorentz, MCU de una carga, campos E y B, campo de un hilo, fuerza entre hilos; espira, solenoide y materiales como ampliación)",
+ "duracion_min": 60,
+ "prerrequisitos": [
+  "03-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Origen del campo magnético (cargas en movimiento) y paralelismo entre imanes y corrientes",
+   "Ley de Lorentz (operativa): fuerza sobre una carga, trayectorias, radio de giro (**se deduce siempre**)",
+   "Campo no conservativo: la fuerza magnética no hace trabajo",
+   "Campo de una corriente rectilínea (se aplica, no se deduce) y superposición de dos",
+   "Fuerza entre conductores paralelos (**F/L se deduce siempre**) y sobre un hilo en un campo",
+   "Cargas en campos eléctricos y magnéticos superpuestos"
+  ],
+  "no_se_exige": [
+   "Deducción matemática del campo de un hilo o de la fuerza sobre un hilo (ley de Biot y Savart)",
+   "Expresiones del campo de una espira, una bobina o un solenoide",
+   "Comportamiento magnético de la materia",
+   "Más de dos corrientes en los problemas"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Las **cargas en movimiento** crean campo magnético y lo sienten: la fuerza $\\vec F=q\\,\\vec v\\times\\vec B$ es siempre **perpendicular** a la velocidad, así que curva las trayectorias sin cambiar la rapidez."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "La fuerza magnética es como el **timón** de un barco: empuja de lado, cambia la dirección y nunca acelera ni frena. Si el timón se mantiene fijo y el barco va siempre igual de rápido, da vueltas en círculo: eso hace una carga en un campo uniforme."
+    }
+   ],
+   "donde_falla": "El timón solo funciona si el barco se mueve, igual que la fuerza magnética (es proporcional a $v$); pero un timón también frena algo por rozamiento con el agua, y la fuerza magnética no frena nada. Además, con más velocidad el «timón magnético» empuja más fuerte.",
+   "figura": "F-04-1-lorentz"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Solo se exige la ley de Lorentz **operativa**. Se aplica (no se deduce) el campo de un hilo rectilíneo y la fuerza sobre un hilo; como mucho **dos corrientes**, con atención a los vectores. Se deducen siempre el **radio de giro** y la **fuerza por unidad de longitud entre hilos** (§4.2). Las cuestiones sobre el origen del campo insisten en que solo lo crean cargas en movimiento y en el paralelismo entre imanes y corrientes."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Origen y representación.** El campo magnético lo crean **cargas en movimiento**: corrientes (experiencia de Oersted: una corriente desvía una brújula) y, dentro de los imanes, corrientes atómicas. Sus líneas son **cerradas** (no hay polos sueltos); en un imán salen del norte y entran por el sur. Unidad: tesla (T). En el papel: ⊙ sale hacia ti, ⊗ entra."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Ley de Lorentz.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec F=q\\,\\vec v\\times\\vec B\\qquad F=|q|\\,vB\\operatorname{sen}\\alpha",
+    "simbolos": [
+     {
+      "s": "\\vec B",
+      "que": "campo magnético",
+      "unidad": "T"
+     },
+     {
+      "s": "\\alpha",
+      "que": "ángulo entre $\\vec v$ y $\\vec B$",
+      "unidad": "°"
+     }
+    ],
+    "lectura": "Sentido: regla de la mano derecha (o sacacorchos) de v hacia B; si la carga es negativa, al revés."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Si…",
+     "Fuerza",
+     "Movimiento"
+    ],
+    "filas": [
+     [
+      "$\\vec v\\parallel\\vec B$",
+      "nula",
+      "MRU"
+     ],
+     [
+      "$\\vec v\\perp\\vec B$",
+      "$|q|vB$, centrípeta",
+      "MCU"
+     ],
+     [
+      "otro ángulo",
+      "por la componente perpendicular",
+      "hélice (cualitativo)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**Radio de giro (deducción obligatoria)**: $|q|vB=m\\dfrac{v^2}{R}\\Rightarrow R=\\dfrac{mv}{|q|B}$, y el periodo $T=\\dfrac{2\\pi m}{|q|B}$ no depende de $v$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-04-1-lorentz"
+   },
+   {
+    "t": "p",
+    "texto": "**Campo no conservativo.** Como $\\vec F\\perp\\vec v$, la fuerza magnética **no hace trabajo**: la energía cinética de la carga no cambia y no se le puede asociar una energía potencial."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Campos eléctrico y magnético juntos.** $\\vec F=q(\\vec E+\\vec v\\times\\vec B)$. Dos montajes típicos: acelerar con una diferencia de potencial y luego curvar con $\\vec B$ (velocidad deducida + radio deducido), y el **selector de velocidades** ($v=E/B$)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-04-1-acelerador"
+   },
+   {
+    "t": "p",
+    "texto": "**4. Campo de una corriente rectilínea indefinida** (se aplica sin deducirla):"
+   },
+   {
+    "t": "formula",
+    "latex": "B=\\frac{\\mu_0 I}{2\\pi d}",
+    "simbolos": [
+     {
+      "s": "\\mu_0",
+      "que": "permeabilidad del vacío, $4\\pi\\cdot10^{-7}$",
+      "unidad": "T m A⁻¹"
+     },
+     {
+      "s": "d",
+      "que": "distancia al hilo",
+      "unidad": "m"
+     }
+    ],
+    "lectura": "Líneas: circunferencias centradas en el hilo. Mano derecha: pulgar = corriente, dedos = sentido de B."
+   },
+   {
+    "t": "figura",
+    "ref": "F-04-1-hilo"
+   },
+   {
+    "t": "p",
+    "texto": "Con dos hilos, **superposición vectorial**: entre dos corrientes del mismo sentido, sus campos son opuestos; fuera de ellas, del mismo sentido."
+   },
+   {
+    "t": "p",
+    "texto": "Una espira o una bobina con corriente crean líneas como las de un imán (las expresiones de su campo **no se exigen**)."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Fuerza sobre un hilo y entre hilos.** Sobre un tramo recto de longitud $L$ en un campo uniforme, $\\vec F=I\\,\\vec L\\times\\vec B$. Entre dos hilos paralelos (deducción obligatoria):"
+   },
+   {
+    "t": "formula",
+    "latex": "\\frac{F}{L}=I_2B_1=\\frac{\\mu_0I_1I_2}{2\\pi d}",
+    "lectura": "Corrientes del mismo sentido se atraen; de sentidos opuestos se repelen."
+   },
+   {
+    "t": "figura",
+    "ref": "F-04-1-dos-hilos"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La ley de Biot y Savart y la deducción del campo de un hilo; las expresiones del campo de una espira o de un solenoide; espectrómetro de masas y ciclotrón (son aplicaciones del radio de giro, útiles como práctica); el comportamiento magnético de la materia."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Radio de giro",
+    "texto": "**«m-v arriba, q-B abajo»**: $R=\\dfrac{mv}{|q|B}$."
+   },
+   {
+    "para": "Sentido de la fuerza",
+    "texto": "**«De v hacia B, el sacacorchos avanza hacia F»**; y **«negativa, al revés»**."
+   },
+   {
+    "para": "Producto vectorial",
+    "texto": "**«i-j-k en orden, positivo; al revés, negativo»**: $\\vec i\\times\\vec j=\\vec k$, $\\vec j\\times\\vec i=-\\vec k$."
+   },
+   {
+    "para": "Hilos",
+    "texto": "**«Corrientes amigas se atraen»** (al revés que las cargas). Truco: $\\mu_0/2\\pi=2\\cdot10^{-7}$."
+   },
+   {
+    "para": "Trabajo magnético",
+    "texto": "**«El campo magnético es un timón, no un motor»**: no hace trabajo."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Campo eléctrico ↔ campo magnético",
+    "cabecera": [
+     "Rasgo",
+     "Eléctrico",
+     "Magnético",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Lo crea",
+      "cualquier carga",
+      "cargas en movimiento",
+      "—"
+     ],
+     [
+      "Actúa sobre",
+      "cualquier carga",
+      "cargas en movimiento",
+      "—"
+     ],
+     [
+      "Fuerza",
+      "$q\\vec E$, paralela a $\\vec E$",
+      "$q\\vec v\\times\\vec B$, perpendicular a $\\vec v$ y $\\vec B$",
+      "—"
+     ],
+     [
+      "Trabajo",
+      "sí: cambia la energía cinética",
+      "nunca",
+      "—"
+     ],
+     [
+      "Conservativo",
+      "sí (potencial)",
+      "no",
+      "—"
+     ],
+     [
+      "Líneas",
+      "abiertas: de + a −",
+      "cerradas",
+      "No hay «cargas magnéticas» sueltas"
+     ]
+    ],
+    "donde_falla": "Parecen dos campos distintos, pero son dos caras del mismo campo electromagnético: lo que un observador ve como eléctrico, otro en movimiento lo ve en parte como magnético (no se exige)."
+   },
+   {
+    "titulo": "Imán ↔ bobina con corriente",
+    "cabecera": [
+     "Rasgo",
+     "Imán de barra",
+     "Bobina (solenoide)",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Polos",
+      "norte y sur",
+      "norte y sur (según el sentido de I)",
+      "—"
+     ],
+     [
+      "Líneas fuera",
+      "de N a S",
+      "de N a S",
+      "—"
+     ],
+     [
+      "Origen",
+      "corrientes atómicas",
+      "corriente en el cable",
+      "—"
+     ],
+     [
+      "Se puede apagar",
+      "no",
+      "sí, cortando la corriente",
+      "En un electroimán sí"
+     ]
+    ],
+    "donde_falla": "La bobina necesita una pila; el imán no. Pero el origen es el mismo: cargas en movimiento."
+   }
+  ],
+  "deducciones": [
+   "radioB",
+   "FL",
+   "vdv"
+  ],
+  "errores": [
+   {
+    "error": "Olvidar invertir el sentido de la fuerza con una carga negativa.",
+    "coste": "el sentido del vector",
+    "como_evitarlo": "Calcula $\\vec v\\times\\vec B$ y multiplica por $q$ **con su signo**."
+   },
+   {
+    "error": "Escribir $R=mv/qB$ sin deducirlo.",
+    "coste": "−0,25",
+    "como_evitarlo": "Una línea: $|q|vB=mv^2/R$."
+   },
+   {
+    "error": "Decir que la fuerza magnética cambia la rapidez o hace trabajo.",
+    "coste": "puntos del concepto",
+    "como_evitarlo": "$\\vec F\\perp\\vec v$ siempre."
+   },
+   {
+    "error": "Sumar los módulos de los campos de dos hilos sin mirar sentidos.",
+    "coste": "el resultado",
+    "como_evitarlo": "Mano derecha en cada hilo, dibuja cada $\\vec B$ y suma como vectores."
+   },
+   {
+    "error": "Distancias en cm en $B=\\mu_0I/2\\pi d$.",
+    "coste": "−0,1 y el resultado",
+    "como_evitarlo": "Pasa a metros en la línea de datos."
+   },
+   {
+    "error": "Decir que corrientes del mismo sentido se repelen.",
+    "coste": "el sentido",
+    "como_evitarlo": "«Corrientes amigas se atraen»."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-04-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2023-ResA-B2-b",
+    "nivel": 2
+   },
+   {
+    "ref": "P-04-1-02",
+    "nivel": 2,
+    "nota": "Es el problema del **modelo oficial 26-27**, con sus criterios de corrección."
+   },
+   {
+    "ref": "2025-Sup2A-B-b1",
+    "nivel": 3
+   },
+   {
+    "ref": "2026-OrdInc-B-b2",
+    "nivel": 3,
+    "nota": "Hilos: prioridad alta."
+   },
+   {
+    "ref": "2025-TitB-B-b1",
+    "nivel": 3,
+    "nota": "Hilos: prioridad alta (con F/L deducida)."
+   },
+   {
+    "ref": "2025-Sup2B-B-b2",
+    "nivel": 3
+   },
+   {
+    "ref": "P-04-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-04-1-01"
+   },
+   {
+    "ref": "2026-OrdInc-B-a2"
+   }
+  ],
+  "porque": [
+   "W-04-01",
+   "W-04-02",
+   "W-04-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-04-1-01",
+    "enunciado": "Una carga se mueve paralela a un campo magnético uniforme. La fuerza magnética es…",
+    "opciones": [
+     "máxima",
+     "nula",
+     "perpendicular a v",
+     "igual a qvB"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\operatorname{sen}0^\\circ=0$: sigue en línea recta."
+   },
+   {
+    "id": "T-04-1-02",
+    "enunciado": "Al entrar en un campo magnético uniforme perpendicular, la energía cinética de un protón…",
+    "opciones": [
+     "aumenta",
+     "disminuye",
+     "no cambia",
+     "oscila"
+    ],
+    "correcta": 2,
+    "explicacion": "La fuerza es perpendicular a $\\vec v$: no hace trabajo."
+   },
+   {
+    "id": "T-04-1-03",
+    "enunciado": "Si se duplica la velocidad de una carga en un campo uniforme perpendicular, el radio de su órbita…",
+    "opciones": [
+     "se reduce a la mitad",
+     "no cambia",
+     "se duplica",
+     "se cuadruplica"
+    ],
+    "correcta": 2,
+    "explicacion": "$R=mv/(|q|B)\\propto v$; el periodo no cambia."
+   },
+   {
+    "id": "T-04-1-04",
+    "enunciado": "$\\vec i\\times\\vec k$ es igual a…",
+    "opciones": [
+     "$\\vec j$",
+     "$-\\vec j$",
+     "$\\vec k$",
+     "$\\vec 0$"
+    ],
+    "correcta": 1,
+    "explicacion": "Orden cíclico i→j→k; $\\vec k\\times\\vec i=\\vec j$, así que $\\vec i\\times\\vec k=-\\vec j$."
+   },
+   {
+    "id": "T-04-1-05",
+    "enunciado": "Dos hilos paralelos con corrientes en el mismo sentido…",
+    "opciones": [
+     "se repelen",
+     "se atraen",
+     "no interaccionan",
+     "giran"
+    ],
+    "correcta": 1,
+    "explicacion": "Corrientes del mismo sentido se atraen."
+   },
+   {
+    "id": "T-04-1-06",
+    "enunciado": "Si se duplica la distancia a un hilo con corriente, el campo magnético…",
+    "opciones": [
+     "se duplica",
+     "se reduce a la mitad",
+     "se reduce a la cuarta parte",
+     "no cambia"
+    ],
+    "correcta": 1,
+    "explicacion": "$B=\\mu_0I/(2\\pi d)\\propto1/d$."
+   },
+   {
+    "id": "T-04-1-07",
+    "enunciado": "¿Qué puede crear un campo magnético?",
+    "opciones": [
+     "solo los imanes",
+     "cualquier carga en reposo",
+     "las cargas en movimiento",
+     "solo la Tierra"
+    ],
+    "correcta": 2,
+    "explicacion": "Corrientes, y en los imanes, corrientes atómicas."
+   }
+  ]
+ }
+}

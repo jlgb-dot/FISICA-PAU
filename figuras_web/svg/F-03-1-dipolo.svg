@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" role="img" aria-labelledby="F-03-1-dipolo-t F-03-1-dipolo-d" class="fig">
+<title id="F-03-1-dipolo-t">Potencial de dos cargas opuestas en los puntos C y D</title><desc id="F-03-1-dipolo-d">Ejes en metros a escala. Carga positiva en A(0,-4) y negativa en B(0,4). El punto C(6,0), sobre el eje X, está a 10 m de las dos cargas, así que su potencial es nulo. El punto D(0,8), sobre el eje Y, está a 12 m de la positiva y a 4 m de la negativa, así que su potencial es negativo.</desc><defs><marker id="F-03-1-dipolo-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-03-1-dipolo-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-03-1-dipolo-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-03-1-dipolo-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-03-1-dipolo-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-03-1-dipolo-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker></defs>
+<line x1="100" y1="250" x2="330" y2="250" class="fig-eje" marker-end="url(#F-03-1-dipolo-cota)"/>
+<line x1="120" y1="270" x2="120" y2="40" class="fig-eje" marker-end="url(#F-03-1-dipolo-cota)"/>
+<text x="326.0" y="272.0" class="fig-pequena" text-anchor="end">x</text>
+<text x="128.0" y="52.0" class="fig-pequena" text-anchor="start">y (m)</text>
+<line x1="120" y1="338" x2="252" y2="250" class="fig-auxiliar"/>
+<line x1="120" y1="162" x2="252" y2="250" class="fig-auxiliar"/>
+<circle cx="120.0" cy="338.0" r="13" class="fig-carga fig-carga-pos"/><text x="120.0" y="344.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<circle cx="120.0" cy="162.0" r="13" class="fig-carga fig-carga-neg"/><text x="120.0" y="168.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="100.0" y="344.0" class="fig-texto" text-anchor="end">A(0,−4) +q</text>
+<text x="100.0" y="168.0" class="fig-texto" text-anchor="end">B(0,4) −q</text>
+<circle cx="252.0" cy="250.0" r="4.5" class="fig-punto"/><text x="246.0" y="272.0" class="fig-texto" text-anchor="end">C(6,0)</text>
+<circle cx="120.0" cy="74.0" r="4.5" class="fig-punto"/><text x="130.0" y="78.0" class="fig-texto" text-anchor="start">D(0,8)</text>
+<text x="194.0" y="316.0" class="fig-pequena" text-anchor="start">10 m</text>
+<text x="194.0" y="200.0" class="fig-pequena" text-anchor="start">10 m</text>
+<text x="360.0" y="90.0" class="fig-texto" text-anchor="start">C equidista de +q y −q:</text>
+<text x="360.0" y="112.0" class="fig-texto" text-anchor="start">V(C) = 0</text>
+<text x="360.0" y="150.0" class="fig-texto" text-anchor="start">D está a 12 m de +q</text>
+<text x="360.0" y="172.0" class="fig-texto" text-anchor="start">y a 4 m de −q: V(D) < 0</text>
+<text x="360.0" y="230.0" class="fig-pequena" text-anchor="start">Una carga positiva que va</text>
+<text x="360.0" y="248.0" class="fig-pequena" text-anchor="start">de C a D baja de potencial:</text>
+<text x="360.0" y="266.0" class="fig-pequena" text-anchor="start">el campo hace trabajo positivo</text></svg>

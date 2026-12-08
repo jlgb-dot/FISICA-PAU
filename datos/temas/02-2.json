@@ -1,0 +1,473 @@
+{
+ "id": "02-2",
+ "tema": "02",
+ "bloque": "A",
+ "titulo": "Campo gravitatorio: fuerza, campo y energía",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato02campgravitatorio, págs. [90]-[97] (ley de gravitación, campo, energía potencial, potencial y trabajo)",
+ "duracion_min": 45,
+ "prerrequisitos": [
+  "01c",
+  "02-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Ley de gravitación universal (vectorial y en módulo)",
+   "Intensidad de campo y principio de superposición (como máximo dos masas sobre una tercera)",
+   "Carácter conservativo, energía potencial, potencial y trabajo; interpretación del signo y del origen",
+   "Relación campo-potencial en una dimensión",
+   "Balances de energía con energía potencial gravitatoria; velocidad de escape (deducción obligatoria)"
+  ],
+  "no_se_exige": [
+   "Deducción de la expresión del campo gravitatorio terrestre",
+   "Concepto de gradiente",
+   "Problemas con más de dos masas"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Cada masa crea a su alrededor un **campo**: en cada punto, un vector $\\vec g$ que dice qué fuerza sufre cada kilo que pongas ahí, y un número $V$ que dice cuánta energía tiene ese kilo por estar ahí."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Piensa en una cama elástica con una bola de bolos en el centro. La tela se hunde: **cuánto se hunde** en cada sitio es el potencial $V$ (más hondo cerca de la masa) y **lo empinada que está** es el campo $\\vec g$ (más fuerza donde más pendiente)."
+    },
+    {
+     "t": "p",
+     "texto": "Una canica rueda siempre cuesta abajo: hacia donde el potencial baja. Para sacarla del hoyo hasta el borde (el «cero», muy lejos) hay que darle energía."
+    }
+   ],
+   "donde_falla": "La cama elástica funciona porque la Tierra tira de la canica hacia abajo: usa la gravedad para explicar la gravedad. Además es una superficie en 2D; el campo real llena el espacio en 3D y nada «se hunde». Lo que sí es correcto: la pendiente del potencial es el campo ($g=-dV/dr$ en 1D).",
+   "figura": "F-02-2-pozo"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Como máximo **dos masas** sobre una tercera, con **especial atención a los vectores**. La relación campo-potencial, solo en **una dimensión**. No se pide deducir el campo terrestre."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Ley de gravitación universal.** Dos masas puntuales se atraen con una fuerza central (sobre la recta que las une), proporcional a las masas e inversamente proporcional al cuadrado de la distancia:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec F=-G\\,\\frac{M\\,m}{r^2}\\,\\vec u_r\\qquad F=G\\,\\frac{M\\,m}{r^2}",
+    "simbolos": [
+     {
+      "s": "G",
+      "que": "constante de gravitación, 6,67·10⁻¹¹",
+      "unidad": "N m² kg⁻²"
+     },
+     {
+      "s": "M, m",
+      "que": "masas",
+      "unidad": "kg"
+     },
+     {
+      "s": "r",
+      "que": "distancia entre ellas",
+      "unidad": "m"
+     },
+     {
+      "s": "\\vec u_r",
+      "que": "vector unitario de M hacia m",
+      "unidad": "—"
+     }
+    ],
+    "lectura": "F vector igual a menos G por M por m entre r al cuadrado, por u sub r"
+   },
+   {
+    "t": "p",
+    "texto": "El **signo menos** dice que la fuerza apunta hacia $M$, al revés que $\\vec u_r$: siempre es atractiva. Sobre $M$ actúa una fuerza igual y opuesta (3.ª ley de Newton). $G$ es tan pequeña que la atracción solo se nota cuando una de las masas es enorme."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Campo gravitatorio.** Es la fuerza por unidad de masa. Lo crea $M$ aunque no haya nada en el punto:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec g=\\frac{\\vec F}{m}=-G\\,\\frac{M}{r^2}\\,\\vec u_r\\qquad \\vec F=m\\,\\vec g",
+    "simbolos": [
+     {
+      "s": "\\vec g",
+      "que": "intensidad de campo",
+      "unidad": "N kg⁻¹ = m s⁻²"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Las líneas de campo son radiales y entran en la masa. Con dos masas se aplica el **principio de superposición**: el campo total es la **suma vectorial**, $\\vec g_T=\\vec g_1+\\vec g_2$. Se suman componentes, nunca módulos."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Fuerza conservativa y energía potencial.** El trabajo de una fuerza central no depende del camino, solo del punto inicial y del final. Por eso se le puede asociar una energía potencial, con $W_{A\\to B}=-\\Delta E_p$. Lo que tiene significado físico es la **diferencia** de energía potencial. Con el origen en el infinito:"
+   },
+   {
+    "t": "formula",
+    "latex": "E_p=-G\\,\\frac{M\\,m}{r}",
+    "simbolos": [
+     {
+      "s": "E_p",
+      "que": "energía potencial del par de masas",
+      "unidad": "J"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Es siempre negativa y sube hacia cero al alejar las masas. Cerca de la superficie, con el origen en el suelo, se usa $\\Delta E_p\\approx m g h$: es otro origen y vale si $h\\ll R$."
+   },
+   {
+    "t": "p",
+    "texto": "**4. Potencial.** Energía potencial por unidad de masa. Es un **escalar**: con dos masas se suman los potenciales con su signo."
+   },
+   {
+    "t": "formula",
+    "latex": "V=\\frac{E_p}{m}=-G\\,\\frac{M}{r}\\qquad V_T=V_1+V_2\\qquad W_{A\\to B}=-m\\,(V_B-V_A)",
+    "simbolos": [
+     {
+      "s": "V",
+      "que": "potencial gravitatorio",
+      "unidad": "J kg⁻¹"
+     }
+    ]
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Signo de $W_{A\\to B}$ (trabajo del campo)",
+     "Qué significa"
+    ],
+    "filas": [
+     [
+      "$W>0$",
+      "Lo hace el campo: proceso espontáneo (la masa se acerca, baja de potencial)"
+     ],
+     [
+      "$W<0$",
+      "Hace falta un agente externo (la masa se aleja, sube de potencial)"
+     ],
+     [
+      "$W=0$",
+      "A y B en la misma superficie equipotencial"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Las **superficies equipotenciales** de una masa son esferas concéntricas, perpendiculares a las líneas de campo."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Campo y potencial en una dimensión.** El campo apunta hacia donde el potencial disminuye, y su valor es la pendiente:"
+   },
+   {
+    "t": "formula",
+    "latex": "g=-\\frac{dV}{dr}"
+   },
+   {
+    "t": "p",
+    "texto": "**6. Conservación de la energía.** Si solo actúa la gravedad, $E_c+E_p$ se mantiene. Su aplicación estrella es la **velocidad de escape**, que hay que deducir siempre (tarjeta de deducciones)."
+   },
+   {
+    "t": "figura",
+    "ref": "F-02-2-dos-masas"
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Superposición",
+    "texto": "**«Vectores con vectores, números con números».** $\\vec g$ se suma con flechas (componentes); $V$ se suma con signos.",
+    "por_que_funciona": "Separa en tu cabeza las dos sumas que más se confunden."
+   },
+   {
+    "para": "Signo menos de $\\vec F$ y $\\vec g$",
+    "texto": "**«Menos = me atrae».** El signo menos apunta hacia la masa.",
+    "por_que_funciona": "$\\vec u_r$ sale de la masa; el menos le da la vuelta."
+   },
+   {
+    "para": "Campo frente a potencial",
+    "texto": "**«El campo cae con r², el potencial con r».** Si te alejas al doble, el campo se divide por 4 y el potencial por 2."
+   },
+   {
+    "para": "Potencial de varias masas",
+    "texto": "**«Una suma de negativos nunca da cero».** El potencial gravitatorio solo se anula en el infinito."
+   },
+   {
+    "para": "Signo del trabajo",
+    "texto": "**«Cuesta abajo, gratis».** Si la masa baja de potencial (se acerca), el campo trabaja a favor: $W>0$."
+   },
+   {
+    "para": "Velocidad de escape",
+    "texto": "**«Para escapar, energía cero».** Y **escape = órbita × √2** en el mismo radio."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Campo gravitatorio ↔ campo eléctrico",
+    "cabecera": [
+     "Magnitud",
+     "Gravitatorio",
+     "Eléctrico",
+     "Dónde falla la analogía"
+    ],
+    "filas": [
+     [
+      "Fuente",
+      "masa (siempre positiva)",
+      "carga (+ o −)",
+      "No hay masas negativas: la gravedad siempre atrae; la fuerza eléctrica atrae o repele"
+     ],
+     [
+      "Ley",
+      "$F=G\\dfrac{Mm}{r^2}$",
+      "$F=K\\dfrac{Qq}{r^2}$",
+      "$G\\sim10^{-11}$ y $K\\sim10^{10}$: veinte órdenes de magnitud de diferencia"
+     ],
+     [
+      "Campo",
+      "$\\vec g=-G\\dfrac{M}{r^2}\\vec u_r$ (N kg⁻¹)",
+      "$\\vec E=K\\dfrac{Q}{r^2}\\vec u_r$ (N C⁻¹)",
+      "$\\vec g$ siempre entra en la masa; $\\vec E$ sale de las cargas positivas y entra en las negativas"
+     ],
+     [
+      "Potencial",
+      "$V=-G\\dfrac{M}{r}$, siempre < 0",
+      "$V=K\\dfrac{Q}{r}$, signo de $Q$",
+      "El potencial eléctrico de dos cargas de signo contrario se anula a distancia finita; el gravitatorio nunca"
+     ],
+     [
+      "Energía potencial",
+      "$E_p=-G\\dfrac{Mm}{r}$",
+      "$E_p=K\\dfrac{Qq}{r}$",
+      "—"
+     ],
+     [
+      "Medio",
+      "no influye",
+      "$K$ depende del medio",
+      "La gravedad no se puede apantallar; el campo eléctrico sí (jaula de Faraday)"
+     ]
+    ],
+    "donde_falla": "Las fórmulas son gemelas, pero la física no: el signo de las fuentes cambia qué se puede anular y qué no."
+   },
+   {
+    "titulo": "Campo ↔ potencial",
+    "cabecera": [
+     "Rasgo",
+     "Campo $\\vec g$",
+     "Potencial $V$",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Tipo",
+      "vector",
+      "escalar",
+      "—"
+     ],
+     [
+      "Depende de r",
+      "$1/r^2$",
+      "$1/r$",
+      "—"
+     ],
+     [
+      "Con dos masas",
+      "suma vectorial; puede anularse",
+      "suma con signo; no se anula",
+      "La analogía «más campo = más potencial» falla: donde $\\vec g=\\vec 0$, $V$ no es cero"
+     ],
+     [
+      "Unidades",
+      "N kg⁻¹",
+      "J kg⁻¹",
+      "—"
+     ]
+    ],
+    "donde_falla": "Son dos descripciones del mismo campo: una con flechas (fuerza) y otra con alturas (energía)."
+   }
+  ],
+  "deducciones": [
+   "vesc"
+  ],
+  "errores": [
+   {
+    "error": "Sumar los módulos de los campos de dos masas.",
+    "coste": "el resultado del apartado",
+    "como_evitarlo": "Escribe cada $\\vec g$ en componentes ($\\vec i$, $\\vec j$) antes de sumar."
+   },
+   {
+    "error": "Poner flecha al potencial o a la energía, o quitársela al campo.",
+    "coste": "−0,1 (si se repite)",
+    "como_evitarlo": "Antes de entregar, repasa cada símbolo: ¿vector o escalar?"
+   },
+   {
+    "error": "Usar la altura $h$ en lugar de la distancia al centro $r=R+h$.",
+    "coste": "el resultado",
+    "como_evitarlo": "Escribe siempre la línea $r=R+h$ en los datos."
+   },
+   {
+    "error": "Sustituir distancias en km.",
+    "coste": "el resultado o −0,1",
+    "como_evitarlo": "Pasa todo a SI en la línea de datos, con unidades."
+   },
+   {
+    "error": "Confundir el trabajo del campo con el del agente externo.",
+    "coste": "puntos del resultado",
+    "como_evitarlo": "$W_{campo}=-m\\Delta V$ y $W_{ext}=-W_{campo}$. Di siempre cuál calculas."
+   },
+   {
+    "error": "Redondear $\\sqrt{13}$ a 4 o $\\sqrt2$ a 1.",
+    "coste": "−0,1",
+    "como_evitarlo": "Guarda tres cifras en los intermedios."
+   },
+   {
+    "error": "Olvidar unidades en los datos copiados.",
+    "coste": "−0,1 cada una (máx. −0,25)",
+    "como_evitarlo": "La línea de datos también lleva unidades."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-02-2-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2026-OrdInc-A-b1",
+    "nivel": 2
+   },
+   {
+    "ref": "2025-TitA-A-b2",
+    "nivel": 3,
+    "nota": "Usa dos deducciones obligatorias de la lección 02-3: [velocidad orbital](#/extras/deducciones?d=vorb) y [energía mecánica en órbita](#/extras/deducciones?d=Emorb)."
+   },
+   {
+    "ref": "P-02-2-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2025-TitA-A-a"
+   },
+   {
+    "ref": "2026-OrdInc-A-a1"
+   }
+  ],
+  "porque": [
+   "W-02-01",
+   "W-02-02",
+   "W-02-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-02-2-01",
+    "enunciado": "¿En qué unidades del SI se mide la intensidad del campo gravitatorio?",
+    "opciones": [
+     "J kg⁻¹",
+     "N kg⁻¹",
+     "N m² kg⁻²",
+     "kg m⁻²"
+    ],
+    "correcta": 1,
+    "explicacion": "Es fuerza por unidad de masa: N/kg, que equivale a m/s². J/kg es el potencial."
+   },
+   {
+    "id": "T-02-2-02",
+    "enunciado": "Si te alejas de una masa al doble de distancia, el módulo del campo…",
+    "opciones": [
+     "se divide por 2",
+     "se divide por 4",
+     "no cambia",
+     "se multiplica por 2"
+    ],
+    "correcta": 1,
+    "explicacion": "$g\\propto1/r^2$: con $2r$ queda multiplicado por $0{,}25$, es decir, dividido por 4."
+   },
+   {
+    "id": "T-02-2-03",
+    "enunciado": "Si te alejas de una masa al doble de distancia, el potencial…",
+    "opciones": [
+     "se divide por 2 (se acerca a cero)",
+     "se divide por 4",
+     "se hace positivo",
+     "se duplica"
+    ],
+    "correcta": 0,
+    "explicacion": "$V\\propto-1/r$: a doble distancia vale la mitad, sigue siendo negativo y está más cerca de cero (ha aumentado)."
+   },
+   {
+    "id": "T-02-2-04",
+    "enunciado": "En el punto medio entre dos masas iguales…",
+    "opciones": [
+     "el campo y el potencial son nulos",
+     "el campo es nulo y el potencial negativo",
+     "el campo es máximo y el potencial nulo",
+     "ninguno se anula"
+    ],
+    "correcta": 1,
+    "explicacion": "Los campos son iguales y opuestos y se cancelan; los potenciales son negativos y se suman."
+   },
+   {
+    "id": "T-02-2-05",
+    "enunciado": "Llevas una masa de un punto a otro de mayor potencial (menos negativo). El trabajo del campo es…",
+    "opciones": [
+     "positivo",
+     "negativo",
+     "nulo",
+     "depende del camino"
+    ],
+    "correcta": 1,
+    "explicacion": "$W=-m(V_B-V_A)$ con $V_B>V_A$: negativo. El campo se opone; lo hace un agente externo. No depende del camino porque el campo es conservativo."
+   },
+   {
+    "id": "T-02-2-06",
+    "enunciado": "La velocidad de escape desde la superficie de un planeta depende de…",
+    "opciones": [
+     "la masa del cuerpo que escapa",
+     "la masa y el radio del planeta",
+     "la dirección de lanzamiento",
+     "la velocidad orbital del cuerpo"
+    ],
+    "correcta": 1,
+    "explicacion": "$v_e=\\sqrt{2GM/R}$: la masa del cuerpo se simplifica y, sin atmósfera, la dirección no importa porque la energía es escalar."
+   },
+   {
+    "id": "T-02-2-07",
+    "enunciado": "Una masa $m$ pasa de estar a distancia $r$ de $M$ a estar a $2r$. ¿Cuánto cambia su energía potencial?",
+    "opciones": [
+     "$-GMm/(2r)$",
+     "$+GMm/(2r)$",
+     "$+GMm/r$",
+     "no cambia"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\Delta E_p=-\\frac{GMm}{2r}-\\left(-\\frac{GMm}{r}\\right)=+0{,}50\\,\\frac{GMm}{r}$: aumenta al alejarse."
+   },
+   {
+    "id": "T-02-2-08",
+    "enunciado": "A 400 km de altura (la Estación Espacial), la gravedad es aproximadamente…",
+    "opciones": [
+     "cero",
+     "el 10 % de la superficie",
+     "el 89 % de la superficie",
+     "igual que en la superficie"
+    ],
+    "correcta": 2,
+    "explicacion": "$g=g_0\\,(R_T/(R_T+h))^2$, que da el 89 %. Los astronautas flotan porque caen junto a la estación, no porque no haya gravedad."
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+[
+ {
+  "id": "W-08-01",
+  "tema": "08",
+  "leccion": "08-1",
+  "pregunta": "¿Por qué una cuerda de guitarra da una nota concreta y no cualquier sonido?",
+  "etiquetas": [
+   "armónicos",
+   "condiciones de contorno",
+   "música",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "La cuerda está atada por las dos puntas, así que las puntas no pueden moverse. Solo «caben» los vaivenes que dejan quietas las dos puntas: un arco, dos arcos, tres arcos… Cada forma tiene su ritmo, y ese ritmo es la nota."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Las ondas que van y vuelven forman una estacionaria con nodos en los extremos: $L=n\\lambda/2$, así que $f_n=nv/2L$. Solo existen esas frecuencias. En una cuerda de 65 cm que suena a 330 Hz, la onda viaja a $v=2Lf_1=429$ m/s."
+    },
+    {
+     "t": "figura",
+     "ref": "F-08-1-armonicos"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Una cuerda pulsada no vibra en un solo modo, sino en una suma de muchos a la vez. El oído toma como nota la fundamental $f_1$ y percibe la proporción de armónicos como el **timbre**: por eso una guitarra y un piano que dan la misma nota suenan distinto. Que las frecuencias permitidas sean discretas por culpa de los bordes es la misma idea que cuantiza las energías de un electrón confinado."
+    }
+   ]
+  },
+  "sale_en": [
+   "P-08-1-04",
+   "Q-08-1-01"
+  ],
+  "figura": "F-08-1-armonicos",
+  "verificacion": "verif/porque_08.py"
+ },
+ {
+  "id": "W-08-02",
+  "tema": "08",
+  "leccion": "08-1",
+  "pregunta": "¿Por qué un microondas calienta unas zonas más que otras?",
+  "etiquetas": [
+   "ondas estacionarias",
+   "ondas electromagnéticas",
+   "nodos",
+   "fenómeno cotidiano"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Dentro del horno las ondas rebotan en las paredes y se cruzan unas con otras. Hay sitios donde siempre se ayudan (se calientan mucho) y sitios donde siempre se estorban (casi no se calientan). Por eso el plato gira: para que la comida pase por todos."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Las ondas reflejadas en las paredes interfieren con las incidentes y forman estacionarias. A 2,45 GHz, $\\lambda=c/f=12,2$ cm, de modo que las zonas calientes (vientres del campo eléctrico) quedan separadas $\\lambda/2\\approx6,1$ cm."
+    },
+    {
+     "t": "figura",
+     "ref": "F-08-1-perfil"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Con una tableta de chocolate quieta se pueden marcar las manchas fundidas, medir su separación y estimar $c=2df$. El patrón real es tridimensional y depende del tamaño de la cavidad y de la propia comida, así que la medida sale solo aproximada."
+    }
+   ]
+  },
+  "sale_en": [],
+  "figura": "F-08-1-perfil",
+  "verificacion": "verif/porque_08.py"
+ },
+ {
+  "id": "W-08-03",
+  "tema": "08",
+  "leccion": "08-1",
+  "pregunta": "¿Por qué una onda estacionaria no transporta energía si está hecha de dos ondas que sí la transportan?",
+  "etiquetas": [
+   "energía",
+   "superposición",
+   "nodos"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Imagina dos filas de gente pasando cubos de agua en sentidos contrarios, al mismo ritmo. Por cada cubo que va, otro viene: en total no se traslada agua a ningún sitio."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Cada onda viajera lleva la misma energía por segundo, una hacia $+x$ y la otra hacia $-x$: el transporte neto es cero. Además, un **nodo** no se mueve nunca, así que por él no puede pasar energía: la de cada huso queda encerrada en el huso."
+    },
+    {
+     "t": "figura",
+     "ref": "F-08-1-formacion"
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Dentro de un huso la energía sí se mueve de un lado a otro, pasando de cinética (cuando la cuerda cruza el equilibrio) a potencial elástica (en la máxima elongación) y repartiéndose de forma distinta en el huso, como en un MAS. En promedio sobre un periodo, el flujo es cero en cada punto."
+    }
+   ]
+  },
+  "sale_en": [
+   "2022-ExtRes-C2-a"
+  ],
+  "figura": "F-08-1-formacion",
+  "verificacion": null
+ }
+]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 366" role="img" aria-labelledby="F-05-1-2022-OrdRes-graf-t F-05-1-2022-OrdRes-graf-d" class="fig">
+<title id="F-05-1-2022-OrdRes-graf-t">Flujo y fem mientras la espira entra en el campo</title><desc id="F-05-1-2022-OrdRes-graf-d">Dos gráficas de 0 a 5 segundos. Arriba, el flujo crece linealmente desde cero hasta 0,225 webers en t igual a 3 segundos y se mantiene constante. Abajo, el módulo de la fuerza electromotriz es constante, 0,075 voltios, entre 0 y 3 segundos, y cero a partir de entonces.</desc><defs><marker id="F-05-1-2022-OrdRes-graf-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-05-1-2022-OrdRes-graf-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-05-1-2022-OrdRes-graf-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-05-1-2022-OrdRes-graf-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-05-1-2022-OrdRes-graf-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-05-1-2022-OrdRes-graf-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-05-1-2022-OrdRes-graf-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-05-1-2022-OrdRes-graf-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-05-1-2022-OrdRes-graf-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="80" y1="170" x2="510" y2="170" class="fig-eje" marker-end="url(#F-05-1-2022-OrdRes-graf-cota)"/>
+<line x1="80" y1="170" x2="80" y2="20" class="fig-eje" marker-end="url(#F-05-1-2022-OrdRes-graf-cota)"/>
+<text x="512.0" y="162.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">t (s)</text>
+<text x="88.0" y="30.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">Φ (Wb)</text>
+<text x="160.0" y="188.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">1</text>
+<text x="240.0" y="188.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">2</text>
+<text x="320.0" y="188.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">3</text>
+<text x="400.0" y="188.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">4</text>
+<text x="480.0" y="188.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">5</text>
+<polyline points="80,170 320,60 480,60" class="fig-curva"/>
+<line x1="80" y1="60" x2="320" y2="60" class="fig-cota fig-discontinua"/>
+<line x1="320" y1="170" x2="320" y2="60" class="fig-cota fig-discontinua"/>
+<text x="74.0" y="65.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">0,225</text>
+<text x="74.0" y="175.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">0</text>
+<line x1="80" y1="340" x2="510" y2="340" class="fig-eje" marker-end="url(#F-05-1-2022-OrdRes-graf-cota)"/>
+<line x1="80" y1="340" x2="80" y2="210" class="fig-eje" marker-end="url(#F-05-1-2022-OrdRes-graf-cota)"/>
+<text x="512.0" y="332.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">t (s)</text>
+<text x="88.0" y="220.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">|ε| (V)</text>
+<text x="160.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">1</text>
+<text x="240.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">2</text>
+<text x="320.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">3</text>
+<text x="400.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">4</text>
+<text x="480.0" y="358.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">5</text>
+<polyline points="80,250 320,250" class="fig-curva"/>
+<polyline points="320,340 480,340" class="fig-curva"/>
+<line x1="320" y1="340" x2="320" y2="250" class="fig-cota fig-discontinua"/>
+<text x="74.0" y="255.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">0,075</text>
+<text x="74.0" y="345.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">0</text></svg>

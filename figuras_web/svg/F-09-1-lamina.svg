@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 328" role="img" aria-labelledby="F-09-1-lamina-t F-09-1-lamina-d" class="fig">
+<title id="F-09-1-lamina-t">Rayo que atraviesa una lámina de caras paralelas</title><desc id="F-09-1-lamina-d">Un rayo entra en una lámina de vidrio con 45 grados respecto a la normal, se acerca a la normal hasta 26,2 grados, cruza la lámina de 8 centímetros y sale al aire otra vez con 45 grados, paralelo al incidente y desplazado hacia un lado.</desc><defs><marker id="F-09-1-lamina-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-lamina-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-lamina-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-lamina-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-lamina-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-lamina-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-lamina-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-lamina-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-lamina-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="20" y="100" width="520" height="120" class="fig-medio-2"/>
+<line x1="20" y1="100" x2="540" y2="100" class="fig-eje"/>
+<line x1="20" y1="220" x2="540" y2="220" class="fig-eje"/>
+<line x1="210.0" y1="40" x2="210.0" y2="175" class="fig-cota fig-discontinua"/>
+<line x1="269.1" y1="160" x2="269.1" y2="292" class="fig-cota fig-discontinua"/>
+<line x1="130.0" y1="20.0" x2="210.0" y2="100.0" class="fig-rayo"/>
+<path d="M174.8,64.8 L166.1,62.5 L172.5,56.1 z" class="punta-rayo"/>
+<line x1="210.0" y1="100.0" x2="269.1" y2="220.0" class="fig-rayo"/>
+<path d="M243.1,167.2 L235.6,162.2 L243.7,158.2 z" class="punta-rayo"/>
+<line x1="269.1" y1="220.0" x2="339.1" y2="290.0" class="fig-rayo"/>
+<path d="M308.3,259.2 L299.6,256.9 L306.0,250.5 z" class="punta-rayo"/>
+<line x1="210" y1="100" x2="400" y2="290" class="fig-rayo-virtual"/>
+<path d="M186.0,76.0 A34,34 0 0,1 210.0,66.0" class="fig-cota"/>
+<text x="192.0" y="60.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">45°</text>
+<path d="M210.0,144.0 A44,44 0 0,0 229.4,139.5" class="fig-cota"/>
+<text x="184.0" y="146.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">26,2°</text>
+<path d="M269.1,254.0 A34,34 0 0,0 293.2,244.0" class="fig-cota"/>
+<text x="283.1" y="272.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">45°</text>
+<line x1="500.0" y1="100.0" x2="500.0" y2="220.0" class="fig-cota" marker-start="url(#F-09-1-lamina-cota)" marker-end="url(#F-09-1-lamina-cota)"/>
+<text x="492.0" y="165.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">e = 8 cm</text>
+<text x="30.0" y="90.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">aire</text>
+<text x="30.0" y="122.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">vidrio, n = 1,6</text>
+<text x="30.0" y="242.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">aire</text>
+<text x="280.0" y="318.0" class="fig-nota fig-halo" text-anchor="middle">El rayo sale paralelo al que entró, solo desplazado (línea de trazos: sin lámina).</text></svg>

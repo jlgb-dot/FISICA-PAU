@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="F-09-1-2022-OrdSup-C2-t F-09-1-2022-OrdSup-C2-d" class="fig">
+<title id="F-09-1-2022-OrdSup-C2-t">Rayo del aire al agua a través de vidrio</title><desc id="F-09-1-2022-OrdSup-C2-d">El rayo llega del aire con 30 grados, se acerca a la normal en el vidrio, con 19,5 grados, y en la segunda superficie se aleja un poco al pasar al agua, con 22,1 grados. Las dos superficies son paralelas, así que el ángulo de llegada a la segunda es el de salida de la primera.</desc><defs><marker id="F-09-1-2022-OrdSup-C2-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-09-1-2022-OrdSup-C2-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-09-1-2022-OrdSup-C2-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-09-1-2022-OrdSup-C2-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-09-1-2022-OrdSup-C2-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-09-1-2022-OrdSup-C2-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-09-1-2022-OrdSup-C2-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-09-1-2022-OrdSup-C2-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-09-1-2022-OrdSup-C2-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<rect x="20" y="135" width="520" height="115" class="fig-medio-2" style="opacity:0.08"/>
+<rect x="20" y="250" width="520" height="120" class="fig-medio-2" style="opacity:0.17"/>
+<line x1="20" y1="135" x2="540" y2="135" class="fig-eje"/>
+<line x1="20" y1="250" x2="540" y2="250" class="fig-eje"/>
+<line x1="200.0" y1="35.0" x2="200.0" y2="225.0" class="fig-cota fig-discontinua"/>
+<line x1="240.7" y1="180.0" x2="240.7" y2="345.0" class="fig-cota fig-discontinua"/>
+<text x="540.0" y="123.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">aire, n = 1</text>
+<text x="540.0" y="159.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">vidrio, n = 1,5</text>
+<text x="540.0" y="274.0" class="fig-texto fig-pequena fig-halo" text-anchor="end">agua, n = 1,33</text>
+<line x1="145.0" y1="39.7" x2="200.0" y2="135.0" class="fig-rayo"/>
+<path d="M175.2,92.1 L167.5,87.6 L175.2,83.1 z" class="punta-rayo"/>
+<line x1="200.0" y1="135.0" x2="255.0" y2="39.7" class="fig-rayo"/>
+<path d="M230.2,82.6 L230.2,91.6 L222.5,87.1 z" class="punta-rayo"/>
+<line x1="200.0" y1="135.0" x2="240.7" y2="250.0" class="fig-rayo"/>
+<path d="M222.4,198.2 L215.5,192.4 L224.0,189.4 z" class="punta-rayo"/>
+<line x1="240.7" y1="250.0" x2="278.3" y2="342.7" class="fig-rayo"/>
+<path d="M261.3,301.0 L254.2,295.4 L262.6,292.1 z" class="punta-rayo"/>
+<path d="M179.0,98.6 A42,42 0 0,1 200.0,93.0" class="fig-cota"/>
+<text x="177.3" y="86.6" class="fig-texto fig-pequena fig-halo" text-anchor="end">30°</text>
+<path d="M213.3,172.7 A40,40 0 0,1 200.0,175.0" class="fig-cota"/>
+<text x="210.5" y="201.1" class="fig-texto fig-pequena fig-halo" text-anchor="middle">19,5°</text>
+<path d="M230.7,221.7 A30,30 0 0,1 240.7,220.0" class="fig-cota"/>
+<text x="208.1" y="225.4" class="fig-texto fig-pequena fig-halo" text-anchor="end">19,5°</text>
+<path d="M255.7,287.1 A40,40 0 0,1 240.7,290.0" class="fig-cota"/>
+<text x="252.5" y="315.9" class="fig-texto fig-pequena fig-halo" text-anchor="middle">22,1°</text>
+<text x="280.0" y="390.0" class="fig-nota fig-halo" text-anchor="middle">Pared del acuario dibujada en horizontal (girada 90°) para leer los ángulos.</text></svg>

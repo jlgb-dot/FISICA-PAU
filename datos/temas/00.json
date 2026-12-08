@@ -1,0 +1,467 @@
+{
+ "id": "00",
+ "tema": "00",
+ "bloque": "R",
+ "titulo": "Vectores, trigonometría y derivadas",
+ "estado": "herramienta",
+ "version": 1,
+ "fuente_fipato": "fipato00_Intro, págs. [10]-[25]",
+ "duracion_min": 40,
+ "prerrequisitos": [],
+ "alcance": {
+  "se_exige": [
+   "No es un bloque de la PAU, pero las Directrices piden un **tratamiento vectorial correcto** en los bloques A y B",
+   "Componentes, módulo, vector unitario y suma de vectores (superposición)",
+   "Producto escalar (trabajo, flujo) y producto vectorial (Lorentz, momento angular)",
+   "Derivadas de polinomios, senos y cosenos (MAS, ondas, inducción)"
+  ],
+  "no_se_exige": [
+   "Gradiente (excluido expresamente)",
+   "Cinemática vectorial con velocidad y aceleración medias como pregunta propia"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Un **vector** es una flecha (cuánto y hacia dónde) y se trabaja por **componentes**; una **derivada** es la rapidez con la que algo cambia."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Las componentes son las instrucciones de un mapa en una ciudad cuadriculada: «3 calles al este y 4 al norte». Con ellas puedes sumar recorridos sin dibujar nada: los «este» con los «este» y los «norte» con los «norte»."
+    }
+   ],
+   "donde_falla": "En la ciudad solo puedes andar por las calles; un vector va en línea recta. Y los ejes no son fijos: los eliges tú (en un plano inclinado conviene girarlos).",
+   "figura": "F-00-componentes"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Caja de herramientas",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Aquí no hay ejercicio de examen propio, pero un vector mal tratado o una derivada mal hecha cuestan puntos en los cuatro bloques."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Escalar o vector.** Escalar: un número con unidad (masa, tiempo, energía, trabajo, potencial, flujo). Vector: además, dirección y sentido (fuerza, velocidad, aceleración, campo, momento angular)."
+   },
+   {
+    "t": "p",
+    "texto": "**2. Trigonometría del triángulo rectángulo.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\mathrm{sen}\\,\\alpha=\\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}\\quad\\cos\\alpha=\\frac{\\text{contiguo}}{\\text{hipotenusa}}\\quad\\tan\\alpha=\\frac{\\text{opuesto}}{\\text{contiguo}}\\quad\\mathrm{sen}^2\\alpha+\\cos^2\\alpha=1"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Ángulo",
+     "0°",
+     "30°",
+     "45°",
+     "60°",
+     "90°"
+    ],
+    "filas": [
+     [
+      "seno",
+      "0",
+      "0,5",
+      "0,707",
+      "0,866",
+      "1"
+     ],
+     [
+      "coseno",
+      "1",
+      "0,866",
+      "0,707",
+      "0,5",
+      "0"
+     ],
+     [
+      "radianes",
+      "0",
+      "π/6",
+      "π/4",
+      "π/3",
+      "π/2"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**3. Componentes, módulo y unitario.**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec v=v_x\\vec i+v_y\\vec j\\qquad v=\\sqrt{v_x^2+v_y^2}\\qquad\\tan\\theta=\\frac{v_y}{v_x}\\qquad\\vec u_v=\\frac{\\vec v}{v}",
+    "simbolos": [
+     {
+      "s": "\\vec i,\\vec j",
+      "que": "vectores unitarios de los ejes X e Y",
+      "unidad": "—"
+     },
+     {
+      "s": "v",
+      "que": "módulo (nunca negativo)",
+      "unidad": "la de la magnitud"
+     },
+     {
+      "s": "\\vec u_v",
+      "que": "unitario en la dirección de $\\vec v$",
+      "unidad": "—"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "Con $\\alpha$ medido desde el eje X, el coseno va en x y el seno en y. El **signo** se lee en el dibujo."
+   },
+   {
+    "t": "figura",
+    "ref": "F-00-componentes"
+   },
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "La arcotangente se equivoca de cuadrante",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La calculadora da ángulos entre −90° y 90°. Si $v_x<0$, súmale 180°. Compruébalo siempre con un dibujo."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**4. Suma, resta y producto por un número:** componente a componente. $\\vec A-\\vec B$ es sumar el opuesto."
+   },
+   {
+    "t": "p",
+    "texto": "**5. Producto escalar** (da un número):"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec A\\cdot\\vec B=AB\\cos\\alpha=A_xB_x+A_yB_y+A_zB_z"
+   },
+   {
+    "t": "p",
+    "texto": "Vale cero si son perpendiculares. Lo usan el **trabajo** ($dW=\\vec F\\cdot d\\vec r$) y el **flujo** ($\\Phi=\\vec B\\cdot\\vec S$)."
+   },
+   {
+    "t": "p",
+    "texto": "**6. Producto vectorial** (da un vector perpendicular a los dos):"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec A\\times\\vec B=\\begin{vmatrix}\\vec i&\\vec j&\\vec k\\\\A_x&A_y&A_z\\\\B_x&B_y&B_z\\end{vmatrix}\\qquad|\\vec A\\times\\vec B|=AB\\,\\mathrm{sen}\\,\\alpha"
+   },
+   {
+    "t": "p",
+    "texto": "El sentido, con la mano derecha. Cambiar el orden cambia el signo: $\\vec B\\times\\vec A=-\\vec A\\times\\vec B$. Atajo: en el ciclo $\\vec i\\to\\vec j\\to\\vec k\\to\\vec i$, el producto de dos seguidos da el tercero ($\\vec i\\times\\vec j=\\vec k$); en orden contrario, con signo menos."
+   },
+   {
+    "t": "figura",
+    "ref": "F-00-vectorial"
+   },
+   {
+    "t": "p",
+    "texto": "**7. Derivadas que usarás.** La variable es el tiempo (o la posición): «cambia el chip» de la $x$."
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Función",
+     "Derivada",
+     "Dónde sale"
+    ],
+    "filas": [
+     [
+      "$k$ (constante)",
+      "0",
+      "flujo constante: no hay fem"
+     ],
+     [
+      "$t^n$",
+      "$n\\,t^{n-1}$",
+      "$B(t)$, $\\Phi(t)$"
+     ],
+     [
+      "$\\mathrm{sen}(\\omega t+\\varphi)$",
+      "$\\omega\\cos(\\omega t+\\varphi)$",
+      "MAS y ondas"
+     ],
+     [
+      "$\\cos(\\omega t+\\varphi)$",
+      "$-\\omega\\,\\mathrm{sen}(\\omega t+\\varphi)$",
+      "inducción en una espira que gira"
+     ],
+     [
+      "$e^{kt}$",
+      "$k\\,e^{kt}$",
+      "desintegración radiactiva"
+     ],
+     [
+      "$u\\,v$",
+      "$u'v+uv'$",
+      "poco frecuente"
+     ]
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-00-derivada"
+   },
+   {
+    "t": "p",
+    "texto": "**8. Del movimiento al cálculo:**"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec v=\\frac{d\\vec r}{dt}\\qquad\\vec a=\\frac{d\\vec v}{dt}"
+   },
+   {
+    "t": "p",
+    "texto": "**Dónde lo vas a usar:**"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Herramienta",
+     "Lección"
+    ],
+    "filas": [
+     [
+      "Suma vectorial de campos y fuerzas",
+      "[Fuerza, campo y energía](#/aprender/02-2) · [Campo eléctrico](#/aprender/03-1)"
+     ],
+     [
+      "Producto vectorial",
+      "[Kepler y momento angular](#/aprender/02-1) · [Campo magnético](#/aprender/04-1)"
+     ],
+     [
+      "Producto escalar",
+      "[Plano inclinado y trabajo](#/aprender/01c-1) · [Inducción](#/aprender/05-1)"
+     ],
+     [
+      "Derivadas",
+      "[MAS](#/aprender/06-1) · [Ondas](#/aprender/07-1) · [Inducción](#/aprender/05-1)"
+     ]
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "El gradiente. La relación entre campo y potencial se maneja con las expresiones de cada tema."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Componentes",
+    "texto": "**«Coseno, el cercano»**: la componente pegada al ángulo lleva el coseno.",
+    "por_que_funciona": "El cateto contiguo es el que toca el ángulo, venga medido desde X o desde Y."
+   },
+   {
+    "para": "Producto escalar y vectorial",
+    "texto": "**«Escalar, coseno; vectorial, seno».**"
+   },
+   {
+    "para": "Mano derecha",
+    "texto": "**«Del primero al segundo; el pulgar manda».**"
+   },
+   {
+    "para": "Derivada del coseno",
+    "texto": "**«El coseno cambia de signo»** al derivar; el seno no."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Producto escalar ↔ producto vectorial",
+    "cabecera": [
+     "Rasgo",
+     "Escalar",
+     "Vectorial"
+    ],
+    "filas": [
+     [
+      "Resultado",
+      "número",
+      "vector"
+     ],
+     [
+      "Factor",
+      "$\\cos\\alpha$",
+      "$\\mathrm{sen}\\,\\alpha$"
+     ],
+     [
+      "Se anula si son",
+      "perpendiculares",
+      "paralelos"
+     ],
+     [
+      "¿Conmuta?",
+      "sí",
+      "no: cambia de signo"
+     ],
+     [
+      "Ejemplos",
+      "trabajo, flujo",
+      "Lorentz, momento angular"
+     ]
+    ],
+    "donde_falla": "No son «la misma operación con otra función»: uno mide proyección y el otro define además una dirección nueva, fuera del plano."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Sumar módulos en lugar de vectores.",
+    "coste": "el apartado",
+    "como_evitarlo": "Componentes primero, módulo al final."
+   },
+   {
+    "error": "Signos de las componentes sin mirar el dibujo.",
+    "coste": "el resultado",
+    "como_evitarlo": "Dibuja y marca el cuadrante."
+   },
+   {
+    "error": "Flecha en un escalar o falta de flecha en un vector.",
+    "coste": "−0,1",
+    "como_evitarlo": "$\\vec E$ sí; $V$, $\\Phi$, $W$ no."
+   },
+   {
+    "error": "Calculadora en el modo de ángulo equivocado.",
+    "coste": "el resultado",
+    "como_evitarlo": "Grados en geometría; radianes en $\\omega t+\\varphi$."
+   },
+   {
+    "error": "Olvidar la regla de la cadena.",
+    "coste": "el resultado",
+    "como_evitarlo": "Multiplica siempre por la derivada de lo de dentro."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-00-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-00-1-02",
+    "nivel": 2
+   },
+   {
+    "ref": "P-00-1-03",
+    "nivel": 3,
+    "nota": "Anticipo del tema 04."
+   },
+   {
+    "ref": "P-00-1-04",
+    "nivel": 4,
+    "nota": "Anticipo de MAS e inducción."
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-00-1-01"
+   },
+   {
+    "ref": "Q-00-1-02"
+   },
+   {
+    "ref": "Q-00-1-03"
+   }
+  ],
+  "porque": [
+   "W-00-01",
+   "W-00-02",
+   "W-00-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-00-1-01",
+    "enunciado": "El módulo de $\\vec v=3\\vec i-4\\vec j$ es…",
+    "opciones": [
+     "−1",
+     "1",
+     "5",
+     "7"
+    ],
+    "correcta": 2,
+    "explicacion": "$\\sqrt{9+16}=5$. Un módulo nunca es negativo."
+   },
+   {
+    "id": "T-00-1-02",
+    "enunciado": "Una fuerza de módulo $F$ forma un ángulo β con el eje **Y**. Su componente x tiene módulo…",
+    "opciones": [
+     "$F\\cos\\beta$",
+     "$F\\,\\mathrm{sen}\\,\\beta$",
+     "$F\\tan\\beta$",
+     "$F$"
+    ],
+    "correcta": 1,
+    "explicacion": "El coseno va con el eje desde el que se mide el ángulo: aquí, Y."
+   },
+   {
+    "id": "T-00-1-03",
+    "enunciado": "$\\vec A\\cdot\\vec B=0$ con $A,B\\neq0$ significa que son…",
+    "opciones": [
+     "paralelos",
+     "perpendiculares",
+     "opuestos",
+     "iguales"
+    ],
+    "correcta": 1,
+    "explicacion": "$\\cos90^\\circ=0$."
+   },
+   {
+    "id": "T-00-1-04",
+    "enunciado": "$\\vec j\\times\\vec i$ es…",
+    "opciones": [
+     "$\\vec k$",
+     "$-\\vec k$",
+     "0",
+     "1"
+    ],
+    "correcta": 1,
+    "explicacion": "Orden contrario al ciclo."
+   },
+   {
+    "id": "T-00-1-05",
+    "enunciado": "La derivada de $\\cos(5t)$ es…",
+    "opciones": [
+     "$\\mathrm{sen}(5t)$",
+     "$-\\mathrm{sen}(5t)$",
+     "$-5\\,\\mathrm{sen}(5t)$",
+     "$5\\cos t$"
+    ],
+    "correcta": 2,
+    "explicacion": "Signo menos y regla de la cadena."
+   },
+   {
+    "id": "T-00-1-06",
+    "enunciado": "¿Cuál de estas magnitudes es escalar?",
+    "opciones": [
+     "campo eléctrico",
+     "momento angular",
+     "potencial eléctrico",
+     "fuerza"
+    ],
+    "correcta": 2,
+    "explicacion": "El potencial se suma como un número con signo."
+   }
+  ]
+ }
+}

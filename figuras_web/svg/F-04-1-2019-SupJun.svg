@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 340" role="img" aria-labelledby="F-04-1-2019-SupJun-t F-04-1-2019-SupJun-d" class="fig">
+<title id="F-04-1-2019-SupJun-t">Esquema del problema 2019-SupJun-OB-P2-b</title><desc id="F-04-1-2019-SupJun-d">Una partícula entra hacia la derecha en un campo magnético que entra en el papel. El protón se curva hacia arriba, en sentido antihorario, con radio de 3 centímetros. El electrón, con la misma velocidad, se curva hacia abajo, en sentido horario, con un radio unas 1900 veces menor (dibujo no a escala).</desc><defs><marker id="F-04-1-2019-SupJun-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-04-1-2019-SupJun-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-04-1-2019-SupJun-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-04-1-2019-SupJun-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-04-1-2019-SupJun-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-04-1-2019-SupJun-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-04-1-2019-SupJun-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-04-1-2019-SupJun-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-04-1-2019-SupJun-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<g opacity=".55">
+<circle cx="180.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M176.3,56.3 L183.7,63.7 M183.7,56.3 L176.3,63.7" class="fig-Bmarca"/>
+<circle cx="240.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M236.3,56.3 L243.7,63.7 M243.7,56.3 L236.3,63.7" class="fig-Bmarca"/>
+<circle cx="300.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M296.3,56.3 L303.7,63.7 M303.7,56.3 L296.3,63.7" class="fig-Bmarca"/>
+<circle cx="360.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M356.3,56.3 L363.7,63.7 M363.7,56.3 L356.3,63.7" class="fig-Bmarca"/>
+<circle cx="420.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M416.3,56.3 L423.7,63.7 M423.7,56.3 L416.3,63.7" class="fig-Bmarca"/>
+<circle cx="480.0" cy="60.0" r="6" class="fig-Bmarca"/><path d="M476.3,56.3 L483.7,63.7 M483.7,56.3 L476.3,63.7" class="fig-Bmarca"/>
+<circle cx="180.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M176.3,116.3 L183.7,123.7 M183.7,116.3 L176.3,123.7" class="fig-Bmarca"/>
+<circle cx="240.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M236.3,116.3 L243.7,123.7 M243.7,116.3 L236.3,123.7" class="fig-Bmarca"/>
+<circle cx="300.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M296.3,116.3 L303.7,123.7 M303.7,116.3 L296.3,123.7" class="fig-Bmarca"/>
+<circle cx="360.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M356.3,116.3 L363.7,123.7 M363.7,116.3 L356.3,123.7" class="fig-Bmarca"/>
+<circle cx="420.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M416.3,116.3 L423.7,123.7 M423.7,116.3 L416.3,123.7" class="fig-Bmarca"/>
+<circle cx="480.0" cy="120.0" r="6" class="fig-Bmarca"/><path d="M476.3,116.3 L483.7,123.7 M483.7,116.3 L476.3,123.7" class="fig-Bmarca"/>
+<circle cx="300.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M296.3,176.3 L303.7,183.7 M303.7,176.3 L296.3,183.7" class="fig-Bmarca"/>
+<circle cx="360.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M356.3,176.3 L363.7,183.7 M363.7,176.3 L356.3,183.7" class="fig-Bmarca"/>
+<circle cx="420.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M416.3,176.3 L423.7,183.7 M423.7,176.3 L416.3,183.7" class="fig-Bmarca"/>
+<circle cx="480.0" cy="180.0" r="6" class="fig-Bmarca"/><path d="M476.3,176.3 L483.7,183.7 M483.7,176.3 L476.3,183.7" class="fig-Bmarca"/>
+<circle cx="180.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M176.3,236.3 L183.7,243.7 M183.7,236.3 L176.3,243.7" class="fig-Bmarca"/>
+<circle cx="240.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M236.3,236.3 L243.7,243.7 M243.7,236.3 L236.3,243.7" class="fig-Bmarca"/>
+<circle cx="300.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M296.3,236.3 L303.7,243.7 M303.7,236.3 L296.3,243.7" class="fig-Bmarca"/>
+<circle cx="360.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M356.3,236.3 L363.7,243.7 M363.7,236.3 L356.3,243.7" class="fig-Bmarca"/>
+<circle cx="420.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M416.3,236.3 L423.7,243.7 M423.7,236.3 L416.3,243.7" class="fig-Bmarca"/>
+<circle cx="480.0" cy="240.0" r="6" class="fig-Bmarca"/><path d="M476.3,236.3 L483.7,243.7 M483.7,236.3 L476.3,243.7" class="fig-Bmarca"/>
+<circle cx="180.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M176.3,296.3 L183.7,303.7 M183.7,296.3 L176.3,303.7" class="fig-Bmarca"/>
+<circle cx="240.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M236.3,296.3 L243.7,303.7 M243.7,296.3 L236.3,303.7" class="fig-Bmarca"/>
+<circle cx="300.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M296.3,296.3 L303.7,303.7 M303.7,296.3 L296.3,303.7" class="fig-Bmarca"/>
+<circle cx="360.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M356.3,296.3 L363.7,303.7 M363.7,296.3 L356.3,303.7" class="fig-Bmarca"/>
+<circle cx="420.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M416.3,296.3 L423.7,303.7 M423.7,296.3 L416.3,303.7" class="fig-Bmarca"/>
+<circle cx="480.0" cy="300.0" r="6" class="fig-Bmarca"/><path d="M476.3,296.3 L483.7,303.7 M483.7,296.3 L476.3,303.7" class="fig-Bmarca"/>
+</g>
+<line x1="40.0" y1="170.0" x2="150.0" y2="170.0" class="vec vec-vel " marker-end="url(#F-04-1-2019-SupJun-vel)" />
+<g class="fig-etq-vel"><text x="80.0" y="156.0" class="fig-texto fig-etq-vel">v</text><path d="M80.0,141.0 h9 m-3,-3 l3,3 l-3,3" class="fig-flechita"/></g>
+<circle cx="150.0" cy="170.0" r="4" class="fig-punto"/><text x="150.0" y="170.0" class="fig-texto fig-halo" text-anchor="start"></text>
+<path d="M150,170 A64,64 0 0,0 150,42" class="fig-tray"/>
+<circle cx="214.0" cy="106.0" r="10" class="fig-carga fig-carga-pos"/><text x="214.0" y="112.5" class="fig-carga-signo" text-anchor="middle">+</text>
+<text x="232.0" y="100.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">protón: arriba, r = 3 cm</text>
+<path d="M150,170 A22,22 0 0,1 150,214" class="fig-tray"/>
+<circle cx="172.0" cy="192.0" r="8" class="fig-carga fig-carga-neg"/><text x="172.0" y="198.5" class="fig-carga-signo" text-anchor="middle">−</text>
+<text x="196.0" y="214.0" class="fig-texto fig-pequena fig-halo" text-anchor="start">electrón: abajo, r unas 1900 veces menor</text>
+<text x="10.0" y="20.0" class="fig-nota fig-halo" text-anchor="start">B entra en el papel</text>
+<text x="10.0" y="330.0" class="fig-nota fig-halo" text-anchor="start">Radios NO a escala</text></svg>

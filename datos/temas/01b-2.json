@@ -1,0 +1,387 @@
+{
+ "id": "01b-2",
+ "tema": "01b",
+ "bloque": "R",
+ "titulo": "Dinámica circular, Hooke y cuerpos colgados",
+ "estado": "repaso",
+ "version": 1,
+ "fuente_fipato": "fipato01dinamica, págs. [52]-[63]",
+ "duracion_min": 35,
+ "prerrequisitos": [
+  "01a",
+  "01c-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Segunda ley de Newton y diagramas de fuerzas (se piden en los bloques A y B)",
+   "Dinámica del movimiento circular como herramienta (órbitas y cargas en campo magnético)",
+   "Ley de Hooke como herramienta del MAS",
+   "Equilibrio de partículas cargadas suspendidas o colgadas (bloque B)"
+  ],
+  "no_se_exige": [
+   "Cuerpos enlazados, poleas y máquina de Atwood (no aparecen en la PAU reciente)",
+   "Péndulo cónico como pregunta propia"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Siempre es la misma ecuación, $\\sum\\vec F=m\\vec a$: en **equilibrio** la suma es cero; al **girar** apunta al centro; con un **muelle** tira hacia atrás."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Las fuerzas son como personas tirando de cuerdas atadas al mismo nudo. Si el nudo no se mueve, los tirones se compensan. Si el nudo da vueltas, es que entre todos tiran, en conjunto, hacia el centro."
+    }
+   ],
+   "donde_falla": "Un nudo en reposo y un nudo con velocidad constante en línea recta tienen la misma suma de fuerzas: cero. La fuerza no mantiene el movimiento, solo lo cambia.",
+   "figura": "F-01b-colgada"
+  },
+  "teoria": [
+   {
+    "t": "p",
+    "texto": "**1. El método en cinco pasos.**"
+   },
+   {
+    "t": "lista",
+    "items": [
+     "Dibuja **solo las fuerzas reales** sobre el cuerpo (¿quién ejerce cada una?).",
+     "Elige ejes: uno en la dirección de la aceleración (o los que dejen menos fuerzas inclinadas).",
+     "Descompón las fuerzas inclinadas.",
+     "Escribe $\\sum F=ma$ en cada eje.",
+     "Resuelve y comprueba el sentido y el orden de magnitud."
+    ],
+    "ordenada": true
+   },
+   {
+    "t": "p",
+    "texto": "**2. Equilibrio.** $\\sum\\vec F=0$. Con una carga colgada en un campo horizontal:"
+   },
+   {
+    "t": "formula",
+    "latex": "T\\,\\mathrm{sen}\\,\\theta=qE\\qquad T\\cos\\theta=mg\\qquad\\Rightarrow\\qquad\\tan\\theta=\\frac{qE}{mg}",
+    "simbolos": [
+     {
+      "s": "T",
+      "que": "tensión del hilo",
+      "unidad": "N"
+     },
+     {
+      "s": "\\theta",
+      "que": "ángulo con la vertical",
+      "unidad": "°"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-01b-colgada"
+   },
+   {
+    "t": "p",
+    "texto": "**3. Dinámica circular.** La suma de las componentes hacia el centro:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\sum F_{radial}=m\\frac{v^2}{r}=m\\,\\omega^2r"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Situación",
+     "Quién empuja hacia el centro",
+     "Lección"
+    ],
+    "filas": [
+     [
+      "Satélite",
+      "gravedad",
+      "[Satélites y órbitas](#/aprender/02-3)"
+     ],
+     [
+      "Carga en $\\vec B$",
+      "fuerza magnética",
+      "[Campo magnético](#/aprender/04-1)"
+     ],
+     [
+      "Coche en una curva",
+      "rozamiento",
+      "—"
+     ],
+     [
+      "Bola con cuerda",
+      "tensión (y peso)",
+      "—"
+     ]
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-01b-circular"
+   },
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Centrípeta no es una fuerza más",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "No la dibujes en el diagrama. Es el resultado de sumar las fuerzas que sí están."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**4. Ley de Hooke.** Para deformaciones pequeñas:"
+   },
+   {
+    "t": "formula",
+    "latex": "\\vec F=-k\\,x\\,\\vec\\imath\\qquad E_{pe}=\\tfrac12kx^2",
+    "simbolos": [
+     {
+      "s": "k",
+      "que": "constante elástica",
+      "unidad": "N m⁻¹"
+     },
+     {
+      "s": "x",
+      "que": "deformación desde la longitud natural",
+      "unidad": "m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "El signo menos dice que la fuerza es **recuperadora**. En un muelle vertical, medida desde el equilibrio, la fuerza neta sigue siendo $-kx$, y por eso oscila como un [MAS](#/aprender/06-1) con $k=m\\omega^2$."
+   },
+   {
+    "t": "figura",
+    "ref": "F-01b-muelle"
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "Cuerpos enlazados",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Se escribe $\\sum F=ma$ para cada cuerpo; la cuerda ideal transmite la misma tensión y obliga a la misma aceleración. En una máquina de Atwood:"
+     },
+     {
+      "t": "formula",
+      "latex": "a=\\frac{(m_2-m_1)\\,g}{m_1+m_2}"
+     },
+     {
+      "t": "p",
+      "texto": "Con $m_1=1$ kg y $m_2=2$ kg, $a=g/3=3{,}27$ m/s²."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Cuerpos enlazados, poleas y péndulo cónico como preguntas propias."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Método",
+    "texto": "**«Dibujo, ejes, descompongo, sumo».**"
+   },
+   {
+    "para": "Carga colgada",
+    "texto": "**«Tangente: lo tumbado entre lo vertical»**: $\\tan\\theta=F_e/mg$.",
+    "por_que_funciona": "Al dividir las dos ecuaciones desaparece la tensión."
+   },
+   {
+    "para": "Circular",
+    "texto": "**«Al centro, eme uve dos entre erre».**"
+   },
+   {
+    "para": "Hooke",
+    "texto": "**«El muelle siempre lleva la contraria»** (signo menos)."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Peso ↔ fuerza elástica",
+    "cabecera": [
+     "Rasgo",
+     "Peso (cerca del suelo)",
+     "Muelle"
+    ],
+    "filas": [
+     [
+      "Fuerza",
+      "constante, $mg$",
+      "variable, $kx$"
+     ],
+     [
+      "Energía potencial",
+      "$mgh$",
+      "$\\tfrac12kx^2$"
+     ],
+     [
+      "Conservativa",
+      "sí",
+      "sí"
+     ],
+     [
+      "Sentido",
+      "siempre hacia abajo",
+      "hacia el equilibrio"
+     ]
+    ],
+    "donde_falla": "Con el muelle no puedes usar fórmulas de MRUA: la aceleración cambia con la posición. Usa energías o las ecuaciones del MAS."
+   }
+  ],
+  "deducciones": [],
+  "errores": [
+   {
+    "error": "Dibujar una fuerza «centrífuga» o «centrípeta» además de las reales.",
+    "coste": "el planteamiento",
+    "como_evitarlo": "Pregunta quién la ejerce: si nadie, fuera."
+   },
+   {
+    "error": "$T=mg\\cos\\theta$ en una carga colgada.",
+    "coste": "el resultado",
+    "como_evitarlo": "Es $T\\cos\\theta=mg$."
+   },
+   {
+    "error": "Deformación en cm.",
+    "coste": "el resultado",
+    "como_evitarlo": "A metros antes de sustituir."
+   },
+   {
+    "error": "Cinemática de MRUA con un muelle.",
+    "coste": "el apartado",
+    "como_evitarlo": "La fuerza no es constante: energías."
+   },
+   {
+    "error": "Olvidar el peso cuando sí importa (partículas macroscópicas).",
+    "coste": "el resultado",
+    "como_evitarlo": "Se desprecia en electrones y protones, no en bolitas de gramos."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-01b-2-01",
+    "nivel": 1
+   },
+   {
+    "ref": "2024-ResB-B2-b",
+    "nivel": 2,
+    "nota": "Enunciado real del bloque B."
+   },
+   {
+    "ref": "2018-ResA-OB-P2-b",
+    "nivel": 2,
+    "nota": "El «péndulo eléctrico», enunciado real."
+   },
+   {
+    "ref": "P-01b-2-02",
+    "nivel": 3
+   },
+   {
+    "ref": "P-01b-2-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "Q-01b-2-01"
+   },
+   {
+    "ref": "Q-01b-2-02"
+   },
+   {
+    "ref": "Q-01b-2-03"
+   }
+  ],
+  "porque": [
+   "W-01b-01",
+   "W-01b-02",
+   "W-01b-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-01b-2-01",
+    "enunciado": "En el punto más bajo de una circunferencia vertical, la tensión es…",
+    "opciones": [
+     "$mg$",
+     "$mv^2/r$",
+     "$mg+mv^2/r$",
+     "$mv^2/r-mg$"
+    ],
+    "correcta": 2,
+    "explicacion": "$T-mg=mv^2/r$."
+   },
+   {
+    "id": "T-01b-2-02",
+    "enunciado": "La velocidad mínima en el punto más alto con una cuerda es…",
+    "opciones": [
+     "0",
+     "$\\sqrt{gr}$",
+     "$\\sqrt{2gr}$",
+     "$\\sqrt{5gr}$"
+    ],
+    "correcta": 1,
+    "explicacion": "Solo el peso curva la trayectoria."
+   },
+   {
+    "id": "T-01b-2-03",
+    "enunciado": "Una carga colgada forma θ con la vertical en un campo horizontal. $\\tan\\theta$ vale…",
+    "opciones": [
+     "$mg/qE$",
+     "$qE/mg$",
+     "$qE/T$",
+     "$mg/T$"
+    ],
+    "correcta": 1,
+    "explicacion": "Dividiendo las ecuaciones de equilibrio."
+   },
+   {
+    "id": "T-01b-2-04",
+    "enunciado": "Si se duplica el estiramiento de un muelle, su energía elástica…",
+    "opciones": [
+     "se duplica",
+     "se cuadruplica",
+     "no cambia",
+     "se reduce a la mitad"
+    ],
+    "correcta": 1,
+    "explicacion": "$E\\propto x^2$."
+   },
+   {
+    "id": "T-01b-2-05",
+    "enunciado": "Para suspender en equilibrio una partícula en un campo dirigido hacia abajo, su carga debe ser…",
+    "opciones": [
+     "positiva",
+     "negativa",
+     "nula",
+     "da igual"
+    ],
+    "correcta": 1,
+    "explicacion": "La fuerza debe ir en contra del campo."
+   },
+   {
+    "id": "T-01b-2-06",
+    "enunciado": "Sobre un satélite en órbita circular actúa…",
+    "opciones": [
+     "la gravedad y la centrífuga",
+     "solo la gravedad",
+     "ninguna fuerza",
+     "la gravedad y la inercia"
+    ],
+    "correcta": 1,
+    "explicacion": "Y esa gravedad es la que lo hace girar."
+   }
+  ]
+ }
+}

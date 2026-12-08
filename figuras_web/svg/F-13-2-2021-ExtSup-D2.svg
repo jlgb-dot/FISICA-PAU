@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="F-13-2-2021-ExtSup-D2-t F-13-2-2021-ExtSup-D2-d" class="fig">
+<title id="F-13-2-2021-ExtSup-D2-t">La desintegración beta del tritio</title><desc id="F-13-2-2021-ExtSup-D2-d">Una flecha con la etiqueta beta menos va del núcleo de tritio al de helio 3: un neutrón se convierte en protón. Debajo, las energías de enlace por nucleón.</desc><defs><marker id="F-13-2-2021-ExtSup-D2-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-2-2021-ExtSup-D2-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-2-2021-ExtSup-D2-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-2-2021-ExtSup-D2-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-2-2021-ExtSup-D2-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-2-2021-ExtSup-D2-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-2-2021-ExtSup-D2-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-2-2021-ExtSup-D2-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-2-2021-ExtSup-D2-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<text x="14.0" y="22.0" class="fig-texto fig-halo" text-anchor="start">Energía de enlace por nucleón (10⁻¹³ J)</text>
+<circle cx="140.5" cy="90.5" r="10" class="fig-proton"/>
+<circle cx="159.5" cy="90.5" r="10" class="fig-neutron"/>
+<circle cx="150.0" cy="74.5" r="10" class="fig-neutron"/>
+<rect x="108.0" y="172.0" width="84.0" height="120.0" rx="0" class="fig-barra"/>
+<text x="150.0" y="194.0" class="fig-masa-texto" text-anchor="middle">4,26</text>
+<text x="150.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">³H (tritio)</text>
+<text x="150.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">1 p y 2 n</text>
+<circle cx="400.5" cy="90.5" r="10" class="fig-proton"/>
+<circle cx="419.5" cy="90.5" r="10" class="fig-proton"/>
+<circle cx="410.0" cy="74.5" r="10" class="fig-neutron"/>
+<rect x="368.0" y="191.2" width="84.0" height="100.8" rx="0" class="fig-barra"/>
+<text x="410.0" y="213.2" class="fig-masa-texto" text-anchor="middle">3,58</text>
+<text x="410.0" y="312.0" class="fig-texto fig-halo" text-anchor="middle">³He</text>
+<text x="410.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">2 p y 1 n</text>
+<line x1="60.0" y1="292.0" x2="500.0" y2="292.0" class="fig-eje" />
+<line x1="222.0" y1="84.0" x2="338.0" y2="84.0" class="vec vec-cota " marker-end="url(#F-13-2-2021-ExtSup-D2-cota)" />
+<text x="280.0" y="72.0" class="fig-texto fig-halo" text-anchor="middle">β⁻</text>
+<circle cx="400.0" cy="18.0" r="6" class="fig-proton"/>
+<text x="412.0" y="22.0" class="fig-nota fig-halo" text-anchor="start">protón</text>
+<circle cx="474.0" cy="18.0" r="6" class="fig-neutron"/>
+<text x="486.0" y="22.0" class="fig-nota fig-halo" text-anchor="start">neutrón</text>
+<text x="280.0" y="354.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">Un neutrón se transforma en protón, electrón y antineutrino.</text></svg>

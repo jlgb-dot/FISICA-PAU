@@ -1,0 +1,51 @@
+{
+ "para_saber_mas": [
+  {
+   "id": "doppler",
+   "titulo": "Efecto Doppler",
+   "estado": "no se exige",
+   "bloques": [
+    {
+     "t": "p",
+     "texto": "Cuando la fuente o el observador se mueven, la frecuencia que se percibe cambia: la sirena de una ambulancia suena más aguda al acercarse y más grave al alejarse. **No figura en las Directrices 26-27** y no ha caído entre 2008 y 2026."
+    }
+   ]
+  },
+  {
+   "id": "db",
+   "titulo": "Nivel de intensidad sonora (decibelios)",
+   "estado": "no se exige como contenido",
+   "bloques": [
+    {
+     "t": "p",
+     "texto": "El oído percibe la intensidad de forma logarítmica. Por eso se usa el nivel de intensidad, en decibelios (dB):"
+    },
+    {
+     "t": "formula",
+     "latex": "\\beta=10\\log\\frac{I}{I_0}",
+     "simbolos": [
+      {
+       "s": "I",
+       "que": "intensidad del sonido",
+       "unidad": "W m⁻²"
+      },
+      {
+       "s": "I_0",
+       "que": "umbral de audición, 10⁻¹² W m⁻²",
+       "unidad": "W m⁻²"
+      },
+      {
+       "s": "\\beta",
+       "que": "nivel de intensidad",
+       "unidad": "dB"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "Multiplicar la intensidad por 10 suma 10 dB. Las Directrices solo citan el decibelio como unidad de uso común; si apareciera en un examen, el enunciado daría $I_0$."
+    }
+   ]
+  }
+ ]
+}

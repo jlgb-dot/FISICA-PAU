@@ -1,0 +1,486 @@
+{
+ "id": "08-1",
+ "tema": "08",
+ "bloque": "C",
+ "titulo": "Ondas estacionarias",
+ "estado": "nucleo",
+ "version": 1,
+ "fuente_fipato": "fipato08interferncias-ond-esta, págs. [62]-[73] (superposición e interferencia, onda estacionaria, nodos y vientres, armónicos; tubos como ampliación)",
+ "duracion_min": 50,
+ "prerrequisitos": [
+  "07-1"
+ ],
+ "alcance": {
+  "se_exige": [
+   "Interferencia: principio de superposición, constructiva y destructiva (cualitativo)",
+   "Ondas estacionarias en una cuerda como caso particular de interferencia: condiciones para que se formen",
+   "Escribir la ecuación a partir de las ondas viajeras y leer de ella las magnitudes (sin deducirla)",
+   "**Localización de nodos y vientres: se deduce siempre**",
+   "Velocidad de oscilación de un punto e interpretación (nodo, vientre)",
+   "Representación gráfica; armónicos de una cuerda"
+  ],
+  "no_se_exige": [
+   "Deducir la ecuación de la estacionaria a partir de la suma de las viajeras",
+   "Interferencia cuantitativa (amplitud resultante según el desfase o la diferencia de caminos)",
+   "Tubos sonoros abiertos o cerrados"
+  ]
+ },
+ "secciones": {
+  "idea": {
+   "texto": "Dos ondas iguales que viajan en sentidos contrarios se suman en un dibujo que **no avanza**: hay puntos que no se mueven nunca (**nodos**) y puntos que se mueven más que ninguno (**vientres**)."
+  },
+  "intuicion": {
+   "analogia": [
+    {
+     "t": "p",
+     "texto": "Es como una **comba**: la cuerda sube y baja formando una barriga, pero la barriga no viaja hacia ningún lado. Las manos están casi quietas (nodos) y el centro es el que más se mueve (vientre). Si agitas más deprisa, puedes conseguir dos barrigas con un punto quieto en medio."
+    }
+   ],
+   "donde_falla": "En la comba la cuerda gira dando vueltas; en una onda estacionaria cada punto solo oscila en una dirección. Y los extremos de una comba se mueven un poco: en una cuerda fija son nodos exactos.",
+   "figura": "F-08-1-perfil"
+  },
+  "teoria": [
+   {
+    "t": "caja",
+    "tipo": "aviso",
+    "titulo": "Lo que piden las Directrices",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "Problemas sobre la **interpretación de la ecuación**, sus magnitudes y su representación gráfica. No se deduce la ecuación de la estacionaria, pero sí hay que escribirla a partir de las viajeras. La **localización de nodos y vientres se deduce siempre** (§4.2)."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "texto": "**1. Superposición e interferencia.** Cuando dos ondas coinciden en un punto, la elongación es la suma: $y=y_1+y_2$. Después de cruzarse, cada una sigue como si nada. Si llegan **en fase**, interfieren de forma **constructiva** (máxima amplitud); si llegan **en oposición**, **destructiva** (se anulan si tienen igual amplitud). Con otros desfases, el resultado es intermedio."
+   },
+   {
+    "t": "figura",
+    "ref": "F-08-1-interferencia"
+   },
+   {
+    "t": "p",
+    "texto": "**2. Onda estacionaria.** Se forma al interferir dos ondas armónicas de **igual amplitud y frecuencia** que se propagan en la **misma dirección y en sentidos opuestos**. El caso típico: una onda y su reflejada en el extremo de la cuerda."
+   },
+   {
+    "t": "figura",
+    "ref": "F-08-1-formacion"
+   },
+   {
+    "t": "formula",
+    "latex": "\\begin{gathered}y_1=A\\operatorname{sen}(\\omega t-kx),\\quad y_2=A\\operatorname{sen}(\\omega t+kx)\\\\ y=y_1+y_2=2A\\cos(kx)\\operatorname{sen}(\\omega t)\\end{gathered}",
+    "simbolos": [
+     {
+      "s": "2A",
+      "que": "amplitud máxima (la de los vientres); cada viajera tiene $A$",
+      "unidad": "m"
+     },
+     {
+      "s": "k",
+      "que": "número de onda de las viajeras, $2\\pi/\\lambda$",
+      "unidad": "rad/m"
+     },
+     {
+      "s": "\\omega",
+      "que": "frecuencia angular, $2\\pi f$",
+      "unidad": "rad/s"
+     }
+    ],
+    "lectura": "También aparece como 2A sen(kx) cos(ωt): depende de cómo se escriban las viajeras."
+   },
+   {
+    "t": "p",
+    "texto": "**3. Cómo se lee.** La ecuación es (función de $x$) × (función de $t$). Cada punto hace un MAS de la misma frecuencia, con amplitud propia:"
+   },
+   {
+    "t": "formula",
+    "latex": "A(x)=2A\\,|\\cos kx|\\qquad\\text{(o }2A\\,|\\operatorname{sen}kx|\\text{)}"
+   },
+   {
+    "t": "p",
+    "texto": "**No es una onda viajera**: no hay $\\omega t-kx$, no avanza y **no transporta energía**. La «velocidad de propagación» que se pide es la de las dos ondas que la forman, $v_p=\\omega/k=\\lambda f$."
+   },
+   {
+    "t": "p",
+    "texto": "**4. Nodos y vientres** (deducción obligatoria). Primero mira qué función acompaña a $x$:"
+   },
+   {
+    "t": "tabla",
+    "cabecera": [
+     "Si la ecuación lleva…",
+     "Nodos ($A(x)=0$)",
+     "Vientres ($A(x)=2A$)"
+    ],
+    "filas": [
+     [
+      "$\\operatorname{sen}(kx)$",
+      "$kx=n\\pi\\Rightarrow x=n\\dfrac{\\lambda}{2}$",
+      "$kx=(2n+1)\\dfrac{\\pi}{2}\\Rightarrow x=(2n+1)\\dfrac{\\lambda}{4}$"
+     ],
+     [
+      "$\\cos(kx)$",
+      "$kx=(2n+1)\\dfrac{\\pi}{2}\\Rightarrow x=(2n+1)\\dfrac{\\lambda}{4}$",
+      "$kx=n\\pi\\Rightarrow x=n\\dfrac{\\lambda}{2}$"
+     ]
+    ],
+    "titulo": "$n=0,1,2\\dots$"
+   },
+   {
+    "t": "p",
+    "texto": "Siempre: **nodo-nodo** y **vientre-vientre**, $\\lambda/2$; **nodo-vientre**, $\\lambda/4$. Todos los puntos de un mismo huso oscilan **en fase**; los de husos vecinos, **en oposición**."
+   },
+   {
+    "t": "figura",
+    "ref": "F-08-1-perfil"
+   },
+   {
+    "t": "p",
+    "texto": "**5. Velocidad de oscilación.** Como en cualquier onda, derivando respecto a $t$:"
+   },
+   {
+    "t": "formula",
+    "latex": "y=2A\\operatorname{sen}(kx)\\cos(\\omega t)\\ \\Rightarrow\\ v=\\frac{\\partial y}{\\partial t}=-2A\\omega\\operatorname{sen}(kx)\\operatorname{sen}(\\omega t)"
+   },
+   {
+    "t": "p",
+    "texto": "La máxima de un punto es $A(x)\\,\\omega$. Un $v=0$ puede tener **dos causas**: el punto es un nodo (siempre quieto) o es un instante de máxima elongación (toda la cuerda quieta a la vez)."
+   },
+   {
+    "t": "p",
+    "texto": "**6. Armónicos en una cuerda fija por los dos extremos.** Los extremos tienen que ser nodos, así que solo caben husos enteros:"
+   },
+   {
+    "t": "formula",
+    "latex": "L=n\\,\\frac{\\lambda_n}{2}\\qquad f_n=n\\,\\frac{v}{2L}=n f_1\\qquad(n=1,2,3\\dots)",
+    "simbolos": [
+     {
+      "s": "L",
+      "que": "longitud de la cuerda",
+      "unidad": "m"
+     },
+     {
+      "s": "v",
+      "que": "velocidad de las ondas en la cuerda",
+      "unidad": "m/s"
+     },
+     {
+      "s": "f_1",
+      "que": "frecuencia fundamental",
+      "unidad": "Hz"
+     }
+    ]
+   },
+   {
+    "t": "figura",
+    "ref": "F-08-1-armonicos"
+   },
+   {
+    "t": "figura",
+    "ref": "F-08-1-simulador"
+   },
+   {
+    "t": "caja",
+    "tipo": "no_se_exige",
+    "titulo": "No se exige",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "La deducción de $y=y_1+y_2$ con identidades trigonométricas, la interferencia cuantitativa y los tubos sonoros."
+     }
+    ]
+   },
+   {
+    "t": "caja",
+    "tipo": "para_saber_mas",
+    "titulo": "La identidad que une las dos ondas",
+    "bloques": [
+     {
+      "t": "p",
+      "texto": "$\\operatorname{sen}\\alpha+\\operatorname{sen}\\beta=2\\operatorname{sen}\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}$. Con $\\alpha=\\omega t-kx$ y $\\beta=\\omega t+kx$ sale $2A\\cos(kx)\\operatorname{sen}(\\omega t)$. Si un enunciado la necesita, suele darla."
+     }
+    ]
+   }
+  ],
+  "mnemotecnias": [
+   {
+    "para": "Nodo y vientre",
+    "texto": "**«Nodo = nada se mueve; vientre = la barriga».**"
+   },
+   {
+    "para": "Distancias",
+    "texto": "**«De medio en medio»**: nodo a nodo, $\\lambda/2$; a mitad de camino (λ/4), el vientre."
+   },
+   {
+    "para": "Qué fórmula usar",
+    "texto": "**«Mira quién va con la x»**: seno → nodo en el origen; coseno → vientre en el origen.",
+    "por_que_funciona": "$\\operatorname{sen}0=0$ y $\\cos0=1$."
+   },
+   {
+    "para": "Amplitudes",
+    "texto": "**«La estacionaria se lleva el doble»**: el número de delante es $2A$."
+   },
+   {
+    "para": "Armónicos",
+    "texto": "**«n husos, n veces la fundamental»**: $f_n=nf_1$."
+   }
+  ],
+  "similitudes": [
+   {
+    "titulo": "Onda viajera ↔ onda estacionaria",
+    "cabecera": [
+     "Rasgo",
+     "Viajera",
+     "Estacionaria",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Ecuación",
+      "$A\\operatorname{sen}(\\omega t-kx)$",
+      "$2A\\operatorname{sen}(kx)\\cos(\\omega t)$",
+      "—"
+     ],
+     [
+      "Amplitud",
+      "igual en todos los puntos",
+      "depende de $x$",
+      "—"
+     ],
+     [
+      "Fase",
+      "cambia continuamente con $x$",
+      "igual dentro de un huso, opuesta en el vecino",
+      "—"
+     ],
+     [
+      "Energía",
+      "la transporta",
+      "no la transporta",
+      "Dentro de cada huso sí se intercambia cinética y potencial"
+     ],
+     [
+      "$\\lambda$",
+      "distancia entre crestas",
+      "doble de la distancia entre nodos",
+      "—"
+     ]
+    ],
+    "donde_falla": "Una estacionaria no es «una onda parada»: está hecha de dos viajeras que siguen moviéndose a $v_p$."
+   },
+   {
+    "titulo": "Cuerda estacionaria ↔ muchos MAS",
+    "cabecera": [
+     "Rasgo",
+     "MAS aislado",
+     "Punto de la cuerda",
+     "Dónde falla"
+    ],
+    "filas": [
+     [
+      "Ecuación en $t$",
+      "$A\\cos(\\omega t)$",
+      "$A(x)\\cos(\\omega t)$",
+      "—"
+     ],
+     [
+      "$v_{\\max}$",
+      "$A\\omega$",
+      "$A(x)\\,\\omega$",
+      "—"
+     ],
+     [
+      "Energía",
+      "se conserva en el oscilador",
+      "se conserva en el huso",
+      "Los puntos de la cuerda están acoplados: cada uno tira del vecino"
+     ]
+    ],
+    "donde_falla": "La frecuencia de cada punto no la fija su masa ni una constante $k$ propia, sino la cuerda entera."
+   }
+  ],
+  "deducciones": [
+   "nodos",
+   "vmax"
+  ],
+  "errores": [
+   {
+    "error": "Dar las posiciones de nodos sin deducirlas.",
+    "coste": "0,25 o más",
+    "como_evitarlo": "Escribe $A(x)=0$ y resuelve."
+   },
+   {
+    "error": "Usar la fórmula del seno con un coseno.",
+    "coste": "el apartado",
+    "como_evitarlo": "Mira qué función acompaña a $x$."
+   },
+   {
+    "error": "Decir que la amplitud de las viajeras es la de la estacionaria.",
+    "coste": "0,25",
+    "como_evitarlo": "Divide entre 2."
+   },
+   {
+    "error": "Confundir distancia entre nodos con $\\lambda$.",
+    "coste": "factor 2",
+    "como_evitarlo": "Nodo-nodo: $\\lambda/2$."
+   },
+   {
+    "error": "Calcular la velocidad de oscilación con $\\omega/k$.",
+    "coste": "el apartado",
+    "como_evitarlo": "Oscilación = derivada en $t$."
+   },
+   {
+    "error": "Deducir que un punto es un nodo porque $v=0$ en un instante.",
+    "coste": "la interpretación",
+    "como_evitarlo": "Un nodo tiene amplitud cero, siempre."
+   }
+  ],
+  "problemas": [
+   {
+    "ref": "P-08-1-01",
+    "nivel": 1
+   },
+   {
+    "ref": "P-08-1-02",
+    "nivel": 2,
+    "nota": "Modelo de examen 2026-27, con sus puntos oficiales."
+   },
+   {
+    "ref": "2025-Sup2B-C-b2",
+    "nivel": 2
+   },
+   {
+    "ref": "2026-OrdTit-C-b2",
+    "nivel": 2,
+    "nota": "El examen más reciente: la cuerda de guitarra."
+   },
+   {
+    "ref": "2023-ResB-C1-b",
+    "nivel": 2
+   },
+   {
+    "ref": "2023-SupA-C2-b",
+    "nivel": 3,
+    "nota": "Un v = 0 que no es un nodo."
+   },
+   {
+    "ref": "P-08-1-04",
+    "nivel": 4
+   }
+  ],
+  "cuestiones": [
+   {
+    "ref": "2023-SupA-C2-a"
+   },
+   {
+    "ref": "2022-ExtRes-C2-a"
+   },
+   {
+    "ref": "Q-08-1-01"
+   }
+  ],
+  "porque": [
+   "W-08-01",
+   "W-08-02",
+   "W-08-03"
+  ],
+  "minitest": [
+   {
+    "id": "T-08-1-01",
+    "enunciado": "Para formar una onda estacionaria, las dos ondas deben viajar…",
+    "opciones": [
+     "en el mismo sentido con distinta frecuencia",
+     "en sentidos opuestos con igual frecuencia y amplitud",
+     "en direcciones perpendiculares",
+     "con velocidades distintas"
+    ],
+    "correcta": 1,
+    "explicacion": "Así su desfase en cada punto no cambia con el tiempo."
+   },
+   {
+    "id": "T-08-1-02",
+    "enunciado": "En $y=0{,}4\\operatorname{sen}(\\pi x)\\cos(10\\pi t)$ (SI), la amplitud de cada onda viajera es…",
+    "opciones": [
+     "0,4 m",
+     "0,8 m",
+     "0,2 m",
+     "0,1 m"
+    ],
+    "correcta": 2,
+    "explicacion": "El factor 0,4 m es $2A$."
+   },
+   {
+    "id": "T-08-1-03",
+    "enunciado": "En la ecuación anterior, los nodos están en…",
+    "opciones": [
+     "x = n metros",
+     "x = (2n+1)/2 metros",
+     "x = n/2 metros",
+     "x = 2n+1 metros"
+    ],
+    "correcta": 0,
+    "explicacion": "$\\operatorname{sen}(\\pi x)=0\\Rightarrow x=n$."
+   },
+   {
+    "id": "T-08-1-04",
+    "enunciado": "La distancia entre un nodo y el vientre más cercano es…",
+    "opciones": [
+     "λ",
+     "λ/2",
+     "λ/4",
+     "2λ"
+    ],
+    "correcta": 2,
+    "explicacion": "Los vientres están a mitad de camino entre nodos."
+   },
+   {
+    "id": "T-08-1-05",
+    "enunciado": "Una onda estacionaria…",
+    "opciones": [
+     "transporta energía en los dos sentidos y por eso el doble",
+     "no transporta energía neta",
+     "transporta materia",
+     "tiene la misma amplitud en todos los puntos"
+    ],
+    "correcta": 1,
+    "explicacion": "Las dos viajeras llevan la misma energía en sentidos opuestos."
+   },
+   {
+    "id": "T-08-1-06",
+    "enunciado": "Una cuerda fija por los dos extremos vibra a 60 Hz formando 3 husos. Su frecuencia fundamental es…",
+    "opciones": [
+     "180 Hz",
+     "20 Hz",
+     "30 Hz",
+     "60 Hz"
+    ],
+    "correcta": 1,
+    "explicacion": "$f_3=3f_1$."
+   },
+   {
+    "id": "T-08-1-07",
+    "enunciado": "Dos puntos de husos consecutivos oscilan…",
+    "opciones": [
+     "en fase",
+     "en oposición de fase",
+     "en cuadratura",
+     "con distinta frecuencia"
+    ],
+    "correcta": 1,
+    "explicacion": "El factor $\\operatorname{sen}kx$ cambia de signo al cruzar un nodo."
+   },
+   {
+    "id": "T-08-1-08",
+    "enunciado": "Dos ondas iguales que llegan en oposición de fase a un punto…",
+    "opciones": [
+     "se refuerzan",
+     "se anulan en ese punto",
+     "cambian de frecuencia",
+     "desaparecen para siempre"
+    ],
+    "correcta": 1,
+    "explicacion": "Interferencia destructiva; después de cruzarse siguen igual."
+   }
+  ]
+ }
+}

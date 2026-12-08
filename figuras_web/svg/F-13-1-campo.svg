@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 358" role="img" aria-labelledby="F-13-1-campo-t F-13-1-campo-d" class="fig">
+<title id="F-13-1-campo-t">Alfa, beta y gamma en un campo magnético</title><desc id="F-13-1-campo-d">Campo magnético perpendicular y hacia dentro del papel. Las partículas salen hacia arriba de una fuente: la alfa, positiva, se desvía poco hacia la izquierda; la beta negativa se desvía mucho hacia la derecha; la radiación gamma sigue en línea recta.</desc><defs><marker id="F-13-1-campo-fuerza" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-fuerza"/></marker><marker id="F-13-1-campo-campo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-campo"/></marker><marker id="F-13-1-campo-vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-vel"/></marker><marker id="F-13-1-campo-B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-B"/></marker><marker id="F-13-1-campo-I" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-I"/></marker><marker id="F-13-1-campo-cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-cota"/></marker><marker id="F-13-1-campo-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-obj"/></marker><marker id="F-13-1-campo-rayo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-rayo"/></marker><marker id="F-13-1-campo-acel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="punta punta-acel"/></marker></defs>
+<line x1="40.0" y1="50.0" x2="50.0" y2="60.0" class="fig-Bmarca"/><line x1="40.0" y1="60.0" x2="50.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="40.0" y1="98.0" x2="50.0" y2="108.0" class="fig-Bmarca"/><line x1="40.0" y1="108.0" x2="50.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="40.0" y1="146.0" x2="50.0" y2="156.0" class="fig-Bmarca"/><line x1="40.0" y1="156.0" x2="50.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="40.0" y1="194.0" x2="50.0" y2="204.0" class="fig-Bmarca"/><line x1="40.0" y1="204.0" x2="50.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="40.0" y1="242.0" x2="50.0" y2="252.0" class="fig-Bmarca"/><line x1="40.0" y1="252.0" x2="50.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="87.0" y1="50.0" x2="97.0" y2="60.0" class="fig-Bmarca"/><line x1="87.0" y1="60.0" x2="97.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="87.0" y1="98.0" x2="97.0" y2="108.0" class="fig-Bmarca"/><line x1="87.0" y1="108.0" x2="97.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="87.0" y1="146.0" x2="97.0" y2="156.0" class="fig-Bmarca"/><line x1="87.0" y1="156.0" x2="97.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="87.0" y1="194.0" x2="97.0" y2="204.0" class="fig-Bmarca"/><line x1="87.0" y1="204.0" x2="97.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="87.0" y1="242.0" x2="97.0" y2="252.0" class="fig-Bmarca"/><line x1="87.0" y1="252.0" x2="97.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="134.0" y1="50.0" x2="144.0" y2="60.0" class="fig-Bmarca"/><line x1="134.0" y1="60.0" x2="144.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="134.0" y1="98.0" x2="144.0" y2="108.0" class="fig-Bmarca"/><line x1="134.0" y1="108.0" x2="144.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="134.0" y1="146.0" x2="144.0" y2="156.0" class="fig-Bmarca"/><line x1="134.0" y1="156.0" x2="144.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="134.0" y1="194.0" x2="144.0" y2="204.0" class="fig-Bmarca"/><line x1="134.0" y1="204.0" x2="144.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="134.0" y1="242.0" x2="144.0" y2="252.0" class="fig-Bmarca"/><line x1="134.0" y1="252.0" x2="144.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="181.0" y1="50.0" x2="191.0" y2="60.0" class="fig-Bmarca"/><line x1="181.0" y1="60.0" x2="191.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="181.0" y1="98.0" x2="191.0" y2="108.0" class="fig-Bmarca"/><line x1="181.0" y1="108.0" x2="191.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="181.0" y1="146.0" x2="191.0" y2="156.0" class="fig-Bmarca"/><line x1="181.0" y1="156.0" x2="191.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="181.0" y1="194.0" x2="191.0" y2="204.0" class="fig-Bmarca"/><line x1="181.0" y1="204.0" x2="191.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="181.0" y1="242.0" x2="191.0" y2="252.0" class="fig-Bmarca"/><line x1="181.0" y1="252.0" x2="191.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="228.0" y1="50.0" x2="238.0" y2="60.0" class="fig-Bmarca"/><line x1="228.0" y1="60.0" x2="238.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="228.0" y1="98.0" x2="238.0" y2="108.0" class="fig-Bmarca"/><line x1="228.0" y1="108.0" x2="238.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="228.0" y1="146.0" x2="238.0" y2="156.0" class="fig-Bmarca"/><line x1="228.0" y1="156.0" x2="238.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="228.0" y1="194.0" x2="238.0" y2="204.0" class="fig-Bmarca"/><line x1="228.0" y1="204.0" x2="238.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="228.0" y1="242.0" x2="238.0" y2="252.0" class="fig-Bmarca"/><line x1="228.0" y1="252.0" x2="238.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="275.0" y1="50.0" x2="285.0" y2="60.0" class="fig-Bmarca"/><line x1="275.0" y1="60.0" x2="285.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="275.0" y1="98.0" x2="285.0" y2="108.0" class="fig-Bmarca"/><line x1="275.0" y1="108.0" x2="285.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="275.0" y1="146.0" x2="285.0" y2="156.0" class="fig-Bmarca"/><line x1="275.0" y1="156.0" x2="285.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="275.0" y1="194.0" x2="285.0" y2="204.0" class="fig-Bmarca"/><line x1="275.0" y1="204.0" x2="285.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="275.0" y1="242.0" x2="285.0" y2="252.0" class="fig-Bmarca"/><line x1="275.0" y1="252.0" x2="285.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="322.0" y1="50.0" x2="332.0" y2="60.0" class="fig-Bmarca"/><line x1="322.0" y1="60.0" x2="332.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="322.0" y1="98.0" x2="332.0" y2="108.0" class="fig-Bmarca"/><line x1="322.0" y1="108.0" x2="332.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="322.0" y1="146.0" x2="332.0" y2="156.0" class="fig-Bmarca"/><line x1="322.0" y1="156.0" x2="332.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="322.0" y1="194.0" x2="332.0" y2="204.0" class="fig-Bmarca"/><line x1="322.0" y1="204.0" x2="332.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="322.0" y1="242.0" x2="332.0" y2="252.0" class="fig-Bmarca"/><line x1="322.0" y1="252.0" x2="332.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="369.0" y1="50.0" x2="379.0" y2="60.0" class="fig-Bmarca"/><line x1="369.0" y1="60.0" x2="379.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="369.0" y1="98.0" x2="379.0" y2="108.0" class="fig-Bmarca"/><line x1="369.0" y1="108.0" x2="379.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="369.0" y1="146.0" x2="379.0" y2="156.0" class="fig-Bmarca"/><line x1="369.0" y1="156.0" x2="379.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="369.0" y1="194.0" x2="379.0" y2="204.0" class="fig-Bmarca"/><line x1="369.0" y1="204.0" x2="379.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="369.0" y1="242.0" x2="379.0" y2="252.0" class="fig-Bmarca"/><line x1="369.0" y1="252.0" x2="379.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="416.0" y1="50.0" x2="426.0" y2="60.0" class="fig-Bmarca"/><line x1="416.0" y1="60.0" x2="426.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="416.0" y1="98.0" x2="426.0" y2="108.0" class="fig-Bmarca"/><line x1="416.0" y1="108.0" x2="426.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="416.0" y1="146.0" x2="426.0" y2="156.0" class="fig-Bmarca"/><line x1="416.0" y1="156.0" x2="426.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="416.0" y1="194.0" x2="426.0" y2="204.0" class="fig-Bmarca"/><line x1="416.0" y1="204.0" x2="426.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="416.0" y1="242.0" x2="426.0" y2="252.0" class="fig-Bmarca"/><line x1="416.0" y1="252.0" x2="426.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="463.0" y1="50.0" x2="473.0" y2="60.0" class="fig-Bmarca"/><line x1="463.0" y1="60.0" x2="473.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="463.0" y1="98.0" x2="473.0" y2="108.0" class="fig-Bmarca"/><line x1="463.0" y1="108.0" x2="473.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="463.0" y1="146.0" x2="473.0" y2="156.0" class="fig-Bmarca"/><line x1="463.0" y1="156.0" x2="473.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="463.0" y1="194.0" x2="473.0" y2="204.0" class="fig-Bmarca"/><line x1="463.0" y1="204.0" x2="473.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="463.0" y1="242.0" x2="473.0" y2="252.0" class="fig-Bmarca"/><line x1="463.0" y1="252.0" x2="473.0" y2="242.0" class="fig-Bmarca"/>
+<line x1="510.0" y1="50.0" x2="520.0" y2="60.0" class="fig-Bmarca"/><line x1="510.0" y1="60.0" x2="520.0" y2="50.0" class="fig-Bmarca"/>
+<line x1="510.0" y1="98.0" x2="520.0" y2="108.0" class="fig-Bmarca"/><line x1="510.0" y1="108.0" x2="520.0" y2="98.0" class="fig-Bmarca"/>
+<line x1="510.0" y1="146.0" x2="520.0" y2="156.0" class="fig-Bmarca"/><line x1="510.0" y1="156.0" x2="520.0" y2="146.0" class="fig-Bmarca"/>
+<line x1="510.0" y1="194.0" x2="520.0" y2="204.0" class="fig-Bmarca"/><line x1="510.0" y1="204.0" x2="520.0" y2="194.0" class="fig-Bmarca"/>
+<line x1="510.0" y1="242.0" x2="520.0" y2="252.0" class="fig-Bmarca"/><line x1="510.0" y1="252.0" x2="520.0" y2="242.0" class="fig-Bmarca"/>
+<polyline points="280.0,285.0 280.0,278.7 279.8,272.4 279.6,266.1 279.3,259.8 278.9,253.5 278.4,247.2 277.9,240.9 277.2,234.6 276.5,228.3 275.7,222.1 274.8,215.8 273.8,209.6 272.7,203.4 271.5,197.2 270.3,191.0 269.0,184.8 267.5,178.7 266.0,172.5 264.5,166.4 262.8,160.3 261.0,154.3 259.2,148.2 257.3,142.2 255.3,136.2 253.2,130.3 251.0,124.3 248.8,118.4 246.5,112.6 244.1,106.7 241.6,100.9 239.0,95.2 236.4,89.4 233.6,83.7 230.8,78.1 228.0,72.5 225.0,66.9 222.0,61.4 218.9,55.9 215.7,50.4 212.4,45.0" class="vec vec-fuerza" marker-end="url(#F-13-1-campo-fuerza)"/>
+<polyline points="280.0,285.0 280.1,280.6 280.4,276.2 281.0,271.8 281.7,267.4 282.6,263.1 283.8,258.9 285.1,254.7 286.7,250.5 288.5,246.5 290.4,242.5 292.5,238.7 294.8,234.9 297.3,231.2 300.0,227.7 302.8,224.3 305.8,221.1 309.0,218.0 312.3,215.0 315.7,212.3 319.2,209.6 322.9,207.2 326.7,204.9 330.6,202.8 334.6,201.0 338.7,199.3 342.8,197.8 347.0,196.5 351.3,195.4 355.6,194.5 360.0,193.8 364.4,193.3 368.8,193.1 373.2,193.0 377.6,193.2 382.0,193.5 386.4,194.1 390.7,194.9 395.0,195.9 399.3,197.1 403.5,198.5 407.6,200.2 411.6,202.0 415.5,204.0 419.4,206.1 423.1,208.5 426.7,211.0 430.2,213.8 433.6,216.6 436.8,219.7 439.8,222.8 442.7,226.2 445.5,229.6 448.0,233.2 450.4,236.9 452.7,240.7 454.7,244.7 456.5,248.7 458.2,252.8 459.6,257.0 460.9,261.2" class="vec vec-campo" marker-end="url(#F-13-1-campo-campo)"/>
+<line x1="280.0" y1="285.0" x2="280.0" y2="38.0" class="vec vec-vel " marker-end="url(#F-13-1-campo-vel)" />
+<rect x="254.0" y="285.0" width="52.0" height="24.0" rx="4" class="fig-bloque" />
+<text x="280.0" y="302.0" class="fig-texto fig-pequena fig-halo" text-anchor="middle">fuente</text>
+<text x="202.4" y="51.0" class="fig-texto fig-halo" text-anchor="end">α (+2e)</text>
+<text x="470.9" y="265.2" class="fig-texto fig-halo" text-anchor="start">β⁻ (−e)</text>
+<text x="288.0" y="40.0" class="fig-texto fig-halo" text-anchor="start">γ (sin carga)</text>
+<text x="14.0" y="28.0" class="fig-texto fig-halo" text-anchor="start">Campo magnético B entrando en el papel (×)</text>
+<text x="280.0" y="330.0" class="fig-nota fig-halo" text-anchor="middle">Fuerza de Lorentz F = q (v × B).</text>
+<text x="280.0" y="348.0" class="fig-nota fig-halo" text-anchor="middle">La β se curva mucho más que la α porque su masa es miles de veces menor.</text></svg>

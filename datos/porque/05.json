@@ -1,0 +1,113 @@
+[
+ {
+  "id": "W-05-01",
+  "tema": "05",
+  "leccion": "05-1",
+  "pregunta": "¿Por qué la placa de inducción calienta la sartén pero no tu mano?",
+  "etiquetas": [
+   "inducción",
+   "placa de inducción",
+   "fenómeno cotidiano",
+   "corrientes de Foucault"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Debajo del cristal hay una bobina que crea un campo magnético que cambia muchísimas veces por segundo. Ese cambio «empuja» a los electrones del metal de la sartén y los hace dar vueltas dentro del metal. Al chocar unos con otros, la sartén se calienta. Tu mano no es de metal: no hay corrientes y no se calienta."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Es la ley de Faraday: el campo de la bobina cambia con el tiempo, el flujo a través de la base también y se induce una fem. Como la base es conductora, aparecen corrientes que circulan dentro del metal (corrientes de Foucault) y lo calientan por efecto Joule, $P=I^2R$. En un aislante (vidrio, la mano) también hay fem, pero casi no circula corriente."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "La fem es proporcional a la frecuencia: la placa trabaja a unos 25 kHz, 500 veces la frecuencia de la red, para que corrientes grandes aparezcan con campos pequeños (problema 2026-ExtTit-B-b1). Además, en metales ferromagnéticos el campo se concentra cerca de la superficie y se calientan mejor: por eso no sirven las ollas de aluminio o cobre puros sin base adaptada."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-ExtTit-B-b1"
+  ],
+  "figura": null,
+  "verificacion": "verif/porque_05.py"
+ },
+ {
+  "id": "W-05-02",
+  "tema": "05",
+  "leccion": "05-1",
+  "pregunta": "¿Por qué la corriente inducida siempre se opone al cambio (ley de Lenz)?",
+  "etiquetas": [
+   "ley de Lenz",
+   "energía",
+   "signo menos"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "Imagina que al acercar un imán a una espira la corriente lo atrajera aún más: el imán iría cada vez más rápido y la espira daría cada vez más corriente, gratis, sin parar. Eso sería una máquina de energía infinita, y no existe. Por eso la naturaleza hace lo contrario: frena el cambio."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "El signo menos de $\\varepsilon=-d\\Phi/dt$ es la conservación de la energía. La corriente inducida produce fuerzas que se oponen al movimiento que la crea: para mantener el movimiento hay que hacer trabajo, y ese trabajo es la energía eléctrica que aparece (problema P-05-1-04: $Fv=I^2R$)."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Se ve en el «freno magnético»: un imán que cae por un tubo de cobre baja lentamente, porque las corrientes inducidas en el tubo lo frenan. Los trenes y algunas atracciones de feria usan frenos de este tipo, que no se desgastan porque no hay contacto."
+    }
+   ]
+  },
+  "sale_en": [
+   "2025-Sup1A-B-b1",
+   "P-05-1-04"
+  ],
+  "figura": "F-05-1-lenz",
+  "verificacion": null
+ },
+ {
+  "id": "W-05-03",
+  "tema": "05",
+  "leccion": "05-1",
+  "pregunta": "¿Por qué la corriente de los enchufes es alterna?",
+  "etiquetas": [
+   "alternador",
+   "corriente alterna",
+   "fenómeno cotidiano",
+   "espira que gira"
+  ],
+  "niveles": {
+   "nino": [
+    {
+     "t": "p",
+     "texto": "En las centrales, una turbina (movida por vapor, agua o viento) hace girar bobinas dentro de imanes, o imanes dentro de bobinas. Al girar, el campo atraviesa la bobina unas veces en un sentido y otras en el contrario. Por eso la corriente va y viene: es alterna."
+    }
+   ],
+   "bach": [
+    {
+     "t": "p",
+     "texto": "Una espira que gira con $\\omega$ constante tiene $\\Phi=BS\\cos\\omega t$, y su fem es $\\varepsilon=BS\\omega\\operatorname{sen}\\omega t$: cambia de signo cada media vuelta. En Europa la red va a 50 Hz, así que $\\omega=2\\pi\\cdot50\\approx314$ rad/s."
+    }
+   ],
+   "rigor": [
+    {
+     "t": "p",
+     "texto": "Además, la alterna se puede subir y bajar de tensión con transformadores (que también funcionan por inducción). El transporte a alta tensión reduce la intensidad y las pérdidas $I^2R$ en los cables. Los transformadores no se exigen en la PAU 2026-27."
+    }
+   ]
+  },
+  "sale_en": [
+   "2026-OrdTit-B-b1"
+  ],
+  "figura": "F-05-1-gira",
+  "verificacion": "verif/porque_05.py"
+ }
+]
